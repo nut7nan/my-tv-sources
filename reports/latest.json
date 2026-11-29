@@ -1,16 +1,16 @@
 {
-  "time": "2026-11-28T04:00:18.295850+00:00",
+  "time": "2026-11-29T03:06:37.602815+00:00",
   "status": "published",
   "policy": "dsj-all-other-sources-channel-list-five-categories",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 4507,
-      "added": 1960,
+      "entries": 4526,
+      "added": 1967,
       "duplicates": 50,
       "invalid": 28,
-      "filtered": 2497
+      "filtered": 2509
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -33,9 +33,9 @@
     {
       "source": "Best-fan IPTV / cn_all_status.m3u8",
       "scope": "channel-list",
-      "entries": 411,
-      "added": 315,
-      "duplicates": 94,
+      "entries": 344,
+      "added": 265,
+      "duplicates": 77,
       "invalid": 0,
       "filtered": 2
     },
@@ -70,8 +70,8 @@
       "source": "bang359/dsj / iphone.txt",
       "scope": "all",
       "entries": 105,
-      "added": 97,
-      "duplicates": 8,
+      "added": 96,
+      "duplicates": 9,
       "invalid": 0,
       "filtered": 0
     },
@@ -96,19 +96,19 @@
   ],
   "total_channels": 1562,
   "new_channels": 1427,
-  "total_lines": 5185,
+  "total_lines": 5141,
   "categories": {
     "cctv": {
       "channels": 35,
-      "lines": 1051
+      "lines": 1036
     },
     "local": {
       "channels": 68,
-      "lines": 1647
+      "lines": 1611
     },
     "hmt": {
       "channels": 17,
-      "lines": 265
+      "lines": 275
     },
     "international": {
       "channels": 115,
@@ -116,7 +116,7 @@
     },
     "other": {
       "channels": 1327,
-      "lines": 2088
+      "lines": 2085
     }
   }
 }
