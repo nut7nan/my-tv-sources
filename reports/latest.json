@@ -1,16 +1,16 @@
 {
-  "time": "2026-11-29T03:06:37.602815+00:00",
+  "time": "2026-11-30T03:33:38.719889+00:00",
   "status": "published",
   "policy": "dsj-all-other-sources-channel-list-five-categories",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 4526,
-      "added": 1967,
+      "entries": 4550,
+      "added": 1971,
       "duplicates": 50,
       "invalid": 28,
-      "filtered": 2509
+      "filtered": 2529
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -33,9 +33,9 @@
     {
       "source": "Best-fan IPTV / cn_all_status.m3u8",
       "scope": "channel-list",
-      "entries": 344,
-      "added": 265,
-      "duplicates": 77,
+      "entries": 368,
+      "added": 277,
+      "duplicates": 89,
       "invalid": 0,
       "filtered": 2
     },
@@ -43,8 +43,8 @@
       "source": "bang359/dsj / dsj.txt",
       "scope": "all",
       "entries": 653,
-      "added": 528,
-      "duplicates": 125,
+      "added": 526,
+      "duplicates": 127,
       "invalid": 1,
       "filtered": 0
     },
@@ -52,17 +52,17 @@
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "all",
       "entries": 1260,
-      "added": 1177,
-      "duplicates": 83,
+      "added": 1178,
+      "duplicates": 82,
       "invalid": 3,
       "filtered": 0
     },
     {
       "source": "bang359/dsj / dsjcs1.txt",
       "scope": "all",
-      "entries": 1315,
-      "added": 94,
-      "duplicates": 1221,
+      "entries": 1318,
+      "added": 103,
+      "duplicates": 1215,
       "invalid": 3,
       "filtered": 0
     },
@@ -94,29 +94,29 @@
       "filtered": 0
     }
   ],
-  "total_channels": 1562,
-  "new_channels": 1427,
-  "total_lines": 5141,
+  "total_channels": 1565,
+  "new_channels": 1430,
+  "total_lines": 5165,
   "categories": {
     "cctv": {
       "channels": 35,
-      "lines": 1036
+      "lines": 1046
     },
     "local": {
       "channels": 68,
-      "lines": 1611
+      "lines": 1620
     },
     "hmt": {
       "channels": 17,
-      "lines": 275
+      "lines": 273
     },
     "international": {
       "channels": 115,
       "lines": 134
     },
     "other": {
-      "channels": 1327,
-      "lines": 2085
+      "channels": 1330,
+      "lines": 2092
     }
   }
 }
