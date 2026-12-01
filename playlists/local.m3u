@@ -178,9 +178,9 @@ http://110.40.170.5:8890/diai/live_iptv.php?id=55&token=sfjfd78tfk
 #EXTINF:-1  tvg-name="东方影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方影视.png" group-title="地方台",东方影视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shdsjhd
 #EXTINF:-1  tvg-name="东方影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方影视.png" group-title="地方台",东方影视
-http://121.199.48.54/live1/jsbv2b.m3u8?id=shdsjhd&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=shdsjhd&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="东方影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方影视.png" group-title="地方台",东方影视
-http://121.199.48.54/live1/jsbv1.m3u8?id=shdsjhd&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=shdsjhd&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1 group-title="地方台",东方影视
 http://m.061899.xyz/mg/shys
 #EXTINF:-1 group-title="地方台",东方影视
@@ -384,7 +384,7 @@ http://k.061899.xyz/k.php?id=dfws
 #EXTINF:-1 group-title="地方台",东方卫视
 http://ahmaslt.sohu.blog:8000/hls/25/index.m3u8
 #EXTINF:-1 group-title="地方台",东方卫视
-http://59.172.112.202:8000/hls/21/index.m3u8
+http://hbhyjq.ufyct.com:1088/hls/49/index.m3u8
 #EXTINF:-1 group-title="地方台",东方卫视
 http://114.228.118.193:7788/651632648
 #EXTINF:-1 group-title="地方台",东方卫视
@@ -402,9 +402,13 @@ http://fn.wsk-net.online:6008/relay/ysp-dfws.m3u8
 #EXTINF:-1 group-title="地方台",东方卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002483
 #EXTINF:-1 group-title="地方台",东方卫视
+http://59.172.112.202:8000/hls/21/index.m3u8
+#EXTINF:-1 group-title="地方台",东方卫视
 http://mg.cttv.vip/651632648
 #EXTINF:-1  tvg-name="内蒙少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙少儿.png" group-title="地方台",内蒙少儿
 http://api2.52tb.xyz/info?id=784&token=20230218qkyjia
+#EXTINF:-1  tvg-name="内蒙少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙少儿.png" group-title="地方台",内蒙少儿
+http://61.138.99.166:10080/hls/36/index.m3u8
 #EXTINF:-1  tvg-name="内蒙文体" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙文体.png" group-title="地方台",内蒙文体
 http://61.138.99.166:10080/hls/33/index.m3u8
 #EXTINF:-1  tvg-name="内蒙文体" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙文体.png" group-title="地方台",内蒙文体
@@ -412,7 +416,7 @@ http://play1-qk.nmtv.cn/live/1769652136365000.m3u8
 #EXTINF:-1  tvg-name="内蒙文体" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙文体.png" group-title="地方台",内蒙文体
 http://38.75.136.137:82/live2/nmtv.m3u8?id=nmwt&usign=ylrAEd0VjmOW3BhAenKV4A
 #EXTINF:-1  tvg-name="内蒙文体" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙文体.png" group-title="地方台",内蒙文体
-http://38.75.136.137:82/live2/nmtv.m3u8?id=nmwt&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://38.75.136.137:82/live2/nmtv.m3u8?id=nmwt&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="内蒙经济" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙经济.png" group-title="地方台",内蒙经济
 http://61.138.99.166:10080/hls/34/index.m3u8
 #EXTINF:-1  tvg-name="内蒙经济" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙经济.png" group-title="地方台",内蒙经济
@@ -420,7 +424,7 @@ http://play1-qk.nmtv.cn/live/1769652200508020.m3u8
 #EXTINF:-1  tvg-name="内蒙经济" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙经济.png" group-title="地方台",内蒙经济
 http://38.75.136.137:82/live2/nmtv.m3u8?id=nmjj&usign=ylrAEd0VjmOW3BhAenKV4A
 #EXTINF:-1  tvg-name="内蒙经济" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙经济.png" group-title="地方台",内蒙经济
-http://38.75.136.137:82/live2/nmtv.m3u8?id=nmjj&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://38.75.136.137:82/live2/nmtv.m3u8?id=nmjj&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="东南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png" group-title="地方台",东南卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226341/index.m3u8
 #EXTINF:-1  tvg-name="东南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png" group-title="地方台",东南卫视
@@ -506,11 +510,11 @@ http://38.75.136.137:82/live2/btv.m3u8?id=btv6&usign=ylrAEd0VjmOW3BhAenKV4A
 #EXTINF:-1  tvg-name="北京体育休闲" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京体育休闲.png" group-title="地方台",北京体育休闲
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv6
 #EXTINF:-1  tvg-name="北京体育休闲" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京体育休闲.png" group-title="地方台",北京体育休闲
-http://38.75.136.137:82/live2/btv.m3u8?id=btv6&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://38.75.136.137:82/live2/btv.m3u8?id=btv6&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="北京体育休闲" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京体育休闲.png" group-title="地方台",北京体育休闲
-http://121.199.48.54/live1/jsbv2b.m3u8?id=btv6&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=btv6&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="北京体育休闲" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京体育休闲.png" group-title="地方台",北京体育休闲
-http://121.199.48.54/live1/jsbv1.m3u8?id=btv6&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=btv6&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="福建海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建海峡卫视.png" group-title="地方台",福建海峡卫视
 http://r.jdshipin.com/WtYt3
 #EXTINF:-1  tvg-name="福建海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建海峡卫视.png" group-title="地方台",福建海峡卫视
@@ -544,13 +548,11 @@ http://38.75.136.137:82/live2/btv.m3u8?id=btv9&usign=ylrAEd0VjmOW3BhAenKV4A
 #EXTINF:-1  tvg-name="北京新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京新闻.png" group-title="地方台",北京新闻
 http://121.199.48.54/live1/jsbv2b.m3u8?id=btv9&usign=ylrAEd0VjmOW3BhAenKV4A
 #EXTINF:-1  tvg-name="北京新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京新闻.png" group-title="地方台",北京新闻
-http://www.ogrehq.com:20146/rtp/239.3.1.159:8000
+http://38.75.136.137:82/live2/btv.m3u8?id=btv9&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="北京新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京新闻.png" group-title="地方台",北京新闻
-http://38.75.136.137:82/live2/btv.m3u8?id=btv9&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=btv9&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="北京新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京新闻.png" group-title="地方台",北京新闻
-http://121.199.48.54/live1/jsbv2b.m3u8?id=btv9&usign=okOUUIUIlJLMkm6gnRh8kQ
-#EXTINF:-1  tvg-name="北京新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京新闻.png" group-title="地方台",北京新闻
-http://121.199.48.54/live1/jsbv1.m3u8?id=btv9&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=btv9&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1 group-title="地方台",北京新闻
 http://m.061899.xyz/mg/bjxw
 #EXTINF:-1  tvg-name="北京生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京生活.png" group-title="地方台",北京生活
@@ -566,11 +568,13 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv7
 #EXTINF:-1  tvg-name="北京生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京生活.png" group-title="地方台",北京生活
 http://qqdwtypm.f3322.org:64022/rtp/239.3.1.117:8000
 #EXTINF:-1  tvg-name="北京生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京生活.png" group-title="地方台",北京生活
-http://38.75.136.137:82/live2/btv.m3u8?id=btv7&usign=okOUUIUIlJLMkm6gnRh8kQ
+https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv7_1/index.m3u8?adapt=0&amp;BR=audio
 #EXTINF:-1  tvg-name="北京生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京生活.png" group-title="地方台",北京生活
-http://121.199.48.54/live1/jsbv2b.m3u8?id=btv7&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://38.75.136.137:82/live2/btv.m3u8?id=btv7&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="北京生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京生活.png" group-title="地方台",北京生活
-http://121.199.48.54/live1/jsbv1.m3u8?id=btv7&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=btv7&usign=t2xnyDmsGtCcDbSc_N9K4Q
+#EXTINF:-1  tvg-name="北京生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京生活.png" group-title="地方台",北京生活
+http://121.199.48.54/live1/jsbv1.m3u8?id=btv7&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1 group-title="地方台",北京生活
 http://m.061899.xyz/mg/bjsh
 #EXTINF:-1  tvg-name="北京科教" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京科教.png" group-title="地方台",北京科教
@@ -588,11 +592,11 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv5
 #EXTINF:-1  tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="地方台",北京财经
 http://38.75.136.137:82/live2/btv.m3u8?id=btv5&usign=ylrAEd0VjmOW3BhAenKV4A
 #EXTINF:-1  tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="地方台",北京财经
-http://38.75.136.137:82/live2/btv.m3u8?id=btv5&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://38.75.136.137:82/live2/btv.m3u8?id=btv5&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="地方台",北京财经
-http://121.199.48.54/live1/jsbv2b.m3u8?id=btv5&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=btv5&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="地方台",北京财经
-http://121.199.48.54/live1/jsbv1.m3u8?id=btv5&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=btv5&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1 group-title="地方台",北京财经
 http://m.061899.xyz/mg/bjcj
 #EXTINF:-1  tvg-name="北京青年" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京青年.png" group-title="地方台",北京青年
@@ -1018,13 +1022,13 @@ https://168.sryze.cc/163189/hxws
 #EXTINF:-1  tvg-name="海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海峡卫视.png" group-title="地方台",海峡卫视
 http://xch819.cn:7788/849119120
 #EXTINF:-1  tvg-name="海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海峡卫视.png" group-title="地方台",海峡卫视
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/haixiaws/50/20230724/index.m3u8?msisdn=202612011602502599d1c5943a4d699979095fd83f2641&mdspid=&spid=600717&netType=0&sid=5910022183&pid=2028597139&timestamp=20261201160250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=849119120&ParentNodeID=-99&assertID=5910022183&client_ip=171.8.79.254&SecurityKey=20261201160250&promotionId=&mvid=5900006231&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e1e2195cae0b958994f44cd7a61c1c80
+#EXTINF:-1  tvg-name="海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海峡卫视.png" group-title="地方台",海峡卫视
+http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269806.ts
+#EXTINF:-1  tvg-name="海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海峡卫视.png" group-title="地方台",海峡卫视
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/haixiaws/50/20230724/index.m3u8?msisdn=202611301202505312cc7e508d43dcbb696cce84f4704b&mdspid=&spid=600717&netType=0&sid=5910022183&pid=2028597139&timestamp=20261130120250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=849119120&ParentNodeID=-99&assertID=5910022183&client_ip=171.8.79.254&SecurityKey=20261130120250&promotionId=&mvid=5900006231&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d897fcac4d4726ae54cbc42ab8d3bb99
+#EXTINF:-1  tvg-name="海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海峡卫视.png" group-title="地方台",海峡卫视
 http://hlsbkmgsplive.miguvideo.com/migu/kailu/haixiaws/57/20230724/01.m3u8?msisdn=&Channel_ID=&ContentId=&HlsSubType=&HlsProfileId=&encrypt=#http://8.138.7.223/tv/hxws.m3u8
-#EXTINF:-1  tvg-name="海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海峡卫视.png" group-title="地方台",海峡卫视
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hxws&usign=okOUUIUIlJLMkm6gnRh8kQ
-#EXTINF:-1  tvg-name="海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海峡卫视.png" group-title="地方台",海峡卫视
-http://121.199.48.54/live1/jsbv1.m3u8?id=hxws&usign=okOUUIUIlJLMkm6gnRh8kQ
-#EXTINF:-1  tvg-name="海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海峡卫视.png" group-title="地方台",海峡卫视
-http://121.199.48.54/live1/fjtv.m3u8?id=hxws&usign=okOUUIUIlJLMkm6gnRh8kQ
 #EXTINF:-1 group-title="地方台",海峡卫视
 http://183.250.156.180:9999/newlive/live/hls/25/live.m3u8
 #EXTINF:-1 group-title="地方台",海峡卫视
@@ -1042,9 +1046,9 @@ http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv2&usign=ylrAEd0VjmOW3BhAenKV4A
 #EXTINF:-1  tvg-name="天津文艺" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津文艺.png" group-title="地方台",天津文艺
 http://38.75.136.137:98/gslb/dsdqpub/tjtv2.m3u8?auth=testpub
 #EXTINF:-1  tvg-name="天津文艺" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津文艺.png" group-title="地方台",天津文艺
-http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv2&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv2&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="天津文艺" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津文艺.png" group-title="地方台",天津文艺
-http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv2&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv2&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1 group-title="地方台",天津文艺
 http://60.26.14.209:85/tsfile/live/13/1002.m3u8?key=txiptv
 #EXTINF:-1 group-title="地方台",天津文艺
@@ -1060,9 +1064,9 @@ http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv1&usign=ylrAEd0VjmOW3BhAenKV4A
 #EXTINF:-1  tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" group-title="地方台",天津新闻
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv1
 #EXTINF:-1  tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" group-title="地方台",天津新闻
-http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv1&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv1&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" group-title="地方台",天津新闻
-http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv1&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv1&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1 group-title="地方台",天津新闻
 http://60.26.14.209:85/tsfile/live/9/1001.m3u8?key=txiptv
 #EXTINF:-1 group-title="地方台",天津新闻
@@ -1078,9 +1082,9 @@ http://38.75.136.137:98/gslb/dsdqpub/tjtv4.m3u8?auth=testpub
 #EXTINF:-1  tvg-name="天津都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" group-title="地方台",天津都市
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv4
 #EXTINF:-1  tvg-name="天津都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" group-title="地方台",天津都市
-http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv4&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv4&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="天津都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" group-title="地方台",天津都市
-http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv4&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv4&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1 group-title="地方台",天津都市
 http://60.26.14.209:85/tsfile/live/21/1004.m3u8?key=txiptv
 #EXTINF:-1 group-title="地方台",天津都市
@@ -1772,11 +1776,11 @@ http://121.199.48.54/live1/xuexi1.m3u8?id=kbws&usign=ylrAEd0VjmOW3BhAenKV4A
 #EXTINF:-1  tvg-name="康巴卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/康巴卫视.png" group-title="地方台",康巴卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=kbws&usign=ylrAEd0VjmOW3BhAenKV4A
 #EXTINF:-1  tvg-name="康巴卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/康巴卫视.png" group-title="地方台",康巴卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=kbws&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/xuexi.m3u8?id=kbws&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="康巴卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/康巴卫视.png" group-title="地方台",康巴卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=kbws&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/xuexi1.m3u8?id=kbws&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="康巴卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/康巴卫视.png" group-title="地方台",康巴卫视
-http://121.199.48.54/live1/kbws.m3u8?id=kbws&usign=okOUUIUIlJLMkm6gnRh8kQ@@referer=https://www.kangbatv.com/@@
+http://121.199.48.54/live1/kbws.m3u8?id=kbws&usign=t2xnyDmsGtCcDbSc_N9K4Q@@referer=https://www.kangbatv.com/@@
 #EXTINF:-1 group-title="地方台",康巴卫视
 http://112.195.27.197:85/tsfile/live/1010_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1  tvg-name="辽宁卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁卫视.png" group-title="地方台",辽宁卫视
@@ -2040,9 +2044,9 @@ http://222.90.21.30:9901/hls/66/index.m3u8#http://gxlive.snrtv.com/nlws-SD.m3u8
 #EXTINF:-1  tvg-name="农林卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png" group-title="地方台",农林卫视
 http://110.72.84.44:808/hls/18/index.m3u8
 #EXTINF:-1  tvg-name="农林卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png" group-title="地方台",农林卫视
-http://121.199.48.54/live1/jsbv2b.m3u8?id=snnl&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=snnl&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="农林卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png" group-title="地方台",农林卫视
-http://121.199.48.54/live1/jsbv1.m3u8?id=snnl&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=snnl&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1 group-title="地方台",农林卫视
 http://zmgd.zyrnet.com:8888/hls/30/index.m3u8
 #EXTINF:-1 group-title="地方台",农林卫视
@@ -2150,13 +2154,17 @@ http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv10&usign=ylrAEd0VjmOW3BhAenKV4A
 #EXTINF:-1  tvg-name="浙江国际" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江国际.png" group-title="地方台",浙江国际
 http://121.199.48.54/live1/zjtv.m3u8?id=zjtv10&usign=ylrAEd0VjmOW3BhAenKV4A
 #EXTINF:-1  tvg-name="浙江国际" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江国际.png" group-title="地方台",浙江国际
+http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269818.ts
+#EXTINF:-1  tvg-name="浙江国际" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江国际.png" group-title="地方台",浙江国际
 https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
 #EXTINF:-1  tvg-name="浙江国际" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江国际.png" group-title="地方台",浙江国际
-http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv10&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
 #EXTINF:-1  tvg-name="浙江国际" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江国际.png" group-title="地方台",浙江国际
-http://121.199.48.54/live1/zjtv.m3u8?id=zjtv10&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv10&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="浙江国际" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江国际.png" group-title="地方台",浙江国际
-http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv10&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/zjtv.m3u8?id=zjtv10&usign=t2xnyDmsGtCcDbSc_N9K4Q
+#EXTINF:-1  tvg-name="浙江国际" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江国际.png" group-title="地方台",浙江国际
+http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv10&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1 group-title="地方台",浙江国际
 https://ali-xwl.cztv.com/live/channel10720Pnew.m3u8
 #EXTINF:-1 group-title="地方台",浙江国际
@@ -2216,11 +2224,13 @@ http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv4&usign=ylrAEd0VjmOW3BhAenKV4A
 #EXTINF:-1  tvg-name="浙江教科影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江教科影视.png" group-title="地方台",浙江教科影视
 http://121.199.48.54/live1/zjtv.m3u8?id=zjtv4&usign=ylrAEd0VjmOW3BhAenKV4A
 #EXTINF:-1  tvg-name="浙江教科影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江教科影视.png" group-title="地方台",浙江教科影视
-http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv4&usign=okOUUIUIlJLMkm6gnRh8kQ
+https://stream2.jlntv.cn/sptv/sd/live.m3u8
 #EXTINF:-1  tvg-name="浙江教科影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江教科影视.png" group-title="地方台",浙江教科影视
-http://121.199.48.54/live1/zjtv.m3u8?id=zjtv4&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv4&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="浙江教科影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江教科影视.png" group-title="地方台",浙江教科影视
-http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv4&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/zjtv.m3u8?id=zjtv4&usign=t2xnyDmsGtCcDbSc_N9K4Q
+#EXTINF:-1  tvg-name="浙江教科影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江教科影视.png" group-title="地方台",浙江教科影视
+http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv4&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1 group-title="地方台",浙江教科影视
 http://A/ku9/js/web.js?id=https://www.cztv.com/liveTV/104
 #EXTINF:-1  tvg-name="浙江教科影院" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江教科影院.png" group-title="地方台",浙江教科影院
@@ -2262,13 +2272,13 @@ http://api3.52tb.xyz/info?id=434&token=20221127jxwhhemby
 #EXTINF:-1  tvg-name="浙江新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江新闻.png" group-title="地方台",浙江新闻
 http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?zzhed
 #EXTINF:-1  tvg-name="浙江新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江新闻.png" group-title="地方台",浙江新闻
-http://ali-xwl.cztv.com/live/channel07720Plxw.m3u8
+http://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
 #EXTINF:-1  tvg-name="浙江新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江新闻.png" group-title="地方台",浙江新闻
-http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv7&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv7&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="浙江新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江新闻.png" group-title="地方台",浙江新闻
-http://121.199.48.54/live1/zjtv.m3u8?id=zjtv7&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/zjtv.m3u8?id=zjtv7&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1  tvg-name="浙江新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江新闻.png" group-title="地方台",浙江新闻
-http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv7&usign=okOUUIUIlJLMkm6gnRh8kQ
+http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv7&usign=t2xnyDmsGtCcDbSc_N9K4Q
 #EXTINF:-1 group-title="地方台",浙江新闻
 https://ali-xwl.cztv.com/live/channel07720Pnew.m3u8
 #EXTINF:-1 group-title="地方台",浙江新闻
