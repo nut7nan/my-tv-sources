@@ -1,16 +1,12 @@
 # 我的电视直播源
 
-每天北京时间 **06:06**（UTC cron `6 22 * * *`，GitHub 可能延迟）读取下列配置来源。
+每天北京时间 **06:06**（UTC cron `6 22 * * *`，GitHub可能延迟）自动更新。
 
-## 更新原则
+## 读取与分类
 
-仅 bang359/dsj 的六个频道TXT全量收录有效频道；CCSH、Guovin、Best-fan和用户附件仍只收录原清单中的频道（沿用Excel及之后用户调整后的135台清单）。DSJ可补入清单外频道，包括新增港澳台频道。频道名称做保守规范化（CCTV/CETV连字符、常见清晰度后缀及少量明确别名）；同频道相同URL去重，不同URL保留多线路。无法确认同名关系时保留独立频道，避免错合并。
+原有所有来源（包括DSJ）只匹配本次精简名单，按指定分类和顺序输出。同频道不同URL保留多线路、同URL去重，不再全量加入DSJ频道。名单保存在config/channel-order.json。原有来源中的BBC Earth、wild earth等15个指定国际频道按名单并入四个EN分类。
 
-`config/channel-order.json` 是非DSJ来源的频道允许名单，同时用于所有来源的原频道优先排序及分类。只有匹配清单央视、地方台、港澳台名称的频道进入这三个分类，保持清单顺序。其余频道中，中国地区、港澳台地区或汉语（包括方言）频道归“其他”；其余归“国际频道”。新增港澳台频道归其他，不再加入港澳台分类。地区及语言根据名称、上游分组与可用元数据推断，可能误判；无法确认地区/语言的拉丁字母名称暂归国际频道。
-
-发布原有五类、Documentary-EN、Sports-EN、Cartoon-EN、Music-EN四个英语分类及总表；旧satellite/kids/sports/movies分类文件停止发布，请改用总表或上述分类。
-
-英语源仅收录用户指定的65个频道，按用户顺序输出，地区及HD版本保留区分，仅去除分辨率和状态后缀进行精确匹配，不以其他国家或相似名称频道替代。未匹配频道记录在reports/latest.json的english.missing，每天重试。名单保存在config/english-channels.json（由任务内名单同步生成）。上游条目存在不代表线路可播或一定是英语音轨。iptv-org列表使用Unlicense，但不代表逐个直播流已获授权，见https://github.com/iptv-org/iptv的Legal说明。
+iptv-org英语来源继续仅收录之前指定的65个频道，名单保存在config/english-channels.json。四个EN分类同时包含上述原来源的国际频道和65频道中对应类别。EN只是用户指定的分类名，不保证每条线路使用英语音轨。
 
 ## 订阅直链
 
@@ -27,9 +23,9 @@
 |Cartoon-EN|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/Cartoon-EN.m3u|
 |Music-EN|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/Music-EN.m3u|
 
-在“我要看电视”APK中刷新订阅即可获取仓库新内容，具体受APK缓存影响。总表已包含全部分类，建议只订阅总表避免重复。
+总表all.m3u包含所有分类。刷新APK订阅获取新列表。
 
-## 当前来源
+## 来源
 
 - CCSH/IPTV: https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u
 - User IPv4 supplement: config/supplemental.m3u
@@ -38,16 +34,8 @@
 - bang359/dsj: https://raw.githubusercontent.com/bang359/dsj/main/dsj.txt, https://raw.githubusercontent.com/bang359/dsj/main/dsjcs.txt, https://raw.githubusercontent.com/bang359/dsj/main/dsjcs1.txt, https://raw.githubusercontent.com/bang359/dsj/main/iphone.txt, https://raw.githubusercontent.com/bang359/dsj/main/ku9.txt, https://raw.githubusercontent.com/bang359/dsj/main/yc.txt
 - iptv-org English selected: https://iptv-org.github.io/iptv/languages/eng.m3u
 
-来源配置在 `config/sources.json`，每日直接读取其中启用的url/urls/path；新增TXT文件需要加入配置。用户附件 `config/supplemental.m3u` 为固定副本。DSJ六个TXT按“频道名,地址”解析，跳过分组及公告，不追踪sources.txt中的二级来源。
+## 运行与限制
 
-## 运行与失败处理
+Actions → Daily IPTV → Run workflow 可手动运行。每个来源30秒超时、12MB上限，任一来源失败或英语名单完全无匹配则保留上次完整列表并记录失败。部分频道缺失时报告missing，下次重试，不用相似频道替代。reports/latest.json记录来源过滤、重复及分类数量。
 
-Actions → Daily IPTV → Run workflow → main → Run workflow 可手动运行。每个远程文件30秒超时、12MB上限，顺序抓取；检查格式和HTTP(S)/RTSP/RTMP/UDP/RTP地址，任一来源下载失败、解析失败或没有有效频道时，保留上一次完整播放列表并记录失败。全部解析、合并完成后才发布。报告见 `reports/latest.json`，列出每个来源的有效条目、新增、重复及无效条目，以及各分类频道数和线路数。
-
-工作流只使用schedule和workflow_dispatch触发；GITHUB_TOKEN仅申请contents: write，自动提交使用[skip ci]，不会循环触发。若写入失败，请检查仓库Actions权限和分支规则。
-
-## 局限与来源限制
-
-合并成功不代表视频可播放；此任务不逐条播放探测，不依据GitHub服务器连接结果剔除线路。地域、运营商、鉴权、时效、防盗链及播放器差异可能影响国内无代理播放。
-
-CCSH、Guovin、Best-fan、DSJ及用户附件的公开链接或代码许可证不等于逐条直播流已获播放、复制或再分发授权；未核实逐流授权。请遵守各上游说明及权利人限制，在相应许可范围内使用。
+仅schedule及workflow_dispatch触发，contents: write最小权限，自动提交[skip ci]避免循环。列表合并不代表视频可播放；地域、鉴权、播放器及运营商可能影响播放。公开链接与上游代码许可证不等于逐流授权，请在相应许可范围内使用。

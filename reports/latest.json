@@ -1,140 +1,141 @@
 {
-  "time": "2026-12-02T09:33:03.767630+00:00",
+  "time": "2026-12-02T09:49:40.730979+00:00",
   "status": "published",
-  "policy": "dsj-all-other-sources-channel-list-five-categories",
+  "policy": "slim-listed-original-sources-plus-65-english",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
       "entries": 4551,
-      "added": 1977,
-      "duplicates": 50,
+      "added": 1565,
+      "duplicates": 19,
       "invalid": 28,
-      "filtered": 2524
+      "filtered": 2967
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
       "scope": "channel-list",
       "entries": 76,
-      "added": 49,
-      "duplicates": 17,
+      "added": 45,
+      "duplicates": 14,
       "invalid": 0,
-      "filtered": 10
+      "filtered": 17
     },
     {
       "source": "Guovin IPv4 / ipv4.m3u",
       "scope": "channel-list",
       "entries": 277,
-      "added": 39,
-      "duplicates": 163,
+      "added": 35,
+      "duplicates": 135,
       "invalid": 0,
-      "filtered": 75
+      "filtered": 107
     },
     {
       "source": "Best-fan IPTV / cn_all_status.m3u8",
       "scope": "channel-list",
       "entries": 404,
-      "added": 268,
-      "duplicates": 127,
+      "added": 244,
+      "duplicates": 106,
       "invalid": 0,
-      "filtered": 9
+      "filtered": 54
     },
     {
       "source": "bang359/dsj / dsj.txt",
-      "scope": "all",
+      "scope": "channel-list",
       "entries": 653,
-      "added": 524,
-      "duplicates": 129,
+      "added": 366,
+      "duplicates": 101,
       "invalid": 1,
-      "filtered": 0
+      "filtered": 186
     },
     {
       "source": "bang359/dsj / dsjcs.txt",
-      "scope": "all",
+      "scope": "channel-list",
       "entries": 1260,
-      "added": 1177,
-      "duplicates": 83,
+      "added": 324,
+      "duplicates": 57,
       "invalid": 3,
-      "filtered": 0
+      "filtered": 879
     },
     {
       "source": "bang359/dsj / dsjcs1.txt",
-      "scope": "all",
+      "scope": "channel-list",
       "entries": 1313,
-      "added": 102,
-      "duplicates": 1211,
+      "added": 30,
+      "duplicates": 366,
       "invalid": 3,
-      "filtered": 0
+      "filtered": 917
     },
     {
       "source": "bang359/dsj / iphone.txt",
-      "scope": "all",
+      "scope": "channel-list",
       "entries": 105,
-      "added": 96,
-      "duplicates": 9,
+      "added": 41,
+      "duplicates": 4,
       "invalid": 0,
-      "filtered": 0
+      "filtered": 60
     },
     {
       "source": "bang359/dsj / ku9.txt",
-      "scope": "all",
+      "scope": "channel-list",
       "entries": 709,
-      "added": 705,
-      "duplicates": 4,
+      "added": 133,
+      "duplicates": 0,
       "invalid": 113,
-      "filtered": 0
+      "filtered": 576
     },
     {
       "source": "bang359/dsj / yc.txt",
-      "scope": "all",
+      "scope": "channel-list",
       "entries": 643,
-      "added": 223,
-      "duplicates": 420,
+      "added": 44,
+      "duplicates": 89,
       "invalid": 2,
-      "filtered": 0
+      "filtered": 510
     }
   ],
-  "total_channels": 1630,
-  "new_channels": 1430,
-  "total_lines": 5225,
+  "total_channels": 192,
+  "new_channels": 0,
+  "total_lines": 2892,
   "categories": {
     "cctv": {
-      "channels": 35,
-      "lines": 1032
+      "channels": 25,
+      "lines": 855
     },
     "local": {
-      "channels": 68,
-      "lines": 1630
+      "channels": 27,
+      "lines": 1101
     },
     "hmt": {
-      "channels": 17,
-      "lines": 274
+      "channels": 12,
+      "lines": 219
     },
     "international": {
-      "channels": 115,
-      "lines": 134
+      "channels": 0,
+      "lines": 0
     },
     "other": {
-      "channels": 1330,
-      "lines": 2090
+      "channels": 48,
+      "lines": 631
     },
     "Documentary-EN": {
-      "channels": 21,
-      "lines": 21
+      "channels": 23,
+      "lines": 23
     },
     "Sports-EN": {
-      "channels": 19,
-      "lines": 19
+      "channels": 26,
+      "lines": 26
     },
     "Cartoon-EN": {
-      "channels": 17,
-      "lines": 17
+      "channels": 21,
+      "lines": 27
     },
     "Music-EN": {
-      "channels": 8,
-      "lines": 8
+      "channels": 10,
+      "lines": 10
     }
   },
+  "missing": [],
   "english": {
     "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
     "requested": 65,
@@ -145,20 +146,20 @@
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
-        "channels": 21,
-        "lines": 21
+        "channels": 23,
+        "lines": 23
       },
       "Sports-EN": {
-        "channels": 19,
-        "lines": 19
+        "channels": 26,
+        "lines": 26
       },
       "Cartoon-EN": {
-        "channels": 17,
-        "lines": 17
+        "channels": 21,
+        "lines": 27
       },
       "Music-EN": {
-        "channels": 8,
-        "lines": 8
+        "channels": 10,
+        "lines": 10
       }
     }
   }

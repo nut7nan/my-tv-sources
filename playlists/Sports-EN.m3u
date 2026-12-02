@@ -1,4 +1,18 @@
 #EXTM3U
+#EXTINF:-1 group-title="Sports-EN",beINSports1
+http://iptv.4666888.xyz/iptv2A.php?id=3
+#EXTINF:-1 group-title="Sports-EN",SkysportsF1
+http://iptv.4666888.xyz/iptv2A.php?id=4
+#EXTINF:-1 group-title="Sports-EN",SkySportsFootball
+http://iptv.4666888.xyz/iptv2A.php?id=5
+#EXTINF:-1 group-title="Sports-EN",SkyTennis+
+http://iptv.4666888.xyz/iptv2A.php?id=6
+#EXTINF:-1 group-title="Sports-EN",TntSports1
+http://iptv.4666888.xyz/iptv2A.php?id=2
+#EXTINF:-1 group-title="Sports-EN",NowSports1
+http://iptv.4666888.xyz/iptv2A.php?id=11
+#EXTINF:-1 group-title="Sports-EN",FightSports
+http://iptv.4666888.xyz/iptv2A.php?id=1
 #EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="Sports-EN",ESPN (United States) HD
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports-EN",ESPN 2 HD

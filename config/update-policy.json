@@ -1,7 +1,5 @@
 {
-  "all_channels_sources": [
-    "bang359/dsj"
-  ],
+  "all_channels_sources": [],
   "other_sources_scope": "config/channel-order.json",
   "preferred_order": "config/channel-order.json",
   "categories": {
@@ -9,7 +7,11 @@
     "local": "地方台",
     "hmt": "港澳台频道",
     "international": "国际频道",
-    "other": "其他"
+    "other": "其他",
+    "Documentary-EN": "Documentary-EN",
+    "Sports-EN": "Sports-EN",
+    "Cartoon-EN": "Cartoon-EN",
+    "Music-EN": "Music-EN"
   },
   "deduplicate": "normalized channel name + exact URL",
   "on_source_failure": "retain previous complete playlists"
