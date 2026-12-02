@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-01T10:59:09.566907+00:00",
+  "time": "2026-12-02T08:55:00.142882+00:00",
   "status": "published",
   "policy": "dsj-all-other-sources-channel-list-five-categories",
   "sources": [
@@ -33,18 +33,18 @@
     {
       "source": "Best-fan IPTV / cn_all_status.m3u8",
       "scope": "channel-list",
-      "entries": 368,
-      "added": 277,
-      "duplicates": 89,
+      "entries": 404,
+      "added": 268,
+      "duplicates": 127,
       "invalid": 0,
-      "filtered": 2
+      "filtered": 9
     },
     {
       "source": "bang359/dsj / dsj.txt",
       "scope": "all",
       "entries": 653,
-      "added": 526,
-      "duplicates": 127,
+      "added": 524,
+      "duplicates": 129,
       "invalid": 1,
       "filtered": 0
     },
@@ -52,8 +52,8 @@
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "all",
       "entries": 1260,
-      "added": 1178,
-      "duplicates": 82,
+      "added": 1177,
+      "duplicates": 83,
       "invalid": 3,
       "filtered": 0
     },
@@ -94,17 +94,17 @@
       "filtered": 0
     }
   ],
-  "total_channels": 1565,
+  "total_channels": 1630,
   "new_channels": 1430,
-  "total_lines": 5172,
+  "total_lines": 5225,
   "categories": {
     "cctv": {
       "channels": 35,
-      "lines": 1049
+      "lines": 1032
     },
     "local": {
       "channels": 68,
-      "lines": 1625
+      "lines": 1630
     },
     "hmt": {
       "channels": 17,
@@ -117,6 +117,49 @@
     "other": {
       "channels": 1330,
       "lines": 2090
+    },
+    "Documentary-EN": {
+      "channels": 21,
+      "lines": 21
+    },
+    "Sports-EN": {
+      "channels": 19,
+      "lines": 19
+    },
+    "Cartoon-EN": {
+      "channels": 17,
+      "lines": 17
+    },
+    "Music-EN": {
+      "channels": 8,
+      "lines": 8
+    }
+  },
+  "english": {
+    "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
+    "requested": 65,
+    "matched": 65,
+    "missing": [],
+    "entries": 2928,
+    "filtered": 2863,
+    "duplicates": 0,
+    "categories": {
+      "Documentary-EN": {
+        "channels": 21,
+        "lines": 21
+      },
+      "Sports-EN": {
+        "channels": 19,
+        "lines": 19
+      },
+      "Cartoon-EN": {
+        "channels": 17,
+        "lines": 17
+      },
+      "Music-EN": {
+        "channels": 8,
+        "lines": 8
+      }
     }
   }
 }

@@ -1,6 +1,6 @@
 # 我的电视直播源
 
-每天北京时间 **06:23**（UTC cron `23 22 * * *`，GitHub 可能延迟）读取下列配置来源。
+每天北京时间 **06:06**（UTC cron `6 22 * * *`，GitHub 可能延迟）读取下列配置来源。
 
 ## 更新原则
 
@@ -8,7 +8,9 @@
 
 `config/channel-order.json` 是非DSJ来源的频道允许名单，同时用于所有来源的原频道优先排序及分类。只有匹配清单央视、地方台、港澳台名称的频道进入这三个分类，保持清单顺序。其余频道中，中国地区、港澳台地区或汉语（包括方言）频道归“其他”；其余归“国际频道”。新增港澳台频道归其他，不再加入港澳台分类。地区及语言根据名称、上游分组与可用元数据推断，可能误判；无法确认地区/语言的拉丁字母名称暂归国际频道。
 
-仅发布央视、地方台、港澳台、国际频道、其他五类及总表；旧satellite/kids/sports/movies分类文件停止发布，请改用总表或上述分类。
+发布原有五类、Documentary-EN、Sports-EN、Cartoon-EN、Music-EN四个英语分类及总表；旧satellite/kids/sports/movies分类文件停止发布，请改用总表或上述分类。
+
+英语源仅收录用户指定的65个频道，按用户顺序输出，地区及HD版本保留区分，仅去除分辨率和状态后缀进行精确匹配，不以其他国家或相似名称频道替代。未匹配频道记录在reports/latest.json的english.missing，每天重试。名单保存在config/english-channels.json（由任务内名单同步生成）。上游条目存在不代表线路可播或一定是英语音轨。iptv-org列表使用Unlicense，但不代表逐个直播流已获授权，见https://github.com/iptv-org/iptv的Legal说明。
 
 ## 订阅直链
 
@@ -20,6 +22,10 @@
 |港澳台频道|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/hmt.m3u|
 |国际频道|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/international.m3u|
 |其他|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/other.m3u|
+|Documentary-EN|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/Documentary-EN.m3u|
+|Sports-EN|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/Sports-EN.m3u|
+|Cartoon-EN|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/Cartoon-EN.m3u|
+|Music-EN|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/Music-EN.m3u|
 
 在“我要看电视”APK中刷新订阅即可获取仓库新内容，具体受APK缓存影响。总表已包含全部分类，建议只订阅总表避免重复。
 
@@ -30,6 +36,7 @@
 - Guovin IPv4: https://guovin.github.io/iptv-api/ipv4.m3u
 - Best-fan IPTV: https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all_status.m3u8
 - bang359/dsj: https://raw.githubusercontent.com/bang359/dsj/main/dsj.txt, https://raw.githubusercontent.com/bang359/dsj/main/dsjcs.txt, https://raw.githubusercontent.com/bang359/dsj/main/dsjcs1.txt, https://raw.githubusercontent.com/bang359/dsj/main/iphone.txt, https://raw.githubusercontent.com/bang359/dsj/main/ku9.txt, https://raw.githubusercontent.com/bang359/dsj/main/yc.txt
+- iptv-org English selected: https://iptv-org.github.io/iptv/languages/eng.m3u
 
 来源配置在 `config/sources.json`，每日直接读取其中启用的url/urls/path；新增TXT文件需要加入配置。用户附件 `config/supplemental.m3u` 为固定副本。DSJ六个TXT按“频道名,地址”解析，跳过分组及公告，不追踪sources.txt中的二级来源。
 

@@ -37,6 +37,13 @@
       ],
       "enabled": true,
       "rights_status": "No explicit playlist license or per-stream authorization verified"
+    },
+    {
+      "name": "iptv-org English selected",
+      "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
+      "enabled": true,
+      "scope": "config/english-channels.json",
+      "rights_status": "Unlicense playlist; per-stream rights not certified"
     }
   ]
 }
