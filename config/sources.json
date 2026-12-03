@@ -44,6 +44,17 @@
       "enabled": true,
       "scope": "config/english-channels.json",
       "rights_status": "Unlicense playlist; per-stream rights not certified"
+    },
+    {
+      "name": "iptv-org countries selected",
+      "urls": [
+        "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "https://iptv-org.github.io/iptv/countries/ca.m3u"
+      ],
+      "enabled": true,
+      "scope": "config/country-channels.json",
+      "rights_status": "Per-stream rights not certified"
     }
   ]
 }

@@ -29,7 +29,7 @@ jobs:
           from datetime import datetime, timezone
           from pathlib import Path
 
-          CATEGORIES = [('cctv','央视'),('local','地方台'),('hmt','港澳台频道'),('international','国际频道'),('other','其他'),('Documentary-EN','Documentary-EN'),('Sports-EN','Sports-EN'),('Cartoon-EN','Cartoon-EN'),('Music-EN','Music-EN')]
+          CATEGORIES = [('cctv','央视'),('local','地方台'),('hmt','港澳台频道'),('international','国际频道'),('other','其他'),('Documentary-EN','Documentary-EN'),('Sports-EN','Sports-EN'),('Cartoon-EN','Cartoon-EN'),('General-EN','General-EN')]
 
           def normalize(name):
               name=unicodedata.normalize('NFKC',name).strip()
@@ -105,7 +105,7 @@ jobs:
               return rendered,{'sources':stats,'total_channels':len(channels),'new_channels':0,'total_lines':len(combined)//2,'categories':counts}
 
           EN_URL='https://iptv-org.github.io/iptv/languages/eng.m3u'
-          EN_GROUPS={'Documentary-EN':['National Geographic (United States)','Discovery Channel Southeast Asia','Discovery Channel Latin America','BBC Earth US','Animal Planet (United States)','History (United States)','History Asia','PBS Nature','Discovery Asia Taiwan','Discovery Channel Middle East & Africa','Discovery Turbo (United States)','BBC Earth Romania','BBC Earth Turkiye','Autentic History','Autentic Travel','History Hit','Military History','National Geographic (Romania)','National Geographic (Poland)','PBS America','PBS Travel'],'Sports-EN':['ESPN (United States) HD','ESPN 2 HD','Fox Sports 1','Fox Sports 2','beIN Sports USA','CBS Sports Golazo Network','beIN SPORTS XTRA','CBS Sports HQ','ESPNU HD','ESPN8: The Ocho','NBC Sports NOW','Fubo Sports Network','FTF Sports','DD Sports HD','Eleven Sports 1','Eleven Sports 2','Eleven Sports 3','Eleven Sports 4','Marquee Sports Network'],'Cartoon-EN':['Cartoon Network Asia HD','Disney Channel (United States)','Nickelodeon (United States)','Disney Junior (United States)','PBS Kids','CBBC HD','ABC Kids','BBC Four/CBeebies','Cartoon Network (Japan) HD','Cartoon Network Asia Vietnam','Cartoonito Asia HD','Nick Jr. (United States)','Nicktoons (United States)','Nick Jr. Pluto TV','Nickelodeon Pluto TV','Cartoon Cartoons','Kids Movie Club'],'Music-EN':['MTV (United States)','MTV Global','MTV Live','MTV Biggest Pop','MTV Pluto TV','Best of MTV','MTV Classic CA','Movie Music by Stingray']}
+          EN_GROUPS={'Documentary-EN':['National Geographic (United States)','Discovery Channel Southeast Asia','Discovery Channel Latin America','BBC Earth US','Animal Planet (United States)','History (United States)','History Asia','PBS Nature','Discovery Asia Taiwan','Discovery Channel Middle East & Africa','Discovery Turbo (United States)','BBC Earth Romania','BBC Earth Turkiye','Autentic History','Autentic Travel','History Hit','Military History','National Geographic (Romania)','National Geographic (Poland)','PBS America','PBS Travel'],'Sports-EN':['ESPN (United States) HD','ESPN 2 HD','Fox Sports 1','Fox Sports 2','beIN Sports USA','CBS Sports Golazo Network','beIN SPORTS XTRA','CBS Sports HQ','ESPNU HD','ESPN8: The Ocho','NBC Sports NOW','Fubo Sports Network','FTF Sports','DD Sports HD','Eleven Sports 1','Eleven Sports 2','Eleven Sports 3','Eleven Sports 4','Marquee Sports Network'],'Cartoon-EN':['Cartoon Network Asia HD','Disney Channel (United States)','Nickelodeon (United States)','Disney Junior (United States)','PBS Kids','CBBC HD','ABC Kids','BBC Four/CBeebies','Cartoon Network (Japan) HD','Cartoon Network Asia Vietnam','Cartoonito Asia HD','Nick Jr. (United States)','Nicktoons (United States)','Nick Jr. Pluto TV','Nickelodeon Pluto TV','Cartoon Cartoons','Kids Movie Club']}
 
           def english_key(name):
               name=unicodedata.normalize('NFKC',name).strip()
@@ -113,48 +113,68 @@ jobs:
               name=re.sub(r'\s*\((?:\d+[pi]|[248]K)\)\s*$','',name,flags=re.I)
               return ' '.join(name.casefold().split())
 
-          def add_english(rendered,text):
-              wanted={english_key(n):(g,n) for g,names in EN_GROUPS.items() for n in names}
-              found={n:[] for names in EN_GROUPS.values() for n in names}
+          COUNTRY_GROUPS = {
+              'Documentary-EN': ['BBC Earth','National Geographic','Nat Geo Wild','Discovery','Animal Planet','Smithsonian Channel','Love Nature'],
+              'Sports-EN': ['NBA TV','ESPN','Sky Sports F1','Sky Sports Premier League','Sky Sports Main Event','TNT Sports 1','TSN 1','Sportsnet One'],
+              'Cartoon-EN': ['Cartoon Network','Nickelodeon','CBeebies'],
+              'General-EN': ['ABC','NBC','CBS','FOX','BBC One','BBC Two','ITV1','CBC','CTV'],
+          }
+          COUNTRY_URLS = ['https://iptv-org.github.io/iptv/countries/'+code+'.m3u' for code in ('us','uk','ca')]
+
+          def country_key(name):
+              value=english_key(name)
+              value=re.sub(r'\s+(?:fhd|hd|sd)$','',value)
+              value=re.sub(r'\s*\((?:united states|united kingdom|canada|us|uk|east|west)\)$','',value)
+              return {'discovery channel':'discovery','national geographic wild':'nat geo wild','tsn1':'tsn 1','itv 1':'itv1','sportsnet one (sn1)':'sportsnet one','bbc one london':'bbc one','ctv (canada) cfto-dt':'ctv'}.get(value,value)
+
+          def add_english(rendered,text,groups=EN_GROUPS,country=False):
+              wanted={english_key(n):(g,n) for g,names in groups.items() for n in names}
+              found={n:[] for names in groups.values() for n in names}
               seen={n:set() for n in found}
               valid=0;filtered=0;duplicates=0
               for name,url,meta,hint in parse(text):
                   if not re.fullmatch(r'https?://[^\s]+',url):continue
                   valid+=1
-                  match=wanted.get(english_key(name))
+                  match=wanted.get(country_key(name) if country else english_key(name))
                   if not match:filtered+=1;continue
                   group,canonical=match
                   if url in seen[canonical]:duplicates+=1;continue
                   seen[canonical].add(url)
                   meta=re.sub(r'\s+group-title="[^"]*"','',meta)
                   found[canonical].append((meta,url))
-              if not valid or not any(found.values()):raise ValueError('English source has no valid requested channels; retain previous playlists')
+              if not valid or (not country and not any(found.values())):raise ValueError('English source has no valid requested channels; retain previous playlists')
               categories={};missing=[]
-              for group,names in EN_GROUPS.items():
+              for group,names in groups.items():
                   records=[]
+                  prior=rendered.get(group,'#EXTM3U\n').splitlines()[1:]
+                  existing={(country_key(meta.rsplit(',',1)[1]),url) for meta,url in zip(prior[::2],prior[1::2])} if country else set()
                   for name in names:
                       if not found[name]:missing.append({'category':group,'channel':name})
-                      for meta,url in found[name]:records.extend([meta+' group-title="'+group+'",'+name,url])
+                      for meta,url in found[name]:
+                          if (country_key(name),url) in existing:continue
+                          records.extend([meta+' group-title="'+group+'",'+name,url])
                   prior=rendered.get(group,'#EXTM3U\n').splitlines()[1:]
                   rendered[group]='\n'.join(['#EXTM3U']+prior+records)+'\n'
                   rendered['all']+='\n'.join(records)+('\n' if records else '')
                   categories[group]={'channels':len({l.rsplit(',',1)[1] for l in prior+records if l.startswith('#EXTINF:')}),'lines':len(prior+records)//2}
               return {'url':EN_URL,'requested':len(found),'matched':sum(bool(v) for v in found.values()),'missing':missing,'entries':valid,'filtered':filtered,'duplicates':duplicates,'categories':categories}
 
-          SLIM_GROUPS=[{'file':'cctv','name':'央视','channels':['CCTV1','CCTV2','CCTV3','CCTV4','CCTV5','CCTV5+','CCTV6','CCTV7','CCTV8','CCTV9','CCTV10','CCTV11','CCTV12','CCTV13','CCTV14','CCTV15','CCTV16','CCTV17','CCTV4K','CCTV8K','怀旧剧场','第一剧场','风云剧场','世界地理','发现之旅']},{'file':'local','name':'地方台','channels':['湖南卫视','浙江卫视','江苏卫视','东方卫视','北京卫视','河南卫视','广东卫视','山东卫视','安徽卫视','深圳卫视','天津卫视','辽宁卫视','四川卫视','重庆卫视','湖北卫视','江西卫视','东南卫视','河北卫视','黑龙江卫视','陕西卫视','云南卫视','贵州卫视','吉林卫视','广西卫视','海南卫视','山西卫视','内蒙古卫视']},{'file':'hmt','name':'港澳台频道','channels':['凤凰中文','凤凰资讯','TVB翡翠台','TVB星河','ViuTV','TVBPearl','TVBPlus','凤凰香港','无线新闻','纬来体育台','东森综合台','民视']},{'file':'Documentary-EN','name':'Documentary-EN','channels':['BBC Earth','wild earth']},{'file':'Sports-EN','name':'Sports-EN','channels':['beINSports1','SkysportsF1','SkySportsFootball','SkyTennis+','TntSports1','NowSports1','FightSports']},{'file':'Cartoon-EN','name':'Cartoon-EN','channels':['EBS1','EBS2','EBS-KIDS','EBSe']},{'file':'Music-EN','name':'Music-EN','channels':['Channel [V]','Young Hollywood']},{'file':'other','name':'其他','channels':['CHC动作电影','CHC家庭影院','CHC影迷电影','峨眉电影','广东影视','湖北影视','江苏影视','天津影视','重温经典','咪咕赛事','广东体育','五星体育','劲爆体育','天津体育','卡酷少儿','金鹰卡通','优漫卡通','嘉佳卡通','广东少儿','动物星球','CGTN纪录','浙江之江纪录','CETV1','CETV2','CETV3','CETV4','山东教育卫视','第一财经','CGTN','上海新闻综合','广东新闻','河南新闻','浙江新闻频道','福建新闻','河南梨园','岭南戏曲','快乐垂钓','四海钓鱼','国学频道','中国天气','广东珠江','河南民生','河南都市','湖北经视','湖北垄上','浙江钱江','浙江民生休闲','江苏城市']}]
+          SLIM_GROUPS=[{'file':'cctv','name':'央视','channels':['CCTV1','CCTV2','CCTV3','CCTV4','CCTV5','CCTV5+','CCTV6','CCTV7','CCTV8','CCTV9','CCTV10','CCTV11','CCTV12','CCTV13','CCTV14','CCTV15','CCTV16','CCTV17','CCTV4K','CCTV8K','怀旧剧场','第一剧场','风云剧场','世界地理','发现之旅']},{'file':'local','name':'地方台','channels':['湖南卫视','浙江卫视','江苏卫视','东方卫视','北京卫视','河南卫视','广东卫视','山东卫视','安徽卫视','深圳卫视','天津卫视','辽宁卫视','四川卫视','重庆卫视','湖北卫视','江西卫视','东南卫视','河北卫视','黑龙江卫视','陕西卫视','云南卫视','贵州卫视','吉林卫视','广西卫视','海南卫视','山西卫视','内蒙古卫视']},{'file':'hmt','name':'港澳台频道','channels':['凤凰中文','凤凰资讯','TVB翡翠台','TVB星河','ViuTV','TVBPearl','TVBPlus','凤凰香港','无线新闻','纬来体育台','东森综合台','民视']},{'file':'Documentary-EN','name':'Documentary-EN','channels':['BBC Earth','wild earth']},{'file':'Sports-EN','name':'Sports-EN','channels':['beINSports1','Sky Sports F1','SkySportsFootball','SkyTennis+','TNT Sports 1','NowSports1','FightSports']},{'file':'Cartoon-EN','name':'Cartoon-EN','channels':['EBS1','EBS2','EBS-KIDS','EBSe']},{'file':'other','name':'其他','channels':['CHC动作电影','CHC家庭影院','CHC影迷电影','峨眉电影','广东影视','湖北影视','江苏影视','天津影视','重温经典','咪咕赛事','广东体育','五星体育','劲爆体育','天津体育','卡酷少儿','金鹰卡通','优漫卡通','嘉佳卡通','广东少儿','动物星球','CGTN纪录','浙江之江纪录','CETV1','CETV2','CETV3','CETV4','山东教育卫视','第一财经','CGTN','上海新闻综合','广东新闻','河南新闻','浙江新闻频道','福建新闻','河南梨园','岭南戏曲','快乐垂钓','四海钓鱼','国学频道','中国天气','广东珠江','河南民生','河南都市','湖北经视','湖北垄上','浙江钱江','浙江民生休闲','江苏城市']}]
 
           def main():
-              report={'time':datetime.now(timezone.utc).isoformat(),'status':'retained','policy':'slim-listed-original-sources-plus-65-english'}
+              report={'time':datetime.now(timezone.utc).isoformat(),'status':'retained','policy':'selected-english-and-country-channels'}
               for d in ['reports','playlists']:Path(d).mkdir(exist_ok=True)
               try:
                   config=json.loads(Path('config/sources.json').read_text(encoding='utf-8'))
                   groups=SLIM_GROUPS
                   Path('config/channel-order.json').write_text(json.dumps(groups,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-                  config['sources']=[s for s in config['sources'] if s['name']!='iptv-org English selected']
+                  config['sources']=[s for s in config['sources'] if s['name'] not in {'iptv-org English selected','iptv-org countries selected'}]
                   config['sources'].append({'name':'iptv-org English selected','url':EN_URL,'enabled':True,'scope':'config/english-channels.json','rights_status':'Unlicense playlist; per-stream rights not certified'})
+                  config['sources'].append({'name':'iptv-org countries selected','urls':COUNTRY_URLS,'enabled':True,'scope':'config/country-channels.json','rights_status':'Per-stream rights not certified'})
+                  Path('config/country-channels.json').write_text(json.dumps(COUNTRY_GROUPS,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
                   Path('config/sources.json').write_text(json.dumps(config,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
                   Path('config/english-channels.json').write_text(json.dumps(EN_GROUPS,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-                  english_text=None;resources=[];hashes={}
+                  english_text=None;country_texts=[];resources=[];hashes={}
                   for source in config['sources']:
                       if not source.get('enabled',True):continue
                       targets=source.get('urls') or [source.get('url') or source['path']]
@@ -162,12 +182,18 @@ jobs:
                           label=source['name']+' / '+target.rsplit('/',1)[-1]
                           if '://' in target:
                               request=urllib.request.Request(target,headers={'User-Agent':'my-tv-sources/4.0'})
-                              with urllib.request.urlopen(request,timeout=30) as response:data=response.read(12000001)
+                              for attempt in range(3):
+                                  try:
+                                      with urllib.request.urlopen(request,timeout=30) as response:data=response.read(12000001)
+                                      break
+                                  except OSError as error:
+                                      if attempt==2:raise ValueError(f'{label}: {error}') from error
                           else:data=Path(target).read_bytes()
                           if len(data)>12000000:raise ValueError('Source exceeds 12MB: '+label)
                           text=data.decode('utf-8-sig')
                           if target.endswith(('.m3u','.m3u8')) and not text.lstrip().startswith('#EXTM3U'):raise ValueError('Invalid M3U header: '+label)
                           if source['name']=='iptv-org English selected':english_text=text
+                          elif source['name']=='iptv-org countries selected':country_texts.append(text)
                           else:resources.append((label,text,False))
                           hashes[target]=hashlib.sha256(data).hexdigest()
                   rendered,details=merge(resources,groups)
@@ -179,15 +205,22 @@ jobs:
                       details['categories'].update(english['categories'])
                       details['total_channels']+=english['matched']
                       details['total_lines']=sum(t.count('#EXTINF:') for k,t in rendered.items() if k!='all')
+                  country=add_english(rendered,'\n'.join(country_texts),COUNTRY_GROUPS,country=True)
+                  country['urls']=COUNTRY_URLS
+                  del country['url']
+                  details['country']=country
+                  details['categories'].update(country['categories'])
+                  details['total_channels']=len({name for name, *_ in parse(rendered['all'])})
+                  details['total_lines']=sum(text.count('#EXTINF:') for slug,text in rendered.items() if slug!='all')
                   for slug,text in rendered.items():Path('playlists/'+slug+'.m3u.tmp').write_text(text,encoding='utf-8')
                   for slug in rendered:os.replace('playlists/'+slug+'.m3u.tmp','playlists/'+slug+'.m3u')
-                  for obsolete in ['satellite','kids','sports','movies']:Path('playlists/'+obsolete+'.m3u').unlink(missing_ok=True)
+                  for obsolete in ['satellite','kids','sports','movies','Music-EN']:Path('playlists/'+obsolete+'.m3u').unlink(missing_ok=True)
                   Path('reports/source-state.json').write_text(json.dumps(hashes,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
                   Path('config/update-policy.json').write_text(json.dumps({'all_channels_sources':[],'other_sources_scope':'config/channel-order.json','preferred_order':'config/channel-order.json','categories':dict(CATEGORIES),'deduplicate':'normalized channel name + exact URL','on_source_failure':'retain previous complete playlists'},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
                   report.update(status='published',**details)
                   links='\n'.join('|'+label+'|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/'+slug+'.m3u|' for slug,label in [('all','全部')]+CATEGORIES)
                   names='\n'.join('- '+s['name']+': '+', '.join(s.get('urls') or [s.get('url') or s.get('path')]) for s in config['sources'] if s.get('enabled',True))
-                  Path('README.md').write_text('# 我的电视直播源\n\n每天北京时间 **00:05**（UTC cron `5 16 * * *`，GitHub可能延迟）自动更新。\n\n## 读取与分类\n\n原有所有来源（包括DSJ）只匹配本次精简名单，按指定分类和顺序输出。同频道不同URL保留多线路、同URL去重，不再全量加入DSJ频道。名单保存在config/channel-order.json。原有来源中的BBC Earth、wild earth等15个指定国际频道按名单并入四个EN分类。\n\niptv-org英语来源继续仅收录之前指定的65个频道，名单保存在config/english-channels.json。四个EN分类同时包含上述原来源的国际频道和65频道中对应类别。EN只是用户指定的分类名，不保证每条线路使用英语音轨。\n\n## 订阅直链\n\n|分类|原始文件链接|\n|---|---|\n'+links+'\n\n总表all.m3u包含所有分类。刷新APK订阅获取新列表。\n\n## 来源\n\n'+names+'\n\n## 运行与限制\n\n独立真实播放检测说明：[云端检测](docs/playback-validation.md)，有效订阅位于validated/all.m3u；原始列表保持不变。\n\nActions → Daily IPTV → Run workflow 可手动运行。每个来源30秒超时、12MB上限，任一来源失败或英语名单完全无匹配则保留上次完整列表并记录失败。部分频道缺失时报告missing，下次重试，不用相似频道替代。reports/latest.json记录来源过滤、重复及分类数量。\n\n仅schedule及workflow_dispatch触发，contents: write最小权限，自动提交[skip ci]避免循环。列表合并不代表视频可播放；地域、鉴权、播放器及运营商可能影响播放。公开链接与上游代码许可证不等于逐流授权，请在相应许可范围内使用。\n',encoding='utf-8')
+                  Path('README.md').write_text('# 我的电视直播源\n\n每天北京时间 **00:05**（UTC cron `5 16 * * *`，GitHub可能延迟）自动更新。\n\n## 读取与分类\n\n原有所有来源（包括DSJ）只匹配本次精简名单，按指定分类和顺序输出。同频道不同URL保留多线路、同URL去重，不再全量加入DSJ频道。名单保存在config/channel-order.json。原有来源中的BBC Earth、wild earth等15个指定国际频道按名单并入四个EN分类。\n\niptv-org 英语来源保留非音乐频道。美国、英国和加拿大列表按 config/country-channels.json 筛选，归入 Documentary-EN、Sports-EN、Cartoon-EN 和 General-EN。Music-EN 已停止采集。\n\n## 订阅直链\n\n|分类|原始文件链接|\n|---|---|\n'+links+'\n\n总表all.m3u包含所有分类。刷新APK订阅获取新列表。\n\n## 来源\n\n'+names+'\n\n## 运行与限制\n\n独立真实播放检测说明：[云端检测](docs/playback-validation.md)，有效订阅位于validated/all.m3u；原始列表保持不变。\n\nActions → Daily IPTV → Run workflow 可手动运行。每个来源30秒超时、12MB上限，任一来源失败或英语名单完全无匹配则保留上次完整列表并记录失败。部分频道缺失时报告missing，下次重试，不用相似频道替代。reports/latest.json记录来源过滤、重复及分类数量。\n\n仅schedule及workflow_dispatch触发，contents: write最小权限，自动提交[skip ci]避免循环。列表合并不代表视频可播放；地域、鉴权、播放器及运营商可能影响播放。公开链接与上游代码许可证不等于逐流授权，请在相应许可范围内使用。\n',encoding='utf-8')
               except Exception as error:report['reason']=str(error)
               Path('reports/latest.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
               Path('reports/outcome.txt').write_text('success' if report['status']=='published' else 'failure')

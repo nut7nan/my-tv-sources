@@ -94,10 +94,10 @@
     "name": "Sports-EN",
     "channels": [
       "beINSports1",
-      "SkysportsF1",
+      "Sky Sports F1",
       "SkySportsFootball",
       "SkyTennis+",
-      "TntSports1",
+      "TNT Sports 1",
       "NowSports1",
       "FightSports"
     ]
@@ -110,14 +110,6 @@
       "EBS2",
       "EBS-KIDS",
       "EBSe"
-    ]
-  },
-  {
-    "file": "Music-EN",
-    "name": "Music-EN",
-    "channels": [
-      "Channel [V]",
-      "Young Hollywood"
     ]
   },
   {

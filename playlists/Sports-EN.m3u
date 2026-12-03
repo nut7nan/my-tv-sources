@@ -1,13 +1,13 @@
 #EXTM3U
 #EXTINF:-1 group-title="Sports-EN",beINSports1
 http://iptv.4666888.xyz/iptv2A.php?id=3
-#EXTINF:-1 group-title="Sports-EN",SkysportsF1
+#EXTINF:-1 group-title="Sports-EN",Sky Sports F1
 http://iptv.4666888.xyz/iptv2A.php?id=4
 #EXTINF:-1 group-title="Sports-EN",SkySportsFootball
 http://iptv.4666888.xyz/iptv2A.php?id=5
 #EXTINF:-1 group-title="Sports-EN",SkyTennis+
 http://iptv.4666888.xyz/iptv2A.php?id=6
-#EXTINF:-1 group-title="Sports-EN",TntSports1
+#EXTINF:-1 group-title="Sports-EN",TNT Sports 1
 http://iptv.4666888.xyz/iptv2A.php?id=2
 #EXTINF:-1 group-title="Sports-EN",NowSports1
 http://iptv.4666888.xyz/iptv2A.php?id=11
@@ -51,3 +51,9 @@ http://92.114.85.87:8002/play/a00g/index.m3u8
 http://92.114.85.87:8002/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="MarqueeSportsNetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Marquee_Sports_Network_Logo.svg/960px-Marquee_Sports_Network_Logo.svg.png" group-title="Sports-EN",Marquee Sports Network
 https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8
+#EXTINF:-1 tvg-id="NBATV.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="Sports-EN",NBA TV
+http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 tvg-id="ESPN.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports-EN",ESPN
+http://tvsen7.aynascope.net/espn/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsF1.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png" http-referrer="https://stmify.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36" group-title="Sports-EN",Sky Sports F1
+https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8

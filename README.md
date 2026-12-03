@@ -6,7 +6,7 @@
 
 原有所有来源（包括DSJ）只匹配本次精简名单，按指定分类和顺序输出。同频道不同URL保留多线路、同URL去重，不再全量加入DSJ频道。名单保存在config/channel-order.json。原有来源中的BBC Earth、wild earth等15个指定国际频道按名单并入四个EN分类。
 
-iptv-org英语来源继续仅收录之前指定的65个频道，名单保存在config/english-channels.json。四个EN分类同时包含上述原来源的国际频道和65频道中对应类别。EN只是用户指定的分类名，不保证每条线路使用英语音轨。
+iptv-org 英语来源保留非音乐频道。美国、英国和加拿大列表按 config/country-channels.json 筛选，归入 Documentary-EN、Sports-EN、Cartoon-EN 和 General-EN。Music-EN 已停止采集。
 
 ## 订阅直链
 
@@ -21,7 +21,7 @@ iptv-org英语来源继续仅收录之前指定的65个频道，名单保存在c
 |Documentary-EN|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/Documentary-EN.m3u|
 |Sports-EN|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/Sports-EN.m3u|
 |Cartoon-EN|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/Cartoon-EN.m3u|
-|Music-EN|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/Music-EN.m3u|
+|General-EN|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/General-EN.m3u|
 
 总表all.m3u包含所有分类。刷新APK订阅获取新列表。
 
@@ -33,14 +33,12 @@ iptv-org英语来源继续仅收录之前指定的65个频道，名单保存在c
 - Best-fan IPTV: https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all_status.m3u8
 - bang359/dsj: https://raw.githubusercontent.com/bang359/dsj/main/dsj.txt, https://raw.githubusercontent.com/bang359/dsj/main/dsjcs.txt, https://raw.githubusercontent.com/bang359/dsj/main/dsjcs1.txt, https://raw.githubusercontent.com/bang359/dsj/main/iphone.txt, https://raw.githubusercontent.com/bang359/dsj/main/ku9.txt, https://raw.githubusercontent.com/bang359/dsj/main/yc.txt
 - iptv-org English selected: https://iptv-org.github.io/iptv/languages/eng.m3u
+- iptv-org countries selected: https://iptv-org.github.io/iptv/countries/us.m3u, https://iptv-org.github.io/iptv/countries/uk.m3u, https://iptv-org.github.io/iptv/countries/ca.m3u
 
 ## 运行与限制
+
+独立真实播放检测说明：[云端检测](docs/playback-validation.md)，有效订阅位于validated/all.m3u；原始列表保持不变。
 
 Actions → Daily IPTV → Run workflow 可手动运行。每个来源30秒超时、12MB上限，任一来源失败或英语名单完全无匹配则保留上次完整列表并记录失败。部分频道缺失时报告missing，下次重试，不用相似频道替代。reports/latest.json记录来源过滤、重复及分类数量。
 
 仅schedule及workflow_dispatch触发，contents: write最小权限，自动提交[skip ci]避免循环。列表合并不代表视频可播放；地域、鉴权、播放器及运营商可能影响播放。公开链接与上游代码许可证不等于逐流授权，请在相应许可范围内使用。
-
-
-## Playback validation
-
-See [cloud playback validation](docs/playback-validation.md). Validated subscription: https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/validated/all.m3u

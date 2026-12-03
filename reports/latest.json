@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-02T09:49:40.730979+00:00",
+  "time": "2026-12-03T10:34:12.358475+00:00",
   "status": "published",
-  "policy": "slim-listed-original-sources-plus-65-english",
+  "policy": "selected-english-and-country-channels",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 4551,
-      "added": 1565,
+      "entries": 4689,
+      "added": 1587,
       "duplicates": 19,
       "invalid": 28,
-      "filtered": 2967
+      "filtered": 3083
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -33,38 +33,38 @@
     {
       "source": "Best-fan IPTV / cn_all_status.m3u8",
       "scope": "channel-list",
-      "entries": 404,
+      "entries": 368,
       "added": 244,
-      "duplicates": 106,
+      "duplicates": 72,
       "invalid": 0,
-      "filtered": 54
+      "filtered": 52
     },
     {
       "source": "bang359/dsj / dsj.txt",
       "scope": "channel-list",
       "entries": 653,
-      "added": 366,
-      "duplicates": 101,
+      "added": 367,
+      "duplicates": 99,
       "invalid": 1,
-      "filtered": 186
+      "filtered": 187
     },
     {
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "channel-list",
       "entries": 1260,
-      "added": 324,
-      "duplicates": 57,
+      "added": 322,
+      "duplicates": 58,
       "invalid": 3,
-      "filtered": 879
+      "filtered": 880
     },
     {
       "source": "bang359/dsj / dsjcs1.txt",
       "scope": "channel-list",
       "entries": 1313,
       "added": 30,
-      "duplicates": 366,
+      "duplicates": 365,
       "invalid": 3,
-      "filtered": 917
+      "filtered": 918
     },
     {
       "source": "bang359/dsj / iphone.txt",
@@ -94,21 +94,21 @@
       "filtered": 510
     }
   ],
-  "total_channels": 192,
+  "total_channels": 193,
   "new_channels": 0,
-  "total_lines": 2892,
+  "total_lines": 2921,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 855
+      "lines": 853
     },
     "local": {
       "channels": 27,
-      "lines": 1101
+      "lines": 1111
     },
     "hmt": {
       "channels": 12,
-      "lines": 219
+      "lines": 229
     },
     "international": {
       "channels": 0,
@@ -116,33 +116,33 @@
     },
     "other": {
       "channels": 48,
-      "lines": 631
+      "lines": 636
     },
     "Documentary-EN": {
-      "channels": 23,
-      "lines": 23
-    },
-    "Sports-EN": {
-      "channels": 26,
+      "channels": 25,
       "lines": 26
     },
-    "Cartoon-EN": {
-      "channels": 21,
-      "lines": 27
+    "Sports-EN": {
+      "channels": 28,
+      "lines": 29
     },
-    "Music-EN": {
-      "channels": 10,
-      "lines": 10
+    "Cartoon-EN": {
+      "channels": 23,
+      "lines": 30
+    },
+    "General-EN": {
+      "channels": 5,
+      "lines": 7
     }
   },
   "missing": [],
   "english": {
     "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
-    "requested": 65,
-    "matched": 65,
+    "requested": 57,
+    "matched": 57,
     "missing": [],
-    "entries": 2928,
-    "filtered": 2863,
+    "entries": 2925,
+    "filtered": 2868,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
@@ -156,11 +156,87 @@
       "Cartoon-EN": {
         "channels": 21,
         "lines": 27
-      },
-      "Music-EN": {
-        "channels": 10,
-        "lines": 10
       }
     }
+  },
+  "country": {
+    "requested": 27,
+    "matched": 15,
+    "missing": [
+      {
+        "category": "Documentary-EN",
+        "channel": "BBC Earth"
+      },
+      {
+        "category": "Documentary-EN",
+        "channel": "Nat Geo Wild"
+      },
+      {
+        "category": "Documentary-EN",
+        "channel": "Smithsonian Channel"
+      },
+      {
+        "category": "Sports-EN",
+        "channel": "Sky Sports Premier League"
+      },
+      {
+        "category": "Sports-EN",
+        "channel": "Sky Sports Main Event"
+      },
+      {
+        "category": "Sports-EN",
+        "channel": "TNT Sports 1"
+      },
+      {
+        "category": "Sports-EN",
+        "channel": "TSN 1"
+      },
+      {
+        "category": "Sports-EN",
+        "channel": "Sportsnet One"
+      },
+      {
+        "category": "General-EN",
+        "channel": "CBS"
+      },
+      {
+        "category": "General-EN",
+        "channel": "FOX"
+      },
+      {
+        "category": "General-EN",
+        "channel": "ITV1"
+      },
+      {
+        "category": "General-EN",
+        "channel": "CBC"
+      }
+    ],
+    "entries": 2046,
+    "filtered": 2026,
+    "duplicates": 0,
+    "categories": {
+      "Documentary-EN": {
+        "channels": 25,
+        "lines": 26
+      },
+      "Sports-EN": {
+        "channels": 28,
+        "lines": 29
+      },
+      "Cartoon-EN": {
+        "channels": 23,
+        "lines": 30
+      },
+      "General-EN": {
+        "channels": 5,
+        "lines": 7
+      }
+    },
+    "urls": [
+      "https://iptv-org.github.io/iptv/countries/us.m3u",
+      "https://iptv-org.github.io/iptv/countries/uk.m3u",
+      "https://iptv-org.github.io/iptv/countries/ca.m3u"
+    ]
   }
 }

@@ -11,7 +11,7 @@
     "Documentary-EN": "Documentary-EN",
     "Sports-EN": "Sports-EN",
     "Cartoon-EN": "Cartoon-EN",
-    "Music-EN": "Music-EN"
+    "General-EN": "General-EN"
   },
   "deduplicate": "normalized channel name + exact URL",
   "on_source_failure": "retain previous complete playlists"

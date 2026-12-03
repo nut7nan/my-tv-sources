@@ -1,0 +1,37 @@
+{
+  "Documentary-EN": [
+    "BBC Earth",
+    "National Geographic",
+    "Nat Geo Wild",
+    "Discovery",
+    "Animal Planet",
+    "Smithsonian Channel",
+    "Love Nature"
+  ],
+  "Sports-EN": [
+    "NBA TV",
+    "ESPN",
+    "Sky Sports F1",
+    "Sky Sports Premier League",
+    "Sky Sports Main Event",
+    "TNT Sports 1",
+    "TSN 1",
+    "Sportsnet One"
+  ],
+  "Cartoon-EN": [
+    "Cartoon Network",
+    "Nickelodeon",
+    "CBeebies"
+  ],
+  "General-EN": [
+    "ABC",
+    "NBC",
+    "CBS",
+    "FOX",
+    "BBC One",
+    "BBC Two",
+    "ITV1",
+    "CBC",
+    "CTV"
+  ]
+}

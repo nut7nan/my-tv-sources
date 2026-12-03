@@ -162,6 +162,8 @@ async def run(args):
             (output/(category+'.m3u.tmp')).write_text('\n'.join(['#EXTM3U']+lines)+'\n',encoding='utf-8');combined.extend(lines)
         (output/'all.m3u.tmp').write_text('\n'.join(['#EXTM3U']+combined)+'\n',encoding='utf-8')
         for p in output.glob('*.m3u.tmp'):os.replace(p,p.with_suffix(''))
+        if 'Music-EN' not in categories:
+            (output/'Music-EN.m3u').unlink(missing_ok=True)
         report['published']=True
     if args.mode=='sample':
         (reportdir/'sample.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
