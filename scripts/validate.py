@@ -59,7 +59,7 @@ async def probe(entry,proxy):
     process=None
     try:
         url=proxy.url(entry['url'],entry['headers'])
-        process=await asyncio.create_subprocess_exec('ffmpeg','-nostdin','-hide_banner','-loglevel','info','-xerror','-rw_timeout','5000000','-format_whitelist','hls,mpegts,mov,aac,mp3','-protocol_whitelist','http,tcp,crypto','-allowed_extensions','ALL','-i',url,'-map','0:v:0','-an','-t','7.2','-progress','pipe:1','-stats_period','0.1','-f','null','-',stdout=asyncio.subprocess.PIPE,stderr=asyncio.subprocess.PIPE)
+        process=await asyncio.create_subprocess_exec('ffmpeg','-nostdin','-hide_banner','-loglevel','info','-xerror','-rw_timeout','5000000','-format_whitelist','hls,mpegts,mov,aac,mp3','-protocol_whitelist','http,tcp,crypto','-i',url,'-map','0:v:0','-an','-t','7.2','-progress','pipe:1','-stats_period','0.1','-f','null','-',stdout=asyncio.subprocess.PIPE,stderr=asyncio.subprocess.PIPE)
         async def errors():
             while True:
                 b=await process.stderr.readline()
