@@ -11,6 +11,11 @@ def public_entry(entry):
         p=urlsplit(entry['url'])
         if p.scheme not in ('http','https') or p.username or p.password:return False
         if any(re.search(r'token|secret|auth|password|signature|api.?key|credential',k,re.I) for k,v in parse_qsl(p.query)):return False
+        for line in entry.get('records',[]):
+            if line.startswith('#KODIPROP:'):return False
+            if line.startswith('#EXTVLCOPT:') and not re.match(r'#EXTVLCOPT:http-(?:user-agent|referrer)=',line):return False
+            for value in re.findall(r'[\"=](https?://[^\"\s]+)',line):
+                if any(re.search(r'token|secret|auth|password|signature|api.?key|credential',k,re.I) for k,v in parse_qsl(urlsplit(value).query)):return False
         headers_safe(entry['headers'])
         return True
     except (ValueError,TypeError):return False
@@ -32,7 +37,11 @@ def parse(text, category):
             if '|' in url:
                 from urllib.parse import parse_qsl
                 url, opts=url.split('|',1); headers.update(dict(parse_qsl(opts)))
-            name=pending[0].rsplit(',',1)[-1]
+            quoted=False; name=''
+            for index,char in enumerate(pending[0]):
+                if char=='\"':quoted=not quoted
+                elif char==',' and not quoted:
+                    name=pending[0][index+1:].strip();break
             actual_category=category
             if category=='all':
                 m=re.search(r'group-title="([^"]+)"',pending[0]);actual_category=m[1] if m else 'other'
@@ -108,7 +117,7 @@ async def run(args):
                 finally:
                     conn.close();conn.gate.release()
                     with relay.lock:relay.connections.discard(conn)
-    unique={e['id']:e for e in entries}; selected=list(unique.values())
+    unique={e['id']:dict(e) for e in entries}; selected=list(unique.values())
     for ident in unique:
         unique[ident]['excluded']=all(e['excluded'] for e in entries if e['id']==ident)
     if args.mode=='valid':selected=[e for e in selected if previous.get(e['id'],{}).get('success')]
@@ -132,6 +141,7 @@ async def run(args):
     for ident,r in state.items():r['reused_previous_result']=ident not in tested_ids
     success={k for k,v in state.items() if v.get('success') and public_entry(unique[k])}; categories=Counter(e['category'] for e in entries if e['id'] in success)
     now=datetime.now(timezone.utc).isoformat()
+    for category in {e['category'] for e in entries}:categories.setdefault(category,0)
     report={'time':now,'node':socket.gethostname(),'network_scope':'GitHub Actions node only; not mainland China playback','mode':args.mode,'original_channels':len({e['name'] for e in entries}),'original_lines':len(entries),'unique_lines':len(unique),'tested':len(selected),'success':len(success),'failed':sum(not v.get('success') for v in state.values()),'success_rate':len(success)/len(unique) if unique else 0,'categories':dict(categories),'new':sum(k not in previous for k in state),'recovered':sum(k in previous and not previous[k].get('success') for k in success),'lost':sum(previous.get(k,{}).get('success') and not v.get('success') for k,v in state.items()),'failure_reasons':dict(Counter(v.get('reason') for v in state.values() if not v.get('success'))),'details':{k:{**v,'channels':sorted({e['name'] for e in entries if e['id']==k}),'categories':sorted({e['category'] for e in entries if e['id']==k})} for k,v in state.items()},'published':False}
     if success and args.mode!='sample':
         output=Path('validated');output.mkdir(exist_ok=True);combined=[]

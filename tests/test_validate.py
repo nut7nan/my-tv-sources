@@ -19,5 +19,14 @@ class Parsing(unittest.TestCase):
             self.assertFalse(public_entry({'url':url,'headers':headers}))
     def test_public_request_preserved(self):
         self.assertTrue(public_entry({'url':'https://example.org/live?channel=1','headers':{'Referer':'https://example.org/'}}))
+    def test_unknown_private_directive_rejected(self):
+        e=next(parse('#EXTINF:-1,A\n#KODIPROP:inputstream.adaptive.stream_headers=Authorization=Bearer%20secret\nhttps://example.org/a\n','x'))
+        self.assertFalse(public_entry(e))
+    def test_name_with_comma(self):
+        e=next(parse('#EXTINF:-1 tvg-logo="https://example.org/a,b.png",A, B\nhttps://example.org/a\n','x'))
+        self.assertEqual(e['name'],'A, B')
+    def test_secret_logo_rejected(self):
+        e=next(parse('#EXTINF:-1 tvg-logo="https://example.org/logo?token=private",A\nhttps://example.org/a\n','x'))
+        self.assertFalse(public_entry(e))
 
 if __name__=='__main__':unittest.main()

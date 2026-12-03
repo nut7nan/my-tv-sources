@@ -73,6 +73,7 @@ class SafeProxy:
         self.targets = {}
         self.lock = threading.Lock()
         self.connections = set()
+        self.clients = set()
         self.domains = self._domain_gates
         self.closed = False
 
@@ -82,8 +83,11 @@ class SafeProxy:
 
     @staticmethod
     def abort(conn):
-        if conn.sock:
-            try: conn.sock.shutdown(socket.SHUT_RDWR)
+        response = getattr(conn, 'active_response', None)
+        response_socket = getattr(getattr(getattr(response, 'fp', None), 'raw', None), '_sock', None)
+        sockets = {s for s in (conn.sock, getattr(conn, 'active_socket', None), response_socket) if s is not None}
+        for sock in sockets:
+            try: sock.shutdown(socket.SHUT_RDWR)
             except OSError: pass
         conn.close()
 
@@ -124,7 +128,10 @@ class SafeProxy:
             with self.lock: self.connections.add(conn)
             try:
                 conn.request('GET', (p.path or '/')+('?' + p.query if p.query else ''), headers=headers)
+                # HTTP/1.0 getresponse() can detach conn.sock while response owns it.
+                conn.active_socket = conn.sock
                 response = conn.getresponse()
+                conn.active_response = response
                 if response.status in (301,302,303,307,308):
                     location = response.getheader('Location')
                     if not location: raise ValueError('redirect missing location')
@@ -148,6 +155,7 @@ class SafeProxy:
             def log_message(self, *args): pass
             def do_GET(self):
                 conn = None
+                with owner.lock: owner.clients.add(self.connection)
                 try:
                     with owner.lock: target = owner.targets.get(self.path.lstrip('/').split('.',1)[0])
                     if not target: self.send_error(404); return
@@ -173,7 +181,9 @@ class SafeProxy:
                 except Exception:
                     self.close_connection = True
                 finally:
+                    with owner.lock: owner.clients.discard(self.connection)
                     if conn:
+                        if getattr(conn, 'active_response', None): conn.active_response.close()
                         conn.close()
                         conn.gate.release()
                         with owner.lock: owner.connections.discard(conn)
@@ -188,5 +198,10 @@ class SafeProxy:
         self.closed = True
         with self.lock: connections = list(self.connections)
         for conn in connections: self.abort(conn)
+        with self.lock: clients = list(self.clients)
+        for client in clients:
+            try: client.shutdown(socket.SHUT_RDWR)
+            except OSError: pass
+            client.close()
         self.server.shutdown(); self.server.server_close()
         self.thread.join(timeout=6)

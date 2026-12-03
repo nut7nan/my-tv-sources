@@ -1,6 +1,6 @@
 # 我的电视直播源
 
-每天北京时间 **06:06**（UTC cron `6 22 * * *`，GitHub可能延迟）自动更新。
+每天北京时间 **00:05**（UTC cron `5 16 * * *`，GitHub可能延迟）自动更新。
 
 ## 读取与分类
 
@@ -39,3 +39,8 @@ iptv-org英语来源继续仅收录之前指定的65个频道，名单保存在c
 Actions → Daily IPTV → Run workflow 可手动运行。每个来源30秒超时、12MB上限，任一来源失败或英语名单完全无匹配则保留上次完整列表并记录失败。部分频道缺失时报告missing，下次重试，不用相似频道替代。reports/latest.json记录来源过滤、重复及分类数量。
 
 仅schedule及workflow_dispatch触发，contents: write最小权限，自动提交[skip ci]避免循环。列表合并不代表视频可播放；地域、鉴权、播放器及运营商可能影响播放。公开链接与上游代码许可证不等于逐流授权，请在相应许可范围内使用。
+
+
+## Playback validation
+
+See [cloud playback validation](docs/playback-validation.md). Validated subscription: https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/validated/all.m3u
