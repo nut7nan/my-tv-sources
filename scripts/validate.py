@@ -129,7 +129,7 @@ async def run(args):
             domain=urlsplit(e['url']).hostname or ''; lock=domains.setdefault(domain,asyncio.Semaphore(2))
             for attempt in range(3):
                 if attempt:await asyncio.sleep(60)
-                async with sem,lock:
+                async with lock,sem:
                     with proxy.session() as attempt_proxy:r=await probe(e,attempt_proxy)
                 if r['success'] or e['excluded'] or r['reason'] in ('unsupported_protocol','private_or_unsupported_request'):break
             r['attempts']=attempt+1;state[e['id']]=r
@@ -168,7 +168,12 @@ async def run(args):
         return
     for path,data in [(statepath,state),(reportdir/'latest.json',report)]:
         tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');os.replace(tmp,path)
-    (reportdir/'latest.md').write_text('# Playback validation\n\nGitHub Actions node only; results do not represent mainland China connectivity.\n\n```json\n'+json.dumps({k:v for k,v in report.items() if k!='details'},ensure_ascii=False,indent=2)+'\n```\n',encoding='utf-8')
+    summary=['# 直播源播放检测报告','','**仅代表 GitHub Actions 节点网络，不代表中国大陆网络播放结果。**','',f"- 检测时间（UTC）：{now}",f"- 检测节点：{report['node']}",f"- 模式：{args.mode}",f"- 原始频道：{report['original_channels']}；原始线路：{len(entries)}；去重请求：{len(unique)}",f"- 本轮检测：{len(selected)}；有效：{len(success)}；失败：{report['failed']}；有效率：{report['success_rate']:.2%}",f"- 新增：{report['new']}；恢复：{report['recovered']}；失效：{report['lost']}",f"- 是否发布有效列表：{report['published']}（未发布时保留原有效版本）",'', '| 分类 | 有效线路 |','|---|---:|']
+    summary.extend(f'| {category} | {count} |' for category,count in sorted(categories.items()))
+    summary+=['','## 失败原因','','| 原因 | 数量 |','|---|---:|']
+    summary.extend(f'| {reason} | {count} |' for reason,count in report['failure_reasons'].items())
+    summary+=['','详情见 latest.json；每条记录注明实际检查时间及是否复用了上次结果。','有效总表：[all.m3u](https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/validated/all.m3u)']
+    (reportdir/'latest.md').write_text('\n'.join(summary)+'\n',encoding='utf-8')
     print(json.dumps({k:v for k,v in report.items() if k!='details'},ensure_ascii=False))
 
 if __name__=='__main__':
