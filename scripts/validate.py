@@ -64,7 +64,8 @@ async def probe(entry,proxy):
             while True:
                 b=await process.stderr.readline()
                 if not b:break
-                if len(stderr)<100:stderr.append(b.decode(errors='replace'))
+                line=b.decode(errors='replace')
+                if len(stderr)<100 or 'Video:' in line:stderr.append(line)
         errtask=asyncio.create_task(errors())
         while True:
             elapsed=time.monotonic()-started
@@ -82,7 +83,7 @@ async def probe(entry,proxy):
         code=await asyncio.wait_for(process.wait(),max(.01,15-(time.monotonic()-started)))
         await errtask
         info=''.join(stderr); codec=re.search(r'Video:\s*([^ ,]+)',info); resolution=re.search(r'\b(\d{2,5}x\d{2,5})\b',info)
-        ok=code==0 and frames>0 and media>=7
+        ok=code==0 and frames>0 and media>=7 and first is not None and first<=8
         result.update(success=ok,reason='ok' if ok else ('http_denied' if re.search(r'401|403|Forbidden|Unauthorized',info,re.I) else 'no_video' if 'does not contain any stream' in info else 'decode_incomplete_or_error'),codec=codec[1] if codec else None,resolution=resolution[1] if resolution else None,first_frame_seconds=round(first,3) if first is not None else None,frames=frames,decoded_seconds=media)
     except asyncio.TimeoutError:result['reason']='first_frame_timeout' if first is None else 'total_timeout'
     except Exception:result['reason']='network_or_decoder_error'
@@ -121,7 +122,7 @@ async def run(args):
     for ident in unique:
         unique[ident]['excluded']=all(e['excluded'] for e in entries if e['id']==ident)
     if args.mode=='valid':selected=[e for e in selected if previous.get(e['id'],{}).get('success')]
-    if args.mode=='incremental':selected=[e for e in selected if e['id'] not in previous]
+    if args.mode=='incremental':selected=[e for e in selected if e['id'] not in previous or (previous[e['id']].get('success') and (not previous[e['id']].get('codec') or not previous[e['id']].get('resolution')))]
     if args.mode=='sample':selected=selected[:args.sample_size]
     state={k:v for k,v in previous.items() if k in unique}; sem=asyncio.Semaphore(8); domains={}
     with SafeProxy() as proxy:
