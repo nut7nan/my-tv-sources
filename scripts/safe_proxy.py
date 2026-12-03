@@ -55,14 +55,18 @@ def vetted(url, stop_event=None):
 
 
 class PinnedHTTP(http.client.HTTPConnection):
-    def __init__(self, host, port, ip, secure):
+    def __init__(self, host, port, ip, secure, stop_event=None):
         super().__init__(host, port, timeout=5)
         self.ip, self.secure = ip, secure
+        self.stop_event = stop_event
 
     def connect(self):
+        if self.stop_event is not None and self.stop_event.is_set():raise OSError('relay closed')
         sock = socket.create_connection((self.ip, self.port), timeout=5)
         try:
+            if self.stop_event is not None and self.stop_event.is_set():raise OSError('relay closed')
             self.sock = ssl.create_default_context().wrap_socket(sock, server_hostname=self.host) if self.secure else sock
+            if self.stop_event is not None and self.stop_event.is_set():raise OSError('relay closed')
         except BaseException:
             sock.close()
             raise
@@ -141,9 +145,12 @@ class SafeProxy:
                 if self.stop_event.is_set() or time.monotonic()>=deadline: raise TimeoutError('domain concurrency limit')
             if self.stop_event.is_set():
                 gate.release();raise ValueError('relay closed')
-            conn = PinnedHTTP(p.hostname, port, ip, p.scheme == 'https')
+            conn = PinnedHTTP(p.hostname, port, ip, p.scheme == 'https', self.stop_event)
             conn.gate = gate
-            with self.lock: self.connections.add(conn)
+            with self.lock:
+                if self.closed:
+                    gate.release();raise ValueError('relay closed')
+                self.connections.add(conn)
             try:
                 conn.request('GET', (p.path or '/')+('?' + p.query if p.query else ''), headers=headers)
                 # HTTP/1.0 getresponse() can detach conn.sock while response owns it.
