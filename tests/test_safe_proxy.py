@@ -9,7 +9,7 @@ from safe_proxy import vetted, headers_safe, SafeProxy
 
 class SecurityTests(unittest.TestCase):
     def test_private_dns(self):
-        for ip in ['127.0.0.1','10.0.0.1','169.254.169.254','::1','192.168.0.1','100.64.0.1']:
+        for ip in ['127.0.0.1','10.0.0.1','169.254.169.254','::1','192.168.0.1','100.64.0.1','224.0.0.1','ff02::1','2002:0a00:0001::1']:
             with patch('safe_proxy.resolve_ips',return_value=[ip]):
                 with self.assertRaises(ValueError): vetted('http://example.com/live')
     def test_mixed_dns(self):

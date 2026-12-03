@@ -49,7 +49,7 @@ def vetted(url, stop_event=None):
         raise ValueError('unsupported or credential-bearing URL')
     port = p.port or (443 if p.scheme == 'https' else 80)
     ips = resolve_ips(p.hostname, port, stop_event)
-    if not ips or any(not ipaddress.ip_address(ip).is_global for ip in ips):
+    if not ips or any(not ipaddress.ip_address(ip).is_global or ipaddress.ip_address(ip).is_multicast or ipaddress.ip_address(ip).is_reserved or (isinstance(ipaddress.ip_address(ip),ipaddress.IPv6Address) and (ipaddress.ip_address(ip).sixtofour is not None or ipaddress.ip_address(ip).teredo is not None)) for ip in ips):
         raise ValueError('non-public destination')
     return p, port, ips[0]
 
