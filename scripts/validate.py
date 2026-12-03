@@ -68,7 +68,7 @@ async def probe(entry,proxy):
         errtask=asyncio.create_task(errors())
         while True:
             elapsed=time.monotonic()-started
-            deadline=20-elapsed if first is not None else min(8-elapsed,20-elapsed)
+            deadline=15-elapsed if first is not None else min(8-elapsed,15-elapsed)
             if deadline<=0:raise asyncio.TimeoutError()
             b=await asyncio.wait_for(process.stdout.readline(),deadline)
             if not b:break
@@ -79,7 +79,7 @@ async def probe(entry,proxy):
             if k=='out_time_us':
                 try:media=int(v)/1000000
                 except ValueError:pass
-        code=await asyncio.wait_for(process.wait(),max(.01,20-(time.monotonic()-started)))
+        code=await asyncio.wait_for(process.wait(),max(.01,15-(time.monotonic()-started)))
         await errtask
         info=''.join(stderr); codec=re.search(r'Video:\s*([^ ,]+)',info); resolution=re.search(r'\b(\d{2,5}x\d{2,5})\b',info)
         ok=code==0 and frames>0 and media>=7
@@ -133,16 +133,25 @@ async def run(args):
                     with proxy.session() as attempt_proxy:r=await probe(e,attempt_proxy)
                 if r['success'] or e['excluded'] or r['reason'] in ('unsupported_protocol','private_or_unsupported_request'):break
             r['attempts']=attempt+1;state[e['id']]=r
-        # Bounded batches avoid unbounded pending subprocesses.
-        for start in range(0,len(selected),128):
-            await asyncio.gather(*(check(e) for e in selected[start:start+128]))
-            (reportdir/'progress.json').write_text(json.dumps({'mode':args.mode,'completed':min(start+128,len(selected)),'total':len(selected),'published':False}),encoding='utf-8')
+        # Queue bounded-network probes; delayed retries never occupy worker slots.
+        tasks=[asyncio.create_task(check(e)) for e in selected]
+        try:
+            for completed,task in enumerate(asyncio.as_completed(tasks),1):
+                await task
+                if completed%128==0 or completed==len(tasks):
+                    progress={'mode':args.mode,'completed':completed,'total':len(selected),'published':False}
+                    (reportdir/'progress.json').write_text(json.dumps(progress),encoding='utf-8')
+                    print(json.dumps(progress),flush=True)
+        finally:
+            for task in tasks:
+                if not task.done():task.cancel()
+            await asyncio.gather(*tasks,return_exceptions=True)
     tested_ids={e['id'] for e in selected}
     for ident,r in state.items():r['reused_previous_result']=ident not in tested_ids
-    success={k for k,v in state.items() if v.get('success') and public_entry(unique[k])}; categories=Counter(e['category'] for e in entries if e['id'] in success)
+    success={k for k,v in state.items() if v.get('success') and public_entry(unique[k])}; categories=Counter(e['category'] for e in entries if e['id'] in success and not e['excluded'])
     now=datetime.now(timezone.utc).isoformat()
     for category in {e['category'] for e in entries}:categories.setdefault(category,0)
-    report={'time':now,'node':socket.gethostname(),'network_scope':'GitHub Actions node only; not mainland China playback','mode':args.mode,'original_channels':len({e['name'] for e in entries}),'original_lines':len(entries),'unique_lines':len(unique),'tested':len(selected),'success':len(success),'failed':sum(not v.get('success') for v in state.values()),'success_rate':len(success)/len(unique) if unique else 0,'categories':dict(categories),'new':sum(k not in previous for k in state),'recovered':sum(k in previous and not previous[k].get('success') for k in success),'lost':sum(previous.get(k,{}).get('success') and not v.get('success') for k,v in state.items()),'failure_reasons':dict(Counter(v.get('reason') for v in state.values() if not v.get('success'))),'details':{k:{**v,'channels':sorted({e['name'] for e in entries if e['id']==k}),'categories':sorted({e['category'] for e in entries if e['id']==k})} for k,v in state.items()},'published':False}
+    report={'time':now,'node':socket.gethostname(),'network_scope':'GitHub Actions node only; not mainland China playback','mode':args.mode,'original_channels':len({e['name'] for e in entries}),'original_lines':len(entries),'unique_lines':len(unique),'tested':len(selected),'success':len(success),'failed':sum(not v.get('success') for v in state.values()),'success_rate':len(success)/len(unique) if unique else 0,'categories':dict(categories),'new':sum(k not in previous for k in state),'recovered':sum(k in previous and not previous[k].get('success') for k in success),'lost':sum(bool(previous.get(k,{}).get('success')) and not v.get('success') for k,v in state.items()),'failure_reasons':dict(Counter(v.get('reason') for v in state.values() if not v.get('success'))),'details':{k:{**v,'channels':sorted({e['name'] for e in entries if e['id']==k}),'categories':sorted({e['category'] for e in entries if e['id']==k})} for k,v in state.items()},'published':False}
     if success and args.mode!='sample':
         output=Path('validated');output.mkdir(exist_ok=True);combined=[]
         for category in sorted({e['category'] for e in entries}):

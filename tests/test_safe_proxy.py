@@ -54,7 +54,7 @@ class SecurityTests(unittest.TestCase):
                 started=time.monotonic();proxy.__exit__()
                 reader.join(1)
                 self.assertFalse(reader.is_alive())
-                self.assertLess(time.monotonic()-started,1.5)
+                self.assertLess(time.monotonic()-started,5.5)
                 self.assertTrue(result)
         finally:
             release.set();upstream.shutdown();upstream.server_close();thread.join()

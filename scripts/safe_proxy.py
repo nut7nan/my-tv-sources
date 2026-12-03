@@ -17,25 +17,38 @@ from urllib.parse import urlsplit, urljoin
 _dns_lock = threading.Lock()
 _dns_cache = {}
 
-def resolve_ips(host, port):
+def resolve_ips(host, port, stop_event=None):
     """Bound DNS to a killable child rather than leaking blocked resolver threads."""
     cache_key = (host, port)
     with _dns_lock:
         cached = _dns_cache.get(cache_key)
         if cached and time.monotonic() - cached[0] < 30: return cached[1]
     script = 'import socket,json,sys;print(json.dumps(list(dict.fromkeys(x[4][0] for x in socket.getaddrinfo(sys.argv[1],int(sys.argv[2]),type=socket.SOCK_STREAM)))))'
-    result = subprocess.run([sys.executable, '-c', script, host, str(port)], capture_output=True, timeout=5, check=True)
-    ips = json.loads(result.stdout)
+    process = subprocess.Popen([sys.executable, '-c', script, host, str(port)], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    deadline=time.monotonic()+5
+    try:
+        while True:
+            if (stop_event is not None and stop_event.is_set()) or time.monotonic()>=deadline:
+                raise TimeoutError('DNS cancelled or timed out')
+            try:
+                output,_=process.communicate(timeout=.1)
+                break
+            except subprocess.TimeoutExpired: pass
+        if process.returncode: raise ValueError('DNS resolution failed')
+        ips = json.loads(output)
+    finally:
+        if process.poll() is None: process.kill()
+        process.communicate()
     with _dns_lock: _dns_cache[cache_key] = (time.monotonic(), ips)
     return ips
 
 
-def vetted(url):
+def vetted(url, stop_event=None):
     p = urlsplit(url)
     if p.scheme not in ('http', 'https') or not p.hostname or p.username or p.password:
         raise ValueError('unsupported or credential-bearing URL')
     port = p.port or (443 if p.scheme == 'https' else 80)
-    ips = resolve_ips(p.hostname, port)
+    ips = resolve_ips(p.hostname, port, stop_event)
     if not ips or any(not ipaddress.ip_address(ip).is_global for ip in ips):
         raise ValueError('non-public destination')
     return p, port, ips[0]
@@ -76,6 +89,7 @@ class SafeProxy:
         self.clients = set()
         self.domains = self._domain_gates
         self.closed = False
+        self.stop_event = threading.Event()
 
     def session(self):
         """Isolated probe relay; leaving context aborts all its upstream sockets."""
@@ -119,10 +133,14 @@ class SafeProxy:
 
     def fetch(self, url, headers):
         for _ in range(6):
-            p, port, ip = vetted(url)
+            p, port, ip = vetted(url, self.stop_event)
             if self.closed: raise ValueError('relay closed')
             with self._domain_lock: gate = self.domains[p.hostname.lower()]
-            if not gate.acquire(timeout=5): raise TimeoutError('domain concurrency limit')
+            deadline=time.monotonic()+5
+            while not gate.acquire(timeout=.1):
+                if self.stop_event.is_set() or time.monotonic()>=deadline: raise TimeoutError('domain concurrency limit')
+            if self.stop_event.is_set():
+                gate.release();raise ValueError('relay closed')
             conn = PinnedHTTP(p.hostname, port, ip, p.scheme == 'https')
             conn.gate = gate
             with self.lock: self.connections.add(conn)
@@ -161,10 +179,21 @@ class SafeProxy:
                     if not target: self.send_error(404); return
                     url, headers = target
                     conn, response, final = owner.fetch(url, headers)
-                    first = response.read(4096)
+                    first = response.read1(4096)
+                    prefix_deadline=time.monotonic()+5
+                    while len(first)<16 and not owner.closed:
+                        if time.monotonic()>=prefix_deadline: raise TimeoutError('media prefix timeout')
+                        more=response.read1(4096-len(first))
+                        if not more: break
+                        first+=more
                     content_type = response.getheader('Content-Type', '')
                     if first.lstrip(b'\xef\xbb\xbf\r\n ').startswith(b'#EXTM3U'):
-                        data = first + response.read(2_000_001)
+                        data=first;playlist_deadline=time.monotonic()+5
+                        while len(data)<=2_000_000 and not owner.closed:
+                            if time.monotonic()>=playlist_deadline: raise TimeoutError('playlist read timeout')
+                            chunk=response.read1(min(65536,2_000_001-len(data)))
+                            if not chunk: break
+                            data+=chunk
                         if len(data) > 2_000_000: raise ValueError('playlist too large')
                         data = owner.rewrite(data.decode('utf-8-sig'), final, headers)
                         self.send_response(200); self.send_header('Content-Type','application/vnd.apple.mpegurl')
@@ -174,8 +203,8 @@ class SafeProxy:
                             raise ValueError('unsupported manifest')
                         self.send_response(200); self.send_header('Content-Type','application/octet-stream'); self.end_headers()
                         self.wfile.write(first)
-                        while True:
-                            chunk = response.read(65536)
+                        while not owner.closed:
+                            chunk = response.read1(65536)
                             if not chunk: break
                             self.wfile.write(chunk)
                 except Exception:
@@ -188,7 +217,12 @@ class SafeProxy:
                         conn.gate.release()
                         with owner.lock: owner.connections.discard(conn)
         class Server(http.server.ThreadingHTTPServer):
-            daemon_threads = True
+            daemon_threads = False
+            block_on_close = True
+            def get_request(self):
+                request, address = super().get_request()
+                request.settimeout(5)
+                return request,address
         self.server = Server(('127.0.0.1',0), Handler)
         self.thread = threading.Thread(target=lambda: self.server.serve_forever(poll_interval=.05), daemon=True)
         self.thread.start()
@@ -196,6 +230,7 @@ class SafeProxy:
 
     def __exit__(self, *args):
         self.closed = True
+        self.stop_event.set()
         with self.lock: connections = list(self.connections)
         for conn in connections: self.abort(conn)
         with self.lock: clients = list(self.clients)
