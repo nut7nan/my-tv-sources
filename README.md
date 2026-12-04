@@ -41,7 +41,7 @@ iptv-org 英语来源保留非音乐频道。美国、英国和加拿大列表�
 
 ## 运行与限制
 
-本地频道地区索引：[regional/index.json](regional/index.json)。
+本地频道地区索引（历史快照，已停止每日更新）：[regional/index.json](regional/index.json)。
 
 独立真实播放检测说明：[云端检测](docs/playback-validation.md)，有效订阅位于validated/all.m3u；原始列表保持不变。
 
