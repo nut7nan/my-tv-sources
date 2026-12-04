@@ -37,6 +37,8 @@ iptv-org 英语来源保留非音乐频道。美国、英国和加拿大列表�
 
 ## 运行与限制
 
+本地频道地区索引：[regional/index.json](regional/index.json)。
+
 独立真实播放检测说明：[云端检测](docs/playback-validation.md)，有效订阅位于validated/all.m3u；原始列表保持不变。
 
 Actions → Daily IPTV → Run workflow 可手动运行。每个来源30秒超时、12MB上限，任一来源失败或英语名单完全无匹配则保留上次完整列表并记录失败。部分频道缺失时报告missing，下次重试，不用相似频道替代。reports/latest.json记录来源过滤、重复及分类数量。
