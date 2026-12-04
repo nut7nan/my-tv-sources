@@ -93,3 +93,5 @@ http://A/ku9/js/web.js?id=https://www.gdtv.cn/tvChannelDetail/43
 http://59.172.112.202:8000/hls/23/index.m3u8
 #EXTINF:-1 group-title="广东省",广东卫视
 http://mg.cttv.vip/608831231
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="" group-title="广东省",广东卫视
+http://118.81.195.79:9003/hls/26/index.m3u8

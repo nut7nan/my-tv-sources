@@ -79,3 +79,5 @@ http://117.66.250.157:5003/relay/ysp-fjdnhz.m3u8
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002484
 #EXTINF:-1 group-title="福建省",东南卫视
 http://mg.cttv.vip/849116810
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="" group-title="福建省",东南卫视
+http://118.81.195.79:9003/hls/24/index.m3u8

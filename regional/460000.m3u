@@ -77,3 +77,5 @@ http://A/ku9/js/web.js?id=http://tc.hnntv.cn/
 http://111.8.224.6:9999/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="海南省",海南卫视
 http://mg.cttv.vip/947472502
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="" group-title="海南省",海南卫视
+http://118.81.195.79:9003/hls/28/index.m3u8

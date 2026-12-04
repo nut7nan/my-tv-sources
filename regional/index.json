@@ -21,7 +21,7 @@
       ],
       "playlist": "120000.m3u",
       "channel_count": 1,
-      "line_count": 33
+      "line_count": 44
     },
     "130000": {
       "name": "河北省",
@@ -32,7 +32,7 @@
       ],
       "playlist": "130000.m3u",
       "channel_count": 1,
-      "line_count": 41
+      "line_count": 42
     },
     "140000": {
       "name": "山西省",
@@ -43,7 +43,7 @@
       ],
       "playlist": "140000.m3u",
       "channel_count": 1,
-      "line_count": 38
+      "line_count": 40
     },
     "150000": {
       "name": "内蒙古自治区",
@@ -54,7 +54,7 @@
       ],
       "playlist": "150000.m3u",
       "channel_count": 6,
-      "line_count": 45
+      "line_count": 49
     },
     "210000": {
       "name": "辽宁省",
@@ -65,7 +65,7 @@
       ],
       "playlist": "210000.m3u",
       "channel_count": 1,
-      "line_count": 36
+      "line_count": 45
     },
     "220000": {
       "name": "吉林省",
@@ -76,7 +76,7 @@
       ],
       "playlist": "220000.m3u",
       "channel_count": 1,
-      "line_count": 43
+      "line_count": 44
     },
     "230000": {
       "name": "黑龙江省",
@@ -87,7 +87,7 @@
       ],
       "playlist": "230000.m3u",
       "channel_count": 1,
-      "line_count": 39
+      "line_count": 41
     },
     "310000": {
       "name": "上海市",
@@ -98,7 +98,7 @@
       ],
       "playlist": "310000.m3u",
       "channel_count": 1,
-      "line_count": 40
+      "line_count": 41
     },
     "320000": {
       "name": "江苏省",
@@ -109,7 +109,7 @@
       ],
       "playlist": "320000.m3u",
       "channel_count": 1,
-      "line_count": 41
+      "line_count": 52
     },
     "330000": {
       "name": "浙江省",
@@ -120,7 +120,7 @@
       ],
       "playlist": "330000.m3u",
       "channel_count": 1,
-      "line_count": 41
+      "line_count": 52
     },
     "340000": {
       "name": "安徽省",
@@ -142,7 +142,7 @@
       ],
       "playlist": "350000.m3u",
       "channel_count": 1,
-      "line_count": 40
+      "line_count": 41
     },
     "360000": {
       "name": "江西省",
@@ -153,7 +153,7 @@
       ],
       "playlist": "360000.m3u",
       "channel_count": 1,
-      "line_count": 43
+      "line_count": 54
     },
     "370000": {
       "name": "山东省",
@@ -164,7 +164,7 @@
       ],
       "playlist": "370000.m3u",
       "channel_count": 1,
-      "line_count": 38
+      "line_count": 48
     },
     "410000": {
       "name": "河南省",
@@ -175,7 +175,7 @@
       ],
       "playlist": "410000.m3u",
       "channel_count": 1,
-      "line_count": 45
+      "line_count": 46
     },
     "420000": {
       "name": "湖北省",
@@ -186,7 +186,7 @@
       ],
       "playlist": "420000.m3u",
       "channel_count": 1,
-      "line_count": 44
+      "line_count": 45
     },
     "430000": {
       "name": "湖南省",
@@ -208,7 +208,7 @@
       ],
       "playlist": "440000.m3u",
       "channel_count": 1,
-      "line_count": 47
+      "line_count": 48
     },
     "450000": {
       "name": "广西壮族自治区",
@@ -219,7 +219,7 @@
       ],
       "playlist": "450000.m3u",
       "channel_count": 1,
-      "line_count": 42
+      "line_count": 43
     },
     "460000": {
       "name": "海南省",
@@ -230,7 +230,7 @@
       ],
       "playlist": "460000.m3u",
       "channel_count": 1,
-      "line_count": 39
+      "line_count": 40
     },
     "500000": {
       "name": "重庆市",
@@ -241,7 +241,7 @@
       ],
       "playlist": "500000.m3u",
       "channel_count": 1,
-      "line_count": 35
+      "line_count": 36
     },
     "510000": {
       "name": "四川省",
@@ -252,7 +252,7 @@
       ],
       "playlist": "510000.m3u",
       "channel_count": 1,
-      "line_count": 39
+      "line_count": 44
     },
     "520000": {
       "name": "贵州省",
@@ -263,7 +263,7 @@
       ],
       "playlist": "520000.m3u",
       "channel_count": 1,
-      "line_count": 39
+      "line_count": 43
     },
     "530000": {
       "name": "云南省",
@@ -274,7 +274,7 @@
       ],
       "playlist": "530000.m3u",
       "channel_count": 1,
-      "line_count": 38
+      "line_count": 45
     },
     "540000": {
       "name": "西藏自治区",
@@ -285,7 +285,7 @@
       ],
       "playlist": "540000.m3u",
       "channel_count": 1,
-      "line_count": 34
+      "line_count": 37
     },
     "610000": {
       "name": "陕西省",
@@ -296,7 +296,7 @@
       ],
       "playlist": "610000.m3u",
       "channel_count": 1,
-      "line_count": 49
+      "line_count": 52
     },
     "620000": {
       "name": "甘肃省",
@@ -307,7 +307,7 @@
       ],
       "playlist": "620000.m3u",
       "channel_count": 1,
-      "line_count": 34
+      "line_count": 35
     },
     "630000": {
       "name": "青海省",
@@ -318,7 +318,7 @@
       ],
       "playlist": "630000.m3u",
       "channel_count": 1,
-      "line_count": 38
+      "line_count": 40
     },
     "640000": {
       "name": "宁夏回族自治区",
@@ -329,7 +329,7 @@
       ],
       "playlist": "640000.m3u",
       "channel_count": 1,
-      "line_count": 43
+      "line_count": 49
     },
     "650000": {
       "name": "新疆维吾尔自治区",
@@ -340,7 +340,7 @@
       ],
       "playlist": "650000.m3u",
       "channel_count": 1,
-      "line_count": 32
+      "line_count": 38
     },
     "150800": {
       "name": "巴彦淖尔市",

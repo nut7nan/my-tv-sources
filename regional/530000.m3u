@@ -75,3 +75,17 @@ http://117.66.250.157:5003/relay/ysp-ynws.m3u8
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600190402
 #EXTINF:-1 group-title="云南省",云南卫视
 http://A/ku9/js/web.js?id=https://www.yntv.cn/live.html
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="" group-title="云南省",云南卫视
+http://183.207.248.71/cntv/live1/yunnanstv/yunnanstv
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="" group-title="云南省",云南卫视
+http://39.134.115.163:8080/PLTV/88888910/224/3221225664/index.m3u8
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="" group-title="云南省",云南卫视
+http://183.207.248.71/gitv/live1/G_YUNNAN/G_YUNNAN
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="" group-title="云南省",云南卫视
+http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225591/index.m3u8
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="" group-title="云南省",云南卫视
+http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221225838/index.m3u8
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="" group-title="云南省",云南卫视
+http://223.110.245.173/PLTV/4/224/3221225838/index.m3u8
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="" group-title="云南省",云南卫视
+http://112.25.48.68/live/program/live/ynws/1300000/mnf.m3u8

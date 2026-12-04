@@ -87,3 +87,5 @@ http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/431
 http://59.172.112.202:8000/hls/17/index.m3u8
 #EXTINF:-1 group-title="湖北省",湖北卫视
 http://mg.cttv.vip/947472496
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="" group-title="湖北省",湖北卫视
+http://118.81.195.79:9003/hls/32/index.m3u8

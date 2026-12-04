@@ -83,3 +83,5 @@ http://117.66.250.157:5003/relay/ysp-gxws.m3u8
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002509
 #EXTINF:-1 group-title="广西壮族自治区",广西卫视
 http://A/ku9/js/web.js?id=https://tv.gxtv.cn/channel/channelivePlay_e7a7ab7df9fe11e88bcfe41f13b60c62.html
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="" group-title="广西壮族自治区",广西卫视
+http://118.81.195.79:9003/hls/27/index.m3u8

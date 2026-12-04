@@ -81,3 +81,5 @@ http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002493
 http://A/ku9/js/web.js?id=https://www.hebtv.com/19/19js/st/xdszb/index.shtml?index=0
 #EXTINF:-1 group-title="河北省",河北卫视
 http://mg.cttv.vip/962042070
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="" group-title="河北省",河北卫视
+http://118.81.195.79:9003/hls/29/index.m3u8

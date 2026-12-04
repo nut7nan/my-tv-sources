@@ -77,3 +77,11 @@ http://117.66.250.157:5003/relay/ysp-gzhws.m3u8
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002490
 #EXTINF:-1 group-title="贵州省",贵州卫视
 http://A/ku9/js/web.js?id=https://www.gzstv.com/tv/ch01
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="" group-title="贵州省",贵州卫视
+http://39.134.115.163:8080/PLTV/88888910/224/3221225728/index.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="" group-title="贵州省",贵州卫视
+http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="" group-title="贵州省",贵州卫视
+http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225787/index.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="" group-title="贵州省",贵州卫视
+http://125.210.152.18:9090/live/GZWSHD_H265.m3u8

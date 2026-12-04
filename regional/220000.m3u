@@ -85,3 +85,5 @@ http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600190405
 http://A/ku9/js/web.js?id=https://www.jlntv.cn/tv
 #EXTINF:-1 group-title="吉林省",吉林卫视
 http://mg.cttv.vip/947472500
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="" group-title="吉林省",吉林卫视
+http://118.81.195.79:9003/hls/34/index.m3u8

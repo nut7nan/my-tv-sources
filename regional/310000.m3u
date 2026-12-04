@@ -79,3 +79,5 @@ http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002483
 http://59.172.112.202:8000/hls/21/index.m3u8
 #EXTINF:-1 group-title="上海市",东方卫视
 http://mg.cttv.vip/651632648
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="" group-title="上海市",东方卫视
+http://118.81.195.79:9003/hls/23/index.m3u8

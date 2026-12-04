@@ -75,3 +75,7 @@ http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600190406
 http://A/ku9/js/web.js?id=https://www.qhbtv.com/new_index/live/folder2646/
 #EXTINF:-1 group-title="青海省",青海卫视
 http://mg.cttv.vip/947472506
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="" group-title="青海省",青海卫视
+http://39.134.115.163:8080/PLTV/88888910/224/3221225727/index.m3u8
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="" group-title="青海省",青海卫视
+http://112.25.48.68/live/program/live/qhws/1300000/mnf.m3u8

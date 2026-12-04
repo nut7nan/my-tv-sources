@@ -67,3 +67,5 @@ http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
 http://gslbserv.itv.cmvideo.cn:80/8938598377512027715/1.m3u8?channel-id=ystenlive&Contentid=8938598377512027715&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="甘肃省",甘肃卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600190408
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="" group-title="甘肃省",甘肃卫视
+http://118.81.195.79:9003/hls/25/index.m3u8

@@ -32,6 +32,10 @@ iptv-org 英语来源保留非音乐频道。美国、英国和加拿大列表�
 - Guovin IPv4: https://guovin.github.io/iptv-api/ipv4.m3u
 - Best-fan IPTV: https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all_status.m3u8
 - bang359/dsj: https://raw.githubusercontent.com/bang359/dsj/main/dsj.txt, https://raw.githubusercontent.com/bang359/dsj/main/dsjcs.txt, https://raw.githubusercontent.com/bang359/dsj/main/dsjcs1.txt, https://raw.githubusercontent.com/bang359/dsj/main/iphone.txt, https://raw.githubusercontent.com/bang359/dsj/main/ku9.txt, https://raw.githubusercontent.com/bang359/dsj/main/yc.txt
+- cupid940322: https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local.m3u8
+- cs3306: https://raw.githubusercontent.com/cs3306/IPTV-Sources/main/data/output/iptv_collection.m3u
+- chaniug.github.io iptv-cn.m3u: https://chaniug.github.io/IPTV-Collector/iptv-cn.m3u
+- iptv-org.github.io cn.m3u: https://iptv-org.github.io/iptv/countries/cn.m3u
 - iptv-org English selected: https://iptv-org.github.io/iptv/languages/eng.m3u
 - iptv-org countries selected: https://iptv-org.github.io/iptv/countries/us.m3u, https://iptv-org.github.io/iptv/countries/uk.m3u, https://iptv-org.github.io/iptv/countries/ca.m3u
 
@@ -41,6 +45,6 @@ iptv-org 英语来源保留非音乐频道。美国、英国和加拿大列表�
 
 独立真实播放检测说明：[云端检测](docs/playback-validation.md)，有效订阅位于validated/all.m3u；原始列表保持不变。
 
-Actions → Daily IPTV → Run workflow 可手动运行。每个来源30秒超时、12MB上限，任一来源失败或英语名单完全无匹配则保留上次完整列表并记录失败。部分频道缺失时报告missing，下次重试，不用相似频道替代。reports/latest.json记录来源过滤、重复及分类数量。
+Actions → Daily IPTV → Run workflow 可手动运行。每个来源30秒超时、12MB上限，必需来源失败或英语名单完全无匹配则保留上次完整列表并记录失败。补充来源失败时跳过并写入 supplemental_failures。部分频道缺失时报告missing，下次重试，不用相似频道替代。reports/latest.json记录来源过滤、重复及分类数量。
 
 仅schedule及workflow_dispatch触发，contents: write最小权限，自动提交[skip ci]避免循环。列表合并不代表视频可播放；地域、鉴权、播放器及运营商可能影响播放。公开链接与上游代码许可证不等于逐流授权，请在相应许可范围内使用。

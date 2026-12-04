@@ -69,3 +69,5 @@ http://gslbserv.itv.cmvideo.cn:80/4995134319251569870/1.m3u8?channel-id=ystenliv
 http://117.66.250.157:5003/relay/ysp-cqws.m3u8
 #EXTINF:-1 group-title="重庆市",重庆卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002531
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="" group-title="重庆市",重庆卫视
+http://118.81.195.79:9003/hls/22/index.m3u8
