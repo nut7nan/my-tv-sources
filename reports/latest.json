@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-04T08:55:15.548314+00:00",
+  "time": "2026-12-04T23:08:16.700517+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
@@ -52,44 +52,44 @@
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "channel-list",
       "entries": 1261,
-      "added": 321,
-      "duplicates": 59,
+      "added": 314,
+      "duplicates": 66,
       "invalid": 3,
       "filtered": 881
     },
     {
       "source": "bang359/dsj / dsjcs1.txt",
       "scope": "channel-list",
-      "entries": 1313,
-      "added": 30,
-      "duplicates": 365,
+      "entries": 1316,
+      "added": 31,
+      "duplicates": 366,
       "invalid": 3,
-      "filtered": 918
+      "filtered": 919
     },
     {
       "source": "bang359/dsj / iphone.txt",
       "scope": "channel-list",
-      "entries": 106,
-      "added": 39,
-      "duplicates": 2,
+      "entries": 90,
+      "added": 50,
+      "duplicates": 4,
       "invalid": 0,
-      "filtered": 65
+      "filtered": 36
     },
     {
       "source": "bang359/dsj / ku9.txt",
       "scope": "channel-list",
-      "entries": 717,
-      "added": 135,
+      "entries": 712,
+      "added": 134,
       "duplicates": 1,
-      "invalid": 116,
-      "filtered": 581
+      "invalid": 115,
+      "filtered": 577
     },
     {
       "source": "bang359/dsj / yc.txt",
       "scope": "channel-list",
       "entries": 643,
-      "added": 44,
-      "duplicates": 89,
+      "added": 43,
+      "duplicates": 90,
       "invalid": 2,
       "filtered": 510
     },
@@ -105,11 +105,11 @@
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 6241,
-      "added": 5,
+      "entries": 6232,
+      "added": 7,
       "duplicates": 41,
       "invalid": 0,
-      "filtered": 6195
+      "filtered": 6184
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -132,15 +132,15 @@
   ],
   "total_channels": 193,
   "new_channels": 0,
-  "total_lines": 3084,
+  "total_lines": 3089,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 898
+      "lines": 915
     },
     "local": {
       "channels": 27,
-      "lines": 1206
+      "lines": 1203
     },
     "hmt": {
       "channels": 12,
@@ -152,11 +152,11 @@
     },
     "other": {
       "channels": 48,
-      "lines": 651
+      "lines": 641
     },
     "Documentary-EN": {
       "channels": 25,
-      "lines": 26
+      "lines": 27
     },
     "Sports-EN": {
       "channels": 28,
@@ -183,7 +183,7 @@
     "categories": {
       "Documentary-EN": {
         "channels": 23,
-        "lines": 23
+        "lines": 24
       },
       "Sports-EN": {
         "channels": 26,
@@ -254,7 +254,7 @@
     "categories": {
       "Documentary-EN": {
         "channels": 25,
-        "lines": 26
+        "lines": 27
       },
       "Sports-EN": {
         "channels": 28,

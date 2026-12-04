@@ -46,8 +46,6 @@ http://go.bkpcp.top/mg/dzdy
 #EXTINF:-1 group-title="其他",CHC动作电影
 http://k.061899.xyz/k.php?id=dzdy
 #EXTINF:-1 group-title="其他",CHC动作电影
-http://114.228.118.193:7788/644368714
-#EXTINF:-1 group-title="其他",CHC动作电影
 https://surl.top/k6msyM
 #EXTINF:-1 group-title="其他",CHC动作电影
 rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000523
@@ -99,8 +97,6 @@ http://go.bkpcp.top/mg/jtyy
 http://k.061899.xyz/k.php?id=jtyy
 #EXTINF:-1 group-title="其他",CHC家庭影院
 http://120.238.84.45:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="其他",CHC家庭影院
-http://114.228.118.193:7788/644368373
 #EXTINF:-1 group-title="其他",CHC家庭影院
 https://surl.top/ssvtQx
 #EXTINF:-1 group-title="其他",CHC家庭影院
@@ -155,8 +151,6 @@ http://k.061899.xyz/k.php?id=ymdy
 http://101.43.82.170:1234/952383261
 #EXTINF:-1 group-title="其他",CHC影迷电影
 http://112.27.5.218:9901/tsfile/live/faacts/1038_1.m3u8
-#EXTINF:-1 group-title="其他",CHC影迷电影
-http://114.228.118.193:7788/952383261
 #EXTINF:-1 group-title="其他",CHC影迷电影
 https://surl.top/5pXHcP
 #EXTINF:-1 group-title="其他",CHC影迷电影
@@ -594,8 +588,6 @@ http://k.061899.xyz/k.php?id=jjkt
 #EXTINF:-1 group-title="其他",嘉佳卡通
 http://zmgd.zyrnet.com:8888/hls/74/index.m3u8
 #EXTINF:-1 group-title="其他",嘉佳卡通
-http://114.228.118.193:7788/614952364
-#EXTINF:-1 group-title="其他",嘉佳卡通
 http://120.238.84.45:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="其他",嘉佳卡通
 https://tv.ygo233.top/relay/gdtv-66.m3u8
@@ -631,8 +623,6 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477088.m3u8
 http://k.061899.xyz/k.php?id=cgtnjl
 #EXTINF:-1 group-title="其他",CGTN纪录
 http://gslbserv.itv.cmvideo.cn:80/8428799834696888424/1.m3u8?channel-id=ystenlive&Contentid=8428799834696888424&livemode=1&stbId=toShengfen&mode=1
-#EXTINF:-1 group-title="其他",CGTN纪录
-http://117.66.250.157:5003/relay/ysp-cgtnwyjl.m3u8
 #EXTINF:-1 group-title="其他",CGTN纪录
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600084781
 #EXTINF:-1 tvg-name="CGTN纪录" tvg-id="CGTN纪录" tvg-logo="https://tb.zbds.top/logo/CGTN纪录.png" group-title="其他",CGTN纪录
@@ -696,10 +686,6 @@ http://zmgd.zyrnet.com:8888/hls/16/index.m3u8
 #EXTINF:-1 group-title="其他",CETV1
 http://120.237.39.10:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="其他",CETV1
-http://114.228.118.193:7788/923287154
-#EXTINF:-1 group-title="其他",CETV1
-http://117.66.250.157:5003/relay/ysp-cetv1.m3u8
-#EXTINF:-1 group-title="其他",CETV1
 http://A/ku9/js/web.js?id=https://tv.gxtv.cn/channel/channelivePlay_ffa6b6e1b32b4a16a73eb3ef66f8bfc7.html
 #EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="" group-title="其他",CETV1
 http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV
@@ -745,8 +731,6 @@ http://k.061899.xyz/k.php?id=cetv2
 http://ahmaslt.sohu.blog:8000/hls/21/index.m3u8
 #EXTINF:-1 group-title="其他",CETV2
 http://zmgd.zyrnet.com:8888/hls/49/index.m3u8
-#EXTINF:-1 group-title="其他",CETV2
-http://114.228.118.193:7788/923287211
 #EXTINF:-1 group-title="其他",CETV2
 http://A/ku9/js/web.js?id=https://tv.gxtv.cn/channel/channelivePlay_80d0ffb42c114eaf9663708629ff0a3e.html
 #EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="" group-title="其他",CETV2
@@ -806,8 +790,6 @@ http://ahmaslt.sohu.blog:8000/hls/22/index.m3u8
 #EXTINF:-1 group-title="其他",CETV4
 http://zmgd.zyrnet.com:8888/hls/70/index.m3u8
 #EXTINF:-1 group-title="其他",CETV4
-http://114.228.118.193:7788/923287339
-#EXTINF:-1 group-title="其他",CETV4
 http://A/ku9/js/web.js?id=https://tv.gxtv.cn/channel/channelivePlay_67eace939278435bb4bca90800fb4225.html
 #EXTINF:-1 group-title="其他",山东教育卫视
 http://ahmaslt.sohu.blog:8000/hls/57/index.m3u8
@@ -815,6 +797,8 @@ http://ahmaslt.sohu.blog:8000/hls/57/index.m3u8
 http://gslbserv.itv.cmvideo.cn:80/7341476808603780321/1.m3u8?channel-id=ystenlive&Contentid=7341476808603780321&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="其他",山东教育卫视
 http://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
+#EXTINF:-1 group-title="其他",山东教育卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8
 #EXTINF:-1  tvg-name="第一财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/第一财经.png" group-title="其他",第一财经
 http://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
 #EXTINF:-1  tvg-name="第一财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/第一财经.png" group-title="其他",第一财经
@@ -874,9 +858,7 @@ http://116.77.33.98:44330/tsfile/live/1003_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="其他",CGTN
 https://0472.org/hls/cgtn.m3u8
 #EXTINF:-1 group-title="其他",CGTN
-http://114.228.118.193:7788/609017205
-#EXTINF:-1 group-title="其他",CGTN
-http://117.66.250.157:5003/relay/ysp-cgtn.m3u8
+http://175.24.134.198:1234/609017205
 #EXTINF:-1 group-title="其他",CGTN
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600014550
 #EXTINF:-1 group-title="其他",CGTN
@@ -890,7 +872,7 @@ https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 #EXTINF:-1 group-title="其他",上海新闻综合
 http://k.061899.xyz/k.php?id=shxw
 #EXTINF:-1 group-title="其他",上海新闻综合
-http://114.228.118.193:7788/651632657
+http://175.24.134.198:1234/651632657
 #EXTINF:-1 group-title="其他",上海新闻综合
 http://A/ku9/js/web.js?id=https://live.kankanews.com/huikan?id=2
 #EXTINF:-1  tvg-name="广东新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东新闻.png" group-title="其他",广东新闻
@@ -1028,21 +1010,19 @@ http://A/ku9/js/web.js?id=https://www.gdtv.cn/tvChannelDetail/15
 #EXTINF:-1 group-title="其他",岭南戏曲
 http://38.75.136.137:98/gslb/dsdqpub/gdlnxq.m3u8?auth=testpub
 #EXTINF:-1 group-title="其他",快乐垂钓
-http://114.228.118.193:7788/961930263
+http://175.24.134.198:1234/961930263
 #EXTINF:-1 group-title="其他",快乐垂钓
 http://114.240.228.159:7788/961930263
 #EXTINF:-1 group-title="其他",快乐垂钓
 http://mg.cttv.vip/961930263
 #EXTINF:-1 group-title="其他",四海钓鱼
-http://114.228.118.193:7788/637444975
+http://175.24.134.198:1234/637444975
 #EXTINF:-1 group-title="其他",四海钓鱼
 http://114.240.228.159:7788/637444975
 #EXTINF:-1 group-title="其他",四海钓鱼
 http://mg.cttv.vip/637444975
 #EXTINF:-1 group-title="其他",国学频道
 http://117.66.250.157:5003/hntv-194
-#EXTINF:-1 group-title="其他",国学频道
-http://117.66.250.157:5003/relay/ysp-gxpd.m3u8
 #EXTINF:-1 group-title="其他",国学频道
 http://123.12.8.224:85/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="国学频道" group-title="其他",国学频道
@@ -1052,7 +1032,7 @@ http://221.7.49.226:50085/tsfile/live/0018_8.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="其他",中国天气
 http://124.165.34.10:8082/rtp/226.0.2.103:8736
 #EXTINF:-1 group-title="其他",中国天气
-http://114.228.118.193:7788/959986621
+http://175.24.134.198:1234/959986621
 #EXTINF:-1  tvg-name="广东珠江" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东珠江.png" group-title="其他",广东珠江
 http://107.150.60.122/live/gdzja.m3u8
 #EXTINF:-1  tvg-name="广东珠江" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东珠江.png" group-title="其他",广东珠江

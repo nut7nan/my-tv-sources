@@ -84,6 +84,12 @@ http://gslbserv.itv.cmvideo.cn:80/reallive-cctv1/1.m3u8?channel-id=ystenlive&Con
 #EXTINF:-1 group-title="央视",CCTV1
 http://gslbserv.itv.cmvideo.cn:80/reallive-hdcctv1/1.m3u8?channel-id=ystenlive&Contentid=reallive-hdcctv1&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视",CCTV1
+https://iptv.catvod.com/douyin/CCTV1
+#EXTINF:-1 group-title="央视",CCTV1
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XUANDONG/G_XUANDONG.m3u8
+#EXTINF:-1 group-title="央视",CCTV1
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
+#EXTINF:-1 group-title="央视",CCTV1
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600001859
 #EXTINF:-1 group-title="央视",CCTV1
 http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv1/
@@ -91,8 +97,8 @@ http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv1/
 http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=1
 #EXTINF:-1 group-title="央视",CCTV1
 http://A/ku9/js/web.js?id=https://m-live.cctvnews.cctv.com/live/landscape.html?liveRoomNumber=11200132825562653886%26toc_style_id=feeds_only_back%26share_to=copy_url%26track_id=c3e89ea6-77d8-4230-89a3-a492aa16ee4c
-#EXTINF:-1 tvg-id="572136" tvg-name="CCTV-10" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-10.png" group-title="央视",CCTV1
-http://74.91.26.218:82/live/cctv10hd.m3u8
+#EXTINF:-1 tvg-id="572136" tvg-name="CCTV-14" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="央视",CCTV1
+http://198.204.228.26/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="" group-title="央视",CCTV1
 https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
 #EXTINF:-1  tvg-name="CCTV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV2.png" group-title="央视",CCTV2
@@ -177,6 +183,8 @@ http://121.57.88.206:898/hls/2/index.m3u8
 http://gslbserv.itv.cmvideo.cn:80/8878432746825677699/1.m3u8?channel-id=wasusyt&Contentid=8878432746825677699&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视",CCTV2
 http://gslbserv.itv.cmvideo.cn:80/5353323539453949720/1.m3u8?channel-id=ystenlive&Contentid=5353323539453949720&livemode=1&stbId=toShengfen&mode=1
+#EXTINF:-1 group-title="央视",CCTV2
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 #EXTINF:-1 group-title="央视",CCTV2
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600001800
 #EXTINF:-1 group-title="央视",CCTV2
@@ -265,6 +273,8 @@ http://120.238.84.45:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
 http://gslbserv.itv.cmvideo.cn:80/8378175926191110263/1.m3u8?channel-id=ystenlive&Contentid=8378175926191110263&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视",CCTV3
 rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000391
+#EXTINF:-1 group-title="央视",CCTV3
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 #EXTINF:-1 group-title="央视",CCTV3
 http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv3/
 #EXTINF:-1 group-title="央视",CCTV3
@@ -356,6 +366,8 @@ http://120.238.84.45:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视",CCTV4
 http://gslbserv.itv.cmvideo.cn:80/8183388942203045169/1.m3u8?channel-id=ystenlive&Contentid=8183388942203045169&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视",CCTV4
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+#EXTINF:-1 group-title="央视",CCTV4
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600001814
 #EXTINF:-1 group-title="央视",CCTV4
 http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv4/
@@ -439,6 +451,8 @@ http://121.57.88.206:898/hls/5/index.m3u8
 http://gslbserv.itv.cmvideo.cn:80/reallive-cctv5/1.m3u8?channel-id=ystenlive&Contentid=reallive-cctv5&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视",CCTV5
 http://gslbserv.itv.cmvideo.cn:80/1000000004000007755/1.m3u8?channel-id=ystenlive&Contentid=1000000004000007755&livemode=1&stbId=toShengfen&mode=1
+#EXTINF:-1 group-title="央视",CCTV5
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 #EXTINF:-1 group-title="央视",CCTV5
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600001818
 #EXTINF:-1 group-title="央视",CCTV5
@@ -604,11 +618,15 @@ http://120.238.84.45:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视",CCTV6
 http://gslbserv.itv.cmvideo.cn:80/6117099895556651277/1.m3u8?channel-id=ystenlive&Contentid=6117099895556651277&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视",CCTV6
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+#EXTINF:-1 group-title="央视",CCTV6
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600108442
 #EXTINF:-1 group-title="央视",CCTV6
 http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv6/
 #EXTINF:-1 group-title="央视",CCTV6
 http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=4
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://live.fanmingming.cn/tv/CCTV6.png" tvg-id="CCTV6" group-title="央视",CCTV6
+http://222.169.85.8:9901/tsfile/live/0006_1.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn@SD" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="央视",CCTV6
 https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 #EXTINF:-1  tvg-name="CCTV7" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV7.png" group-title="央视",CCTV7
@@ -694,13 +712,13 @@ http://120.238.84.45:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视",CCTV7
 http://gslbserv.itv.cmvideo.cn:80/7050628689018054317/1.m3u8?channel-id=ystenlive&Contentid=7050628689018054317&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视",CCTV7
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+#EXTINF:-1 group-title="央视",CCTV7
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600004092
 #EXTINF:-1 group-title="央视",CCTV7
 http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv7/
 #EXTINF:-1 group-title="央视",CCTV7
 http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=5
-#EXTINF:-1 tvg-id="572486" tvg-name="CCTV-7" tvg-logo="https://i.imgur.com/CKcPMQC.png" group-title="央视",CCTV7
-http://69.30.245.50/live/cctv7.m3u8
 #EXTINF:-1  tvg-name="CCTV8" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8.png" group-title="央视",CCTV8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226008/index.m3u8
 #EXTINF:-1  tvg-name="CCTV8" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8.png" group-title="央视",CCTV8
@@ -794,6 +812,8 @@ http://121.57.88.206:898/hls/8/index.m3u8
 #EXTINF:-1 group-title="央视",CCTV8
 http://gslbserv.itv.cmvideo.cn:80/8871488051501921127/1.m3u8?channel-id=ystenlive&Contentid=8871488051501921127&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视",CCTV8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
+#EXTINF:-1 group-title="央视",CCTV8
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600001803
 #EXTINF:-1 group-title="央视",CCTV8
 http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv8/
@@ -876,11 +896,17 @@ http://gslbserv.itv.cmvideo.cn:80/6350727550077620987/1.m3u8?channel-id=wasusyt&
 #EXTINF:-1 group-title="央视",CCTV9
 http://gslbserv.itv.cmvideo.cn:80/6275371742726901431/1.m3u8?channel-id=ystenlive&Contentid=6275371742726901431&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视",CCTV9
+http://cfss.cc/cdn/dy/48025733893
+#EXTINF:-1 group-title="央视",CCTV9
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
+#EXTINF:-1 group-title="央视",CCTV9
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600004078
 #EXTINF:-1 group-title="央视",CCTV9
 http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctvjilu/
 #EXTINF:-1 group-title="央视",CCTV9
 http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=6
+#EXTINF:-1 tvg-id="572134" tvg-name="CCTV-9" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="央视",CCTV9
+http://198.204.228.26/live/cctv9hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="" group-title="央视",CCTV9
 https://xykt-fix.github.io/Y77.m3u8
 #EXTINF:-1  tvg-name="CCTV10" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV10.png" group-title="央视",CCTV10
@@ -961,6 +987,8 @@ http://120.238.84.45:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
 http://121.57.88.206:898/hls/10/index.m3u8
 #EXTINF:-1 group-title="央视",CCTV10
 http://gslbserv.itv.cmvideo.cn:80/7019587760656900133/1.m3u8?channel-id=ystenlive&Contentid=7019587760656900133&livemode=1&stbId=toShengfen&mode=1
+#EXTINF:-1 group-title="央视",CCTV10
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
 #EXTINF:-1 group-title="央视",CCTV10
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600001805
 #EXTINF:-1 group-title="央视",CCTV10
@@ -1060,6 +1088,8 @@ http://121.57.88.206:898/hls/11/index.m3u8
 #EXTINF:-1 group-title="央视",CCTV11
 http://gslbserv.itv.cmvideo.cn:80/6351457414282570521/1.m3u8?channel-id=ystenlive&Contentid=6351457414282570521&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视",CCTV11
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
+#EXTINF:-1 group-title="央视",CCTV11
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600001806
 #EXTINF:-1 group-title="央视",CCTV11
 http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv11/
@@ -1147,6 +1177,8 @@ http://116.77.33.98:44330/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
 http://gslbserv.itv.cmvideo.cn:80/5325631075193490169/1.m3u8?channel-id=ystenlive&Contentid=5325631075193490169&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视",CCTV12
 http://120.238.84.45:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="央视",CCTV12
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
 #EXTINF:-1 group-title="央视",CCTV12
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600001807
 #EXTINF:-1 group-title="央视",CCTV12
@@ -1238,6 +1270,8 @@ rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000514
 #EXTINF:-1 group-title="央视",CCTV13
 https://iptv.catvod.com/douyin/CMG_yangshipin
 #EXTINF:-1 group-title="央视",CCTV13
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+#EXTINF:-1 group-title="央视",CCTV13
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600001811
 #EXTINF:-1 group-title="央视",CCTV13
 http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv13/
@@ -1323,6 +1357,8 @@ http://gslbserv.itv.cmvideo.cn:80/8203666801302077036/1.m3u8?channel-id=ystenliv
 http://120.238.84.45:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视",CCTV14
 http://gslbserv.itv.cmvideo.cn:80/6113730085955692619/1.m3u8?channel-id=wasusyt&Contentid=6113730085955692619&livemode=1&stbId=toShengfen&mode=1
+#EXTINF:-1 group-title="央视",CCTV14
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 #EXTINF:-1 group-title="央视",CCTV14
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600001809
 #EXTINF:-1 group-title="央视",CCTV14
@@ -1418,6 +1454,8 @@ http://59.172.112.202:8000/hls/15/index.m3u8
 #EXTINF:-1 group-title="央视",CCTV15
 http://gslbserv.itv.cmvideo.cn:80/4832596595465032187/1.m3u8?channel-id=ystenlive&Contentid=4832596595465032187&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视",CCTV15
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
+#EXTINF:-1 group-title="央视",CCTV15
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600001815
 #EXTINF:-1 group-title="央视",CCTV15
 http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv15/
@@ -1480,7 +1518,7 @@ http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&au
 #EXTINF:-1 group-title="央视",CCTV16
 http://121.57.88.206:898/hls/16/index.m3u8
 #EXTINF:-1 group-title="央视",CCTV16
-http://117.66.250.157:5003/relay/ysp-cctv164k.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-16-HQ/G_CCTV-16-HQ.m3u8
 #EXTINF:-1 group-title="央视",CCTV16
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600098637
 #EXTINF:-1 group-title="央视",CCTV16
@@ -1556,6 +1594,8 @@ http://120.238.84.45:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视",CCTV17
 http://gslbserv.itv.cmvideo.cn:80/1000000005000056836/1.m3u8?channel-id=ystenlive&Contentid=1000000005000056836&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视",CCTV17
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+#EXTINF:-1 group-title="央视",CCTV17
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600001810
 #EXTINF:-1 group-title="央视",CCTV17
 http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv17/
@@ -1576,10 +1616,6 @@ http://198.204.228.26/live/cctv4k.m3u8
 #EXTINF:-1 group-title="央视",CCTV4K
 http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视",CCTV4K
-http://117.66.250.157:5003/relay/ysp-cctv4k.m3u8
-#EXTINF:-1 group-title="央视",CCTV4K
-https://gongdian.top/tv/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002264
-#EXTINF:-1 group-title="央视",CCTV4K
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002264
 #EXTINF:-1 group-title="央视",CCTV4K
 http://192.151.150.154/live/cctv4k.m3u8
@@ -1591,8 +1627,6 @@ http://192.151.150.154/live/cctv8k.m3u8
 http://198.204.240.250:82/live/cctv8k.m3u8
 #EXTINF:-1  tvg-name="CCTV8K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8K.png" group-title="央视",CCTV8K
 http://104.152.209.49:8181/720p/cctv8k.m3u8
-#EXTINF:-1 group-title="央视",CCTV8K
-http://117.66.250.157:5003/relay/ysp-cctv8k.m3u8
 #EXTINF:-1 group-title="央视",CCTV8K
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600156816
 #EXTINF:-1  tvg-name="怀旧剧场" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/怀旧剧场.png" group-title="央视",怀旧剧场
@@ -1880,7 +1914,7 @@ http://iptv.4666888.xyz/iptv2A.php?id=13
 #EXTINF:-1 group-title="地方台",湖南卫视
 rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000174
 #EXTINF:-1 group-title="地方台",湖南卫视
-http://117.66.250.157:5003/relay/ysp-hnws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
 #EXTINF:-1 group-title="地方台",湖南卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002475
 #EXTINF:-1  tvg-name="浙江卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江卫视.png" group-title="地方台",浙江卫视
@@ -1960,7 +1994,7 @@ rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000195
 #EXTINF:-1 group-title="地方台",浙江卫视
 https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 group-title="地方台",浙江卫视
-http://117.66.250.157:5003/relay/ysp-zjws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
 #EXTINF:-1 group-title="地方台",浙江卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002520
 #EXTINF:-1 group-title="地方台",浙江卫视
@@ -2056,7 +2090,7 @@ http://116.77.33.98:44330/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台",江苏卫视
 http://59.172.112.202:8000/hls/20/index.m3u8
 #EXTINF:-1 group-title="地方台",江苏卫视
-http://114.228.118.193:7788/623899368
+http://175.24.134.198:1234/623899368
 #EXTINF:-1 group-title="地方台",江苏卫视
 http://120.238.84.45:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",江苏卫视
@@ -2066,7 +2100,7 @@ http://gslbserv.itv.cmvideo.cn:80/4796340999304424198/1.m3u8?channel-id=ystenliv
 #EXTINF:-1 group-title="地方台",江苏卫视
 rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000177
 #EXTINF:-1 group-title="地方台",江苏卫视
-http://117.66.250.157:5003/relay/ysp-jsws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
 #EXTINF:-1 group-title="地方台",江苏卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002521
 #EXTINF:-1 group-title="地方台",江苏卫视
@@ -2156,9 +2190,9 @@ http://k.061899.xyz/k.php?id=dfws
 #EXTINF:-1 group-title="地方台",东方卫视
 http://ahmaslt.sohu.blog:8000/hls/25/index.m3u8
 #EXTINF:-1 group-title="地方台",东方卫视
-http://hbhyjq.ufyct.com:1088/hls/49/index.m3u8
+http://59.172.112.202:8000/hls/21/index.m3u8
 #EXTINF:-1 group-title="地方台",东方卫视
-http://114.228.118.193:7788/651632648
+http://175.24.134.198:1234/651632648
 #EXTINF:-1 group-title="地方台",东方卫视
 http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",东方卫视
@@ -2170,11 +2204,9 @@ http://gslbserv.itv.cmvideo.cn:80/6081477947334326291/1.m3u8?channel-id=ystenliv
 #EXTINF:-1 group-title="地方台",东方卫视
 rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000198
 #EXTINF:-1 group-title="地方台",东方卫视
-http://117.66.250.157:5003/relay/ysp-dfws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
 #EXTINF:-1 group-title="地方台",东方卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002483
-#EXTINF:-1 group-title="地方台",东方卫视
-http://59.172.112.202:8000/hls/21/index.m3u8
 #EXTINF:-1 group-title="地方台",东方卫视
 http://mg.cttv.vip/651632648
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="" group-title="地方台",东方卫视
@@ -2244,7 +2276,7 @@ http://116.77.33.98:44330/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台",北京卫视
 http://hbhyjq.ufyct.com:1088/hls/37/index.m3u8
 #EXTINF:-1 group-title="地方台",北京卫视
-http://114.228.118.193:7788/630287636
+http://175.24.134.198:1234/630287636
 #EXTINF:-1 group-title="地方台",北京卫视
 http://120.238.84.45:9901/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",北京卫视
@@ -2254,7 +2286,7 @@ http://gslbserv.itv.cmvideo.cn:80/8258663409451267714/1.m3u8?channel-id=ystenliv
 #EXTINF:-1 group-title="地方台",北京卫视
 rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000173
 #EXTINF:-1 group-title="地方台",北京卫视
-http://117.66.250.157:5003/relay/ysp-bjws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
 #EXTINF:-1 group-title="地方台",北京卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002309
 #EXTINF:-1 group-title="地方台",北京卫视
@@ -2340,7 +2372,7 @@ http://lxajh.top/tv/hn.php?id=hnws
 #EXTINF:-1 group-title="地方台",河南卫视
 http://xn--z6ut02b.xn--qoqw77q.top/iptv.php?id=hnws
 #EXTINF:-1 group-title="地方台",河南卫视
-http://114.228.118.193:7788/790187291
+http://175.24.134.198:1234/790187291
 #EXTINF:-1 group-title="地方台",河南卫视
 http://120.238.84.45:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",河南卫视
@@ -2348,7 +2380,7 @@ http://221.226.51.220:50081/newlive/live/hls/37/live.m3u8
 #EXTINF:-1 group-title="地方台",河南卫视
 http://gslbserv.itv.cmvideo.cn:80/7304224304099543804/1.m3u8?channel-id=ystenlive&Contentid=7304224304099543804&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",河南卫视
-http://117.66.250.157:5003/relay/ysp-henanws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
 #EXTINF:-1 group-title="地方台",河南卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002525
 #EXTINF:-1 group-title="地方台",河南卫视
@@ -2428,7 +2460,7 @@ http://116.77.33.98:44330/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台",广东卫视
 http://hbhyjq.ufyct.com:1088/hls/52/index.m3u8
 #EXTINF:-1 group-title="地方台",广东卫视
-http://114.228.118.193:7788/608831231
+http://175.24.134.198:1234/608831231
 #EXTINF:-1 group-title="地方台",广东卫视
 http://120.238.84.45:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",广东卫视
@@ -2442,7 +2474,7 @@ http://gslbserv.itv.cmvideo.cn:80/6604532991586541024/1.m3u8?channel-id=ystenliv
 #EXTINF:-1 group-title="地方台",广东卫视
 http://iptv.4666888.xyz/iptv2A.php?id=18
 #EXTINF:-1 group-title="地方台",广东卫视
-http://117.66.250.157:5003/relay/ysp-gdws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
 #EXTINF:-1 group-title="地方台",广东卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002485
 #EXTINF:-1 group-title="地方台",广东卫视
@@ -2526,7 +2558,7 @@ http://gslbserv.itv.cmvideo.cn:80/7347081113971056899/1.m3u8?channel-id=ystenliv
 #EXTINF:-1 group-title="地方台",山东卫视
 http://gslbserv.itv.cmvideo.cn:80/7744799445271696577/1.m3u8?channel-id=ystenlive&Contentid=7744799445271696577&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",山东卫视
-http://117.66.250.157:5003/relay/ysp-sdws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
 #EXTINF:-1 group-title="地方台",山东卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002513
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="" group-title="地方台",山东卫视
@@ -2620,11 +2652,13 @@ http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",安徽卫视
 http://gslbserv.itv.cmvideo.cn:80/4774346722046993363/1.m3u8?channel-id=ystenlive&Contentid=4774346722046993363&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",安徽卫视
-http://117.66.250.157:5003/relay/ysp-ahws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
 #EXTINF:-1 group-title="地方台",安徽卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002532
 #EXTINF:-1 group-title="地方台",安徽卫视
 http://A/ku9/js/web.js?id=https://www.ahtv.cn/folder9000/folder20193?channelIndex=0
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.cn/tv/安徽卫视.png" tvg-id="安徽卫视" group-title="地方台",安徽卫视
+http://198.204.228.26/live/ahwshd.m3u8
 #EXTINF:-1  tvg-name="深圳卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳卫视.png" group-title="地方台",深圳卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226313/index.m3u8
 #EXTINF:-1  tvg-name="深圳卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳卫视.png" group-title="地方台",深圳卫视
@@ -2702,7 +2736,7 @@ http://gslbserv.itv.cmvideo.cn:80/7696950400632248401/1.m3u8?channel-id=ystenliv
 #EXTINF:-1 group-title="地方台",深圳卫视
 http://110.72.39.159:808/hls/26/index.m3u8
 #EXTINF:-1 group-title="地方台",深圳卫视
-http://117.66.250.157:5003/relay/ysp-szws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 #EXTINF:-1 group-title="地方台",深圳卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002481
 #EXTINF:-1 group-title="地方台",深圳卫视
@@ -2794,7 +2828,7 @@ http://gslbserv.itv.cmvideo.cn:80/6707942579111517572/1.m3u8?channel-id=ystenliv
 #EXTINF:-1 group-title="地方台",天津卫视
 http://gslbserv.itv.cmvideo.cn:80/8798367982904688776/1.m3u8?channel-id=ystenlive&Contentid=8798367982904688776&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",天津卫视
-http://117.66.250.157:5003/relay/ysp-tjws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
 #EXTINF:-1 group-title="地方台",天津卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600152137
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="" group-title="地方台",天津卫视
@@ -2880,13 +2914,13 @@ http://zmgd.zyrnet.com:8888/hls/41/index.m3u8
 #EXTINF:-1 group-title="地方台",辽宁卫视
 http://116.77.33.98:44330/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台",辽宁卫视
-http://114.228.118.193:7788/630291707
+http://175.24.134.198:1234/630291707
 #EXTINF:-1 group-title="地方台",辽宁卫视
 http://120.238.84.45:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",辽宁卫视
 http://gslbserv.itv.cmvideo.cn:80/7638375013635582245/1.m3u8?channel-id=ystenlive&Contentid=7638375013635582245&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",辽宁卫视
-http://117.66.250.157:5003/relay/ysp-lnws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
 #EXTINF:-1 group-title="地方台",辽宁卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002505
 #EXTINF:-1 group-title="地方台",辽宁卫视
@@ -2982,7 +3016,7 @@ http://120.238.84.45:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",四川卫视
 http://gslbserv.itv.cmvideo.cn:80/8744805262559782299/1.m3u8?channel-id=ystenlive&Contentid=8744805262559782299&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",四川卫视
-http://117.66.250.157:5003/relay/ysp-scws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
 #EXTINF:-1 group-title="地方台",四川卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002516
 #EXTINF:-1 group-title="地方台",四川卫视
@@ -3058,13 +3092,13 @@ http://116.77.33.98:44330/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台",重庆卫视
 http://221.226.51.220:50081/newlive/live/hls/28/live.m3u8
 #EXTINF:-1 group-title="地方台",重庆卫视
-http://114.228.118.193:7788/738910914
+http://175.24.134.198:1234/738910914
 #EXTINF:-1 group-title="地方台",重庆卫视
 http://120.238.84.45:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",重庆卫视
 http://gslbserv.itv.cmvideo.cn:80/4995134319251569870/1.m3u8?channel-id=ystenlive&Contentid=4995134319251569870&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",重庆卫视
-http://117.66.250.157:5003/relay/ysp-cqws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
 #EXTINF:-1 group-title="地方台",重庆卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002531
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="" group-title="地方台",重庆卫视
@@ -3140,7 +3174,7 @@ http://116.77.33.98:44330/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台",湖北卫视
 http://hbhyjq.ufyct.com:1088/hls/48/index.m3u8
 #EXTINF:-1 group-title="地方台",湖北卫视
-http://114.228.118.193:7788/947472496
+http://175.24.134.198:1234/947472496
 #EXTINF:-1 group-title="地方台",湖北卫视
 http://120.238.84.45:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",湖北卫视
@@ -3148,7 +3182,7 @@ http://gslbserv.itv.cmvideo.cn:80/6956052407855047826/1.m3u8?channel-id=ystenliv
 #EXTINF:-1 group-title="地方台",湖北卫视
 http://iptv.4666888.xyz/iptv2A.php?id=15
 #EXTINF:-1 group-title="地方台",湖北卫视
-http://117.66.250.157:5003/relay/ysp-hbws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
 #EXTINF:-1 group-title="地方台",湖北卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002508
 #EXTINF:-1 group-title="地方台",湖北卫视
@@ -3232,13 +3266,13 @@ http://zmgd.zyrnet.com:8888/hls/56/index.m3u8
 #EXTINF:-1 group-title="地方台",江西卫视
 http://116.77.33.98:44330/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台",江西卫视
-http://114.228.118.193:7788/783847495
+http://175.24.134.198:1234/783847495
 #EXTINF:-1 group-title="地方台",江西卫视
 http://120.238.84.45:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",江西卫视
 http://gslbserv.itv.cmvideo.cn:80/5616078396620462481/1.m3u8?channel-id=ystenlive&Contentid=5616078396620462481&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",江西卫视
-http://117.66.250.157:5003/relay/ysp-jxws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
 #EXTINF:-1 group-title="地方台",江西卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002503
 #EXTINF:-1 group-title="地方台",江西卫视
@@ -3336,13 +3370,13 @@ http://ahmaslt.sohu.blog:8000/hls/24/index.m3u8
 #EXTINF:-1 group-title="地方台",东南卫视
 http://zmgd.zyrnet.com:8888/hls/43/index.m3u8
 #EXTINF:-1 group-title="地方台",东南卫视
-http://114.228.118.193:7788/849116810
+http://175.24.134.198:1234/849116810
 #EXTINF:-1 group-title="地方台",东南卫视
 http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",东南卫视
 http://gslbserv.itv.cmvideo.cn:80/7721801662260370363/1.m3u8?channel-id=ystenlive&Contentid=7721801662260370363&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",东南卫视
-http://117.66.250.157:5003/relay/ysp-fjdnhz.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
 #EXTINF:-1 group-title="地方台",东南卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002484
 #EXTINF:-1 group-title="地方台",东南卫视
@@ -3418,13 +3452,13 @@ http://ahmaslt.sohu.blog:8000/hls/40/index.m3u8
 #EXTINF:-1 group-title="地方台",河北卫视
 http://zmgd.zyrnet.com:8888/hls/47/index.m3u8
 #EXTINF:-1 group-title="地方台",河北卫视
-http://114.228.118.193:7788/962042070
+http://175.24.134.198:1234/962042070
 #EXTINF:-1 group-title="地方台",河北卫视
 http://120.238.84.45:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",河北卫视
 http://gslbserv.itv.cmvideo.cn:80/8360637122634561354/1.m3u8?channel-id=ystenlive&Contentid=8360637122634561354&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",河北卫视
-http://117.66.250.157:5003/relay/ysp-hbws2.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
 #EXTINF:-1 group-title="地方台",河北卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002493
 #EXTINF:-1 group-title="地方台",河北卫视
@@ -3506,13 +3540,11 @@ http://120.238.84.45:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",黑龙江卫视
 http://gslbserv.itv.cmvideo.cn:80/8467838254824392379/1.m3u8?channel-id=ystenlive&Contentid=8467838254824392379&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",黑龙江卫视
-http://117.66.250.157:5003/relay/ysp-hljws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
 #EXTINF:-1 group-title="地方台",黑龙江卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002498
 #EXTINF:-1 group-title="地方台",黑龙江卫视
 http://A/ku9/js/web.js?id=https://www.hljtv.com/live/folder418/
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-id="黑龙江卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/黑龙江卫视.png" group-title="地方台",黑龙江卫视
-http://107.150.60.122/live/hljwshd.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="" group-title="地方台",黑龙江卫视
 http://118.81.195.79:9003/hls/31/index.m3u8
 #EXTINF:-1  tvg-name="陕西卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西卫视.png" group-title="地方台",陕西卫视
@@ -3600,13 +3632,13 @@ http://116.77.33.98:44330/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台",陕西卫视
 http://112.27.5.218:9901/tsfile/live/faacts/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",陕西卫视
-http://114.228.118.193:7788/738910838
+http://175.24.134.198:1234/738910838
 #EXTINF:-1 group-title="地方台",陕西卫视
 http://120.238.84.45:9901/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",陕西卫视
 http://gslbserv.itv.cmvideo.cn:80/7120278140251237664/1.m3u8?channel-id=ystenlive&Contentid=7120278140251237664&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",陕西卫视
-http://117.66.250.157:5003/relay/ysp-shanxiws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
 #EXTINF:-1 group-title="地方台",陕西卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600190400
 #EXTINF:-1 group-title="地方台",陕西卫视
@@ -3690,7 +3722,7 @@ http://120.238.84.45:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",云南卫视
 http://gslbserv.itv.cmvideo.cn:80/8567124785369040339/1.m3u8?channel-id=ystenlive&Contentid=8567124785369040339&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",云南卫视
-http://117.66.250.157:5003/relay/ysp-ynws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
 #EXTINF:-1 group-title="地方台",云南卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600190402
 #EXTINF:-1 group-title="地方台",云南卫视
@@ -3782,7 +3814,7 @@ http://gslbserv.itv.cmvideo.cn:80/5468064193211864646/1.m3u8?channel-id=ystenliv
 #EXTINF:-1 group-title="地方台",贵州卫视
 http://iptv.4666888.xyz/iptv2A.php?id=16
 #EXTINF:-1 group-title="地方台",贵州卫视
-http://117.66.250.157:5003/relay/ysp-gzhws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
 #EXTINF:-1 group-title="地方台",贵州卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002490
 #EXTINF:-1 group-title="地方台",贵州卫视
@@ -3868,13 +3900,13 @@ http://zmgd.zyrnet.com:8888/hls/61/index.m3u8
 #EXTINF:-1 group-title="地方台",吉林卫视
 http://116.77.33.98:44330/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台",吉林卫视
-http://114.228.118.193:7788/947472500
+http://175.24.134.198:1234/947472500
 #EXTINF:-1 group-title="地方台",吉林卫视
 http://120.238.84.45:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",吉林卫视
 http://gslbserv.itv.cmvideo.cn:80/6042486520432105075/1.m3u8?channel-id=ystenlive&Contentid=6042486520432105075&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",吉林卫视
-http://117.66.250.157:5003/relay/ysp-jlws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
 #EXTINF:-1 group-title="地方台",吉林卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600190405
 #EXTINF:-1 group-title="地方台",吉林卫视
@@ -3962,7 +3994,7 @@ http://221.226.51.220:50081/newlive/live/hls/25/live.m3u8
 #EXTINF:-1 group-title="地方台",广西卫视
 http://gslbserv.itv.cmvideo.cn:80/8069815772565148726/1.m3u8?channel-id=ystenlive&Contentid=8069815772565148726&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",广西卫视
-http://117.66.250.157:5003/relay/ysp-gxws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
 #EXTINF:-1 group-title="地方台",广西卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002509
 #EXTINF:-1 group-title="地方台",广西卫视
@@ -4034,11 +4066,11 @@ http://zmgd.zyrnet.com:8888/hls/60/index.m3u8
 #EXTINF:-1 group-title="地方台",海南卫视
 http://123.207.224.130:123/hainan/hainan.php?id=hnws
 #EXTINF:-1 group-title="地方台",海南卫视
-http://114.228.118.193:7788/947472502
+http://175.24.134.198:1234/947472502
 #EXTINF:-1 group-title="地方台",海南卫视
 http://gslbserv.itv.cmvideo.cn:80/7899627377857656087/1.m3u8?channel-id=ystenlive&Contentid=7899627377857656087&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",海南卫视
-http://117.66.250.157:5003/relay/ysp-hnws2.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
 #EXTINF:-1 group-title="地方台",海南卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002506
 #EXTINF:-1 group-title="地方台",海南卫视
@@ -4120,8 +4152,6 @@ http://120.238.84.45:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台",山西卫视
 http://gslbserv.itv.cmvideo.cn:80/4821787565788875765/1.m3u8?channel-id=ystenlive&Contentid=4821787565788875765&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",山西卫视
-http://117.66.250.157:5003/relay/ysp-shanxiws2.m3u8
-#EXTINF:-1 group-title="地方台",山西卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600190407
 #EXTINF:-1 group-title="地方台",山西卫视
 http://A/ku9/js/web.js?id=https://www.sxrtv.com/tv/index.shtml
@@ -4190,9 +4220,7 @@ http://121.57.88.206:898/hls/19/index.m3u8
 #EXTINF:-1 group-title="地方台",内蒙古卫视
 http://gslbserv.itv.cmvideo.cn:80/5559214655508729688/1.m3u8?channel-id=ystenlive&Contentid=5559214655508729688&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台",内蒙古卫视
-https://tv.ygo233.top/relay/ysp-nmgws.m3u8
-#EXTINF:-1 group-title="地方台",内蒙古卫视
-http://117.66.250.157:5003/relay/ysp-nmgws.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
 #EXTINF:-1 group-title="地方台",内蒙古卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600190401
 #EXTINF:-1 group-title="地方台",内蒙古卫视
@@ -4728,8 +4756,6 @@ http://go.bkpcp.top/mg/dzdy
 #EXTINF:-1 group-title="其他",CHC动作电影
 http://k.061899.xyz/k.php?id=dzdy
 #EXTINF:-1 group-title="其他",CHC动作电影
-http://114.228.118.193:7788/644368714
-#EXTINF:-1 group-title="其他",CHC动作电影
 https://surl.top/k6msyM
 #EXTINF:-1 group-title="其他",CHC动作电影
 rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000523
@@ -4781,8 +4807,6 @@ http://go.bkpcp.top/mg/jtyy
 http://k.061899.xyz/k.php?id=jtyy
 #EXTINF:-1 group-title="其他",CHC家庭影院
 http://120.238.84.45:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="其他",CHC家庭影院
-http://114.228.118.193:7788/644368373
 #EXTINF:-1 group-title="其他",CHC家庭影院
 https://surl.top/ssvtQx
 #EXTINF:-1 group-title="其他",CHC家庭影院
@@ -4837,8 +4861,6 @@ http://k.061899.xyz/k.php?id=ymdy
 http://101.43.82.170:1234/952383261
 #EXTINF:-1 group-title="其他",CHC影迷电影
 http://112.27.5.218:9901/tsfile/live/faacts/1038_1.m3u8
-#EXTINF:-1 group-title="其他",CHC影迷电影
-http://114.228.118.193:7788/952383261
 #EXTINF:-1 group-title="其他",CHC影迷电影
 https://surl.top/5pXHcP
 #EXTINF:-1 group-title="其他",CHC影迷电影
@@ -5276,8 +5298,6 @@ http://k.061899.xyz/k.php?id=jjkt
 #EXTINF:-1 group-title="其他",嘉佳卡通
 http://zmgd.zyrnet.com:8888/hls/74/index.m3u8
 #EXTINF:-1 group-title="其他",嘉佳卡通
-http://114.228.118.193:7788/614952364
-#EXTINF:-1 group-title="其他",嘉佳卡通
 http://120.238.84.45:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="其他",嘉佳卡通
 https://tv.ygo233.top/relay/gdtv-66.m3u8
@@ -5313,8 +5333,6 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477088.m3u8
 http://k.061899.xyz/k.php?id=cgtnjl
 #EXTINF:-1 group-title="其他",CGTN纪录
 http://gslbserv.itv.cmvideo.cn:80/8428799834696888424/1.m3u8?channel-id=ystenlive&Contentid=8428799834696888424&livemode=1&stbId=toShengfen&mode=1
-#EXTINF:-1 group-title="其他",CGTN纪录
-http://117.66.250.157:5003/relay/ysp-cgtnwyjl.m3u8
 #EXTINF:-1 group-title="其他",CGTN纪录
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600084781
 #EXTINF:-1 tvg-name="CGTN纪录" tvg-id="CGTN纪录" tvg-logo="https://tb.zbds.top/logo/CGTN纪录.png" group-title="其他",CGTN纪录
@@ -5378,10 +5396,6 @@ http://zmgd.zyrnet.com:8888/hls/16/index.m3u8
 #EXTINF:-1 group-title="其他",CETV1
 http://120.237.39.10:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="其他",CETV1
-http://114.228.118.193:7788/923287154
-#EXTINF:-1 group-title="其他",CETV1
-http://117.66.250.157:5003/relay/ysp-cetv1.m3u8
-#EXTINF:-1 group-title="其他",CETV1
 http://A/ku9/js/web.js?id=https://tv.gxtv.cn/channel/channelivePlay_ffa6b6e1b32b4a16a73eb3ef66f8bfc7.html
 #EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="" group-title="其他",CETV1
 http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV
@@ -5427,8 +5441,6 @@ http://k.061899.xyz/k.php?id=cetv2
 http://ahmaslt.sohu.blog:8000/hls/21/index.m3u8
 #EXTINF:-1 group-title="其他",CETV2
 http://zmgd.zyrnet.com:8888/hls/49/index.m3u8
-#EXTINF:-1 group-title="其他",CETV2
-http://114.228.118.193:7788/923287211
 #EXTINF:-1 group-title="其他",CETV2
 http://A/ku9/js/web.js?id=https://tv.gxtv.cn/channel/channelivePlay_80d0ffb42c114eaf9663708629ff0a3e.html
 #EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="" group-title="其他",CETV2
@@ -5488,8 +5500,6 @@ http://ahmaslt.sohu.blog:8000/hls/22/index.m3u8
 #EXTINF:-1 group-title="其他",CETV4
 http://zmgd.zyrnet.com:8888/hls/70/index.m3u8
 #EXTINF:-1 group-title="其他",CETV4
-http://114.228.118.193:7788/923287339
-#EXTINF:-1 group-title="其他",CETV4
 http://A/ku9/js/web.js?id=https://tv.gxtv.cn/channel/channelivePlay_67eace939278435bb4bca90800fb4225.html
 #EXTINF:-1 group-title="其他",山东教育卫视
 http://ahmaslt.sohu.blog:8000/hls/57/index.m3u8
@@ -5497,6 +5507,8 @@ http://ahmaslt.sohu.blog:8000/hls/57/index.m3u8
 http://gslbserv.itv.cmvideo.cn:80/7341476808603780321/1.m3u8?channel-id=ystenlive&Contentid=7341476808603780321&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="其他",山东教育卫视
 http://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
+#EXTINF:-1 group-title="其他",山东教育卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8
 #EXTINF:-1  tvg-name="第一财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/第一财经.png" group-title="其他",第一财经
 http://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
 #EXTINF:-1  tvg-name="第一财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/第一财经.png" group-title="其他",第一财经
@@ -5556,9 +5568,7 @@ http://116.77.33.98:44330/tsfile/live/1003_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="其他",CGTN
 https://0472.org/hls/cgtn.m3u8
 #EXTINF:-1 group-title="其他",CGTN
-http://114.228.118.193:7788/609017205
-#EXTINF:-1 group-title="其他",CGTN
-http://117.66.250.157:5003/relay/ysp-cgtn.m3u8
+http://175.24.134.198:1234/609017205
 #EXTINF:-1 group-title="其他",CGTN
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600014550
 #EXTINF:-1 group-title="其他",CGTN
@@ -5572,7 +5582,7 @@ https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 #EXTINF:-1 group-title="其他",上海新闻综合
 http://k.061899.xyz/k.php?id=shxw
 #EXTINF:-1 group-title="其他",上海新闻综合
-http://114.228.118.193:7788/651632657
+http://175.24.134.198:1234/651632657
 #EXTINF:-1 group-title="其他",上海新闻综合
 http://A/ku9/js/web.js?id=https://live.kankanews.com/huikan?id=2
 #EXTINF:-1  tvg-name="广东新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东新闻.png" group-title="其他",广东新闻
@@ -5710,21 +5720,19 @@ http://A/ku9/js/web.js?id=https://www.gdtv.cn/tvChannelDetail/15
 #EXTINF:-1 group-title="其他",岭南戏曲
 http://38.75.136.137:98/gslb/dsdqpub/gdlnxq.m3u8?auth=testpub
 #EXTINF:-1 group-title="其他",快乐垂钓
-http://114.228.118.193:7788/961930263
+http://175.24.134.198:1234/961930263
 #EXTINF:-1 group-title="其他",快乐垂钓
 http://114.240.228.159:7788/961930263
 #EXTINF:-1 group-title="其他",快乐垂钓
 http://mg.cttv.vip/961930263
 #EXTINF:-1 group-title="其他",四海钓鱼
-http://114.228.118.193:7788/637444975
+http://175.24.134.198:1234/637444975
 #EXTINF:-1 group-title="其他",四海钓鱼
 http://114.240.228.159:7788/637444975
 #EXTINF:-1 group-title="其他",四海钓鱼
 http://mg.cttv.vip/637444975
 #EXTINF:-1 group-title="其他",国学频道
 http://117.66.250.157:5003/hntv-194
-#EXTINF:-1 group-title="其他",国学频道
-http://117.66.250.157:5003/relay/ysp-gxpd.m3u8
 #EXTINF:-1 group-title="其他",国学频道
 http://123.12.8.224:85/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="国学频道" group-title="其他",国学频道
@@ -5734,7 +5742,7 @@ http://221.7.49.226:50085/tsfile/live/0018_8.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="其他",中国天气
 http://124.165.34.10:8082/rtp/226.0.2.103:8736
 #EXTINF:-1 group-title="其他",中国天气
-http://114.228.118.193:7788/959986621
+http://175.24.134.198:1234/959986621
 #EXTINF:-1  tvg-name="广东珠江" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东珠江.png" group-title="其他",广东珠江
 http://107.150.60.122/live/gdzja.m3u8
 #EXTINF:-1  tvg-name="广东珠江" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东珠江.png" group-title="其他",广东珠江
@@ -5987,6 +5995,8 @@ http://A/ku9/js/web.js?id=https://live.jstv.com/?channelId=669
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist540p.m3u8
 #EXTINF:-1 group-title="Documentary-EN",wild earth
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+#EXTINF:-1 tvg-id="410316" tvg-logo="https://i.imgur.com/Vhv5gjN.png" group-title="Documentary-EN",wild earth
+https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
 #EXTINF:-1 group-title="Sports-EN",beINSports1
 http://iptv.4666888.xyz/iptv2A.php?id=3
 #EXTINF:-1 group-title="Sports-EN",Sky Sports F1
