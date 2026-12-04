@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-04T03:21:43.230150+00:00",
+  "time": "2026-12-04T08:55:15.548314+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
@@ -274,10 +274,6 @@
       "https://iptv-org.github.io/iptv/countries/uk.m3u",
       "https://iptv-org.github.io/iptv/countries/ca.m3u"
     ]
-  },
-  "regional": {
-    "region_count": 32,
-    "regions_with_streams": 31
   },
   "supplemental_failures": []
 }
