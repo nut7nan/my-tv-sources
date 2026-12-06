@@ -24,6 +24,7 @@ jobs:
           import json
           import os
           import re
+          import sys
           import unicodedata
           import urllib.request
           from datetime import datetime, timezone
@@ -220,6 +221,9 @@ jobs:
                   details['categories'].update(country['categories'])
                   details['total_channels']=len({name for name, *_ in parse(rendered['all'])})
                   details['total_lines']=sum(text.count('#EXTINF:') for slug,text in rendered.items() if slug!='all')
+                  sys.path.insert(0, str(Path('scripts').resolve()))
+                  from source_ids import annotate_playlists
+                  annotate_playlists(rendered,CATEGORIES)
                   for slug,text in rendered.items():Path('playlists/'+slug+'.m3u.tmp').write_text(text,encoding='utf-8')
                   for slug in rendered:os.replace('playlists/'+slug+'.m3u.tmp','playlists/'+slug+'.m3u')
                   for obsolete in ['satellite','kids','sports','movies','Music-EN']:Path('playlists/'+obsolete+'.m3u').unlink(missing_ok=True)
@@ -229,7 +233,7 @@ jobs:
                   report.update(status='published',**details)
                   links='\n'.join('|'+label+'|https://raw.githubusercontent.com/nut7nan/my-tv-sources/main/playlists/'+slug+'.m3u|' for slug,label in [('all','全部')]+CATEGORIES)
                   names='\n'.join('- '+s['name']+': '+', '.join(s.get('urls') or [s.get('url') or s.get('path')]) for s in config['sources'] if s.get('enabled',True))
-                  Path('README.md').write_text('# 我的电视直播源\n\n每天北京时间 **00:05**（UTC cron `5 16 * * *`，GitHub可能延迟）自动更新。\n\n## 读取与分类\n\n原有所有来源（包括DSJ）只匹配本次精简名单，按指定分类和顺序输出。同频道不同URL保留多线路、同URL去重，不再全量加入DSJ频道。名单保存在config/channel-order.json。原有来源中的BBC Earth、wild earth等15个指定国际频道按名单并入四个EN分类。\n\niptv-org 英语来源保留非音乐频道。美国、英国和加拿大列表按 config/country-channels.json 筛选，归入 Documentary-EN、Sports-EN、Cartoon-EN 和 General-EN。Music-EN 已停止采集。\n\n## 订阅直链\n\n|分类|原始文件链接|\n|---|---|\n'+links+'\n\n总表all.m3u包含所有分类。刷新APK订阅获取新列表。\n\n## 来源\n\n'+names+'\n\n## 运行与限制\n\n本地频道地区索引（历史快照，已停止每日更新）：[regional/index.json](regional/index.json)。\n\n独立真实播放检测说明：[云端检测](docs/playback-validation.md)，有效订阅位于validated/all.m3u；原始列表保持不变。\n\nActions → Daily IPTV → Run workflow 可手动运行。每个来源30秒超时、12MB上限，必需来源失败或英语名单完全无匹配则保留上次完整列表并记录失败。补充来源失败时跳过并写入 supplemental_failures。部分频道缺失时报告missing，下次重试，不用相似频道替代。reports/latest.json记录来源过滤、重复及分类数量。\n\n仅schedule及workflow_dispatch触发，contents: write最小权限，自动提交[skip ci]避免循环。列表合并不代表视频可播放；地域、鉴权、播放器及运营商可能影响播放。公开链接与上游代码许可证不等于逐流授权，请在相应许可范围内使用。\n',encoding='utf-8')
+                  Path('README.md').write_text('# 我的电视直播源\n\n每天北京时间 **00:05**（UTC cron `5 16 * * *`，GitHub可能延迟）自动更新。\n\n## 读取与分类\n\n原有所有来源（包括DSJ）只匹配本次精简名单，按指定分类和顺序输出。同频道不同URL保留多线路、同URL去重，不再全量加入DSJ频道。名单保存在config/channel-order.json。原有来源中的BBC Earth、wild earth等15个指定国际频道按名单并入四个EN分类。\n\niptv-org 英语来源保留非音乐频道。美国、英国和加拿大列表按 config/country-channels.json 筛选，归入 Documentary-EN、Sports-EN、Cartoon-EN 和 General-EN。Music-EN 已停止采集。\n\n## 订阅直链\n\n|分类|原始文件链接|\n|---|---|\n'+links+'\n\n总表all.m3u包含所有分类。刷新APK订阅获取新列表。\n\n## 来源\n\n'+names+'\n\n## 运行与限制\n\n本地频道地区索引（历史快照，已停止每日更新）：[regional/index.json](regional/index.json)。\n\n每条线路的 EXTINF 含 source-id。应用显示“源 N”时直接读取该值。编号按分类和完整播放地址分配，删除后保留占用记录，地址恢复时沿用原编号。\n\nActions → Daily IPTV → Run workflow 可手动运行。每个来源30秒超时、12MB上限，必需来源失败或英语名单完全无匹配则保留上次完整列表并记录失败。补充来源失败时跳过并写入 supplemental_failures。部分频道缺失时报告missing，下次重试，不用相似频道替代。reports/latest.json记录来源过滤、重复及分类数量。\n\n仅schedule及workflow_dispatch触发，contents: write最小权限，自动提交[skip ci]避免循环。列表合并不代表视频可播放；地域、鉴权、播放器及运营商可能影响播放。公开链接与上游代码许可证不等于逐流授权，请在相应许可范围内使用。\n',encoding='utf-8')
               except Exception as error:report['reason']=str(error)
               Path('reports/latest.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
               Path('reports/outcome.txt').write_text('success' if report['status']=='published' else 'failure')
