@@ -107,8 +107,8 @@ http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv1/
 http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=1
 #EXTINF:-1 group-title="央视" source-id="45",CCTV1
 http://A/ku9/js/web.js?id=https://m-live.cctvnews.cctv.com/live/landscape.html?liveRoomNumber=11200132825562653886%26toc_style_id=feeds_only_back%26share_to=copy_url%26track_id=c3e89ea6-77d8-4230-89a3-a492aa16ee4c
-#EXTINF:-1 tvg-id="572136" tvg-name="CCTV-14" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="央视" source-id="620",CCTV1
-http://74.91.26.218:82/live/cctv14hd.m3u8
+#EXTINF:-1 tvg-id="572136" tvg-name="CCTV-14" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="央视" source-id="625",CCTV1
+http://198.204.228.26/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="" group-title="央视" source-id="46",CCTV1
 https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
 #EXTINF:-1  tvg-name="CCTV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV2.png" group-title="央视" source-id="47",CCTV2
@@ -1567,10 +1567,34 @@ http://107.150.60.122/live/cctv4k.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708821.m3u8
 #EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="770",CCTV4K
 http://104.152.209.49:8181/720p/cctv4k.m3u8
-#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="935",CCTV4K
-https://iptv.raind.fun/relay/ysp-cctv4k.m3u8
 #EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="936",CCTV4K
 http://198.204.228.26/live/cctv4k.m3u8
+#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="942",CCTV4K
+http://192.151.150.154/live/cctv4ka.m3u8
+#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="943",CCTV4K
+http://192.187.124.34:81/live/cctv4ka.m3u8
+#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="944",CCTV4K
+http://192.151.150.154/live/cctv164k.m3u8
+#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="945",CCTV4K
+http://198.204.228.26/live/cctv164k.m3u8
+#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="946",CCTV4K
+http://38.75.136.137:98/gslb/dsdqpub/cctv4ka.m3u8?auth=testpub
+#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="947",CCTV4K
+http://38.75.136.137:98/gslb/dsdqbv/cctv164k.m3u8?auth=test20251009
+#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="948",CCTV4K
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4ka
+#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="949",CCTV4K
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv164k
+#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="950",CCTV4K
+http://www.rongrong.me:14022/rtp/233.18.204.188:5140
+#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="951",CCTV4K
+http://198.204.228.26/live/cctv4ka.m3u8
+#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="952",CCTV4K
+http://107.150.60.122/live/cctv4ka.m3u8
+#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="953",CCTV4K
+http://38.75.136.137:98/gslb/dsdqbv/cctv4k.m3u8?auth=test20251009
+#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="954",CCTV4K
+http://107.150.60.122/live/cctv164k.m3u8
 #EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-id="771",CCTV4K
 http://zteres.sn.chinamobile.com:6060/000000001000/1000000004000011651/1.m3u8?channel-id=ystenlive&Contentid=1000000004000011651&livemode=1&stbId=3
 #EXTINF:-1 group-title="央视" source-id="145",CCTV4K
@@ -1581,6 +1605,10 @@ http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002264
 http://107.150.60.122/live/cctv8k.m3u8
 #EXTINF:-1  tvg-name="CCTV8K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8K.png" group-title="央视" source-id="774",CCTV8K
 http://198.204.240.250:82/live/cctv8k.m3u8
+#EXTINF:-1  tvg-name="CCTV8K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8K.png" group-title="央视" source-id="955",CCTV8K
+http://38.75.136.137:98/gslb/dsdqbv/cctv8k.m3u8?auth=test20251009
+#EXTINF:-1  tvg-name="CCTV8K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8K.png" group-title="央视" source-id="956",CCTV8K
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
 #EXTINF:-1 group-title="央视" source-id="775",CCTV8K
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600156816
 #EXTINF:-1  tvg-name="怀旧剧场" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/怀旧剧场.png" group-title="央视" source-id="776",怀旧剧场
@@ -1619,10 +1647,10 @@ http://104.152.209.49:8181/720p/hjjc.m3u8
 http://120.87.4.10:80/PLTV/88888973/224/3221226614/10000100000000060000000001611743_0.smil/01.m3u8?fmt=ts2hls,123,01.m3u8,0,8594,0,0&accountinfo=7P9/PZjGeZIv+PttGdhw9SUy2v3weVxkOFl4CStfwsm3BmTwjyEukLKuM5iU1lseRsvjjgIIgvmluBgQ+rNdBQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&GuardEncType=2&tenantId=8601
 #EXTINF:-1  tvg-name="怀旧剧场" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/怀旧剧场.png" group-title="央视" source-id="793",怀旧剧场
 http://120.87.19.109:80/PLTV/88888973/224/3221226614/10000100000000060000000001611743_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xIq7zJ+wiplwyxNJVSG5E6QWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1  tvg-name="怀旧剧场" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/怀旧剧场.png" group-title="央视" source-id="957",怀旧剧场
+http://113.195.172.192:1808/hls/154/index.m3u8
 #EXTINF:-1  tvg-name="怀旧剧场" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/怀旧剧场.png" group-title="央视" source-id="794",怀旧剧场
 http://47.97.252.137:8088/daili/hjjc.m3u8?line=0
-#EXTINF:-1  tvg-name="怀旧剧场" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/怀旧剧场.png" group-title="央视" source-id="937",怀旧剧场
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hjjc&usign=aN9l8ZcDvS5vZ_FmDIxoAA
 #EXTINF:-1 group-title="央视" source-id="796",怀旧剧场
 http://120.238.84.45:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视" source-id="797",怀旧剧场
@@ -1705,12 +1733,12 @@ http://104.152.209.49:8181/720p/fyjc.m3u8
 http://120.87.4.26:80/PLTV/88888973/224/3221226620/10000100000000060000000001611762_0.smil/01.m3u8?fmt=ts2hls,383,01.m3u8,0,8597,0,0&accountinfo=7P9/PZjGeZIv+PttGdhw9SUy2v3weVxkOFl4CStfwsm3BmTwjyEukLKuM5iU1lse5k7p803glrlGfvNp9+X4YAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&GuardEncType=2&tenantId=8601
 #EXTINF:-1  tvg-name="风云剧场" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/风云剧场.png" group-title="央视" source-id="836",风云剧场
 http://120.87.19.109:80/PLTV/88888973/224/3221226620/10000100000000060000000001611762_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xwBFdn/sWSvUCwtxknxt5OAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1  tvg-name="风云剧场" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/风云剧场.png" group-title="央视" source-id="958",风云剧场
+http://113.195.172.192:1808/hls/153/index.m3u8
+#EXTINF:-1  tvg-name="风云剧场" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/风云剧场.png" group-title="央视" source-id="959",风云剧场
+http://38.75.136.137:98/gslb/dsdqbv/fyjc.m3u8?auth=test20251009
 #EXTINF:-1  tvg-name="风云剧场" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/风云剧场.png" group-title="央视" source-id="837",风云剧场
 http://47.97.252.137:8088/daili/fyjc.m3u8?line=0
-#EXTINF:-1  tvg-name="风云剧场" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/风云剧场.png" group-title="央视" source-id="938",风云剧场
-http://121.199.48.54/live1/jsbv2b.m3u8?id=fyjc&usign=aN9l8ZcDvS5vZ_FmDIxoAA
-#EXTINF:-1  tvg-name="风云剧场" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/风云剧场.png" group-title="央视" source-id="939",风云剧场
-http://121.199.48.54/live1/jsbv1.m3u8?id=fyjc&usign=aN9l8ZcDvS5vZ_FmDIxoAA
 #EXTINF:-1 group-title="央视" source-id="840",风云剧场
 http://120.238.84.45:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视" source-id="841",风云剧场
@@ -1769,16 +1797,18 @@ http://xch819.cn:7788/624878970
 http://mg.cttv.vip/624878970
 #EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/发现之旅.png" group-title="央视" source-id="868",发现之旅
 https://iptv.raind.fun/624878970
-#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/发现之旅.png" group-title="央视" source-id="940",发现之旅
-http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=202612060602507ccf3465c7ce49279058c5ff9e28170f&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261206060250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=171.8.79.254&SecurityKey=20261206060250&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=075b21b6351e9c96910df411ad15d32f
-#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/发现之旅.png" group-title="央视" source-id="870",发现之旅
-http://114.228.118.207:7788/624878970
-#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/发现之旅.png" group-title="央视" source-id="941",发现之旅
-http://42.94.209.175:7788/624878970
-#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/发现之旅.png" group-title="央视" source-id="869",发现之旅
-http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=2026120510024977d50069184942e18f9cc5c3b844ed1e&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261205100249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=171.8.79.254&SecurityKey=20261205100249&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=2c5d01dcf7a753716dd7c201756f56ce
-#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/发现之旅.png" group-title="央视" source-id="872",发现之旅
-http://8.138.7.223/tv/migu3.php?id=fxzl
+#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/发现之旅.png" group-title="央视" source-id="960",发现之旅
+http://82.157.146.229:8900/play/624878970
+#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/发现之旅.png" group-title="央视" source-id="961",发现之旅
+http://113.98.11.46:3000/624878970
+#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/发现之旅.png" group-title="央视" source-id="962",发现之旅
+http://117.146.74.202:1234/624878970
+#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/发现之旅.png" group-title="央视" source-id="963",发现之旅
+http://8.137.121.66:20241/624878970
+#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/发现之旅.png" group-title="央视" source-id="964",发现之旅
+http://47.103.64.145:8014/624878970
+#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/发现之旅.png" group-title="央视" source-id="965",发现之旅
+http://mg.cttv.vip/migu.php?pid=624878970
 #EXTINF:-1  tvg-name="湖南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南卫视.png" group-title="地方台" source-id="1",湖南卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226307/index.m3u8
 #EXTINF:-1  tvg-name="湖南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南卫视.png" group-title="地方台" source-id="2",湖南卫视
@@ -3471,7 +3501,7 @@ http://gslbserv.itv.cmvideo.cn:80/8467838254824392379/1.m3u8?channel-id=ystenliv
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002498
 #EXTINF:-1 group-title="地方台" source-id="831",黑龙江卫视
 http://A/ku9/js/web.js?id=https://www.hljtv.com/live/folder418/
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-id="黑龙江卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/黑龙江卫视.png" group-title="地方台" source-id="832",黑龙江卫视
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.cn/tv/黑龙江卫视.png" tvg-id="黑龙江卫视" group-title="地方台" source-id="832",黑龙江卫视
 http://107.150.60.122/live/hljwshd.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="" group-title="地方台" source-id="833",黑龙江卫视
 http://118.81.195.79:9003/hls/31/index.m3u8
@@ -4357,6 +4387,12 @@ https://o11.163189.xyz/stream/live/tvbxh/
 http://cdn3.123.rr.kg/stream/live/tvbxh/
 #EXTINF:-1  tvg-name="TVB星河" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB星河.png" group-title="港澳台频道" source-id="98",TVB星河
 https://o11.163189.xyz/stream/live/tvbxh/#https://cdn10.163189.xyz/stream/163189/xinghe/
+#EXTINF:-1  tvg-name="TVB星河" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB星河.png" group-title="港澳台频道" source-id="221",TVB星河
+http://tv.cloudcdn.me:80/live.ts?channelId=133057&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1  tvg-name="TVB星河" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB星河.png" group-title="港澳台频道" source-id="222",TVB星河
+http://tv.cloudcdn.me:80/live.ts?channelId=133059&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1  tvg-name="TVB星河" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB星河.png" group-title="港澳台频道" source-id="223",TVB星河
+https://hrtv.118138.xyz/hr/VFZCIOaYn-aysw.m3u8
 #EXTINF:-1 group-title="港澳台频道" source-id="99",TVB星河
 http://120.198.95.220:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1  tvg-name="ViuTV" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ViuTV.png" group-title="港澳台频道" source-id="100",ViuTV
@@ -4373,6 +4409,8 @@ https://hrtv.118138.xyz/hr/VklVVFY.m3u8
 http://iptv12k.com:35461/live/8032022060101/452381/1008.m3u8
 #EXTINF:-1  tvg-name="ViuTV" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ViuTV.png" group-title="港澳台频道" source-id="106",ViuTV
 http://iptv12k.com:35461/live/test167/12345/1008.m3u8
+#EXTINF:-1  tvg-name="ViuTV" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ViuTV.png" group-title="港澳台频道" source-id="224",ViuTV
+http://50.7.233.114:8278/viu1_twn/playlist.m3u8
 #EXTINF:-1  tvg-name="TVBPearl" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPearl.png" group-title="港澳台频道" source-id="107",TVBPearl
 http://cdn5.163189.xyz/163189/mzt
 #EXTINF:-1  tvg-name="TVBPearl" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPearl.png" group-title="港澳台频道" source-id="108",TVBPearl
@@ -4447,10 +4485,12 @@ http://jy.bhzz.today:2026/YY1/WMHS.php?id=58c7f18e56cd65ef&t=421654433350041247&
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=58c7f18e56cd65ef&t=734122235061123442&line=4&token=xxx
 #EXTINF:-1  tvg-name="TVBPlus" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPlus.png" group-title="港澳台频道" source-id="143",TVBPlus
 https://o11.163189.xyz/stream/tvb/tvbp/#http://r.jdshipin.com/Nr5jq
-#EXTINF:-1  tvg-name="TVBPlus" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPlus.png" group-title="港澳台频道" source-id="145",TVBPlus
-http://jy.bhzz.today:2026/YY1/WMHS.php?id=58c7f18e56cd65ef&t=227296608114338973&line=3&token=xxx
+#EXTINF:-1  tvg-name="TVBPlus" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPlus.png" group-title="港澳台频道" source-id="225",TVBPlus
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=58c7f18e56cd65ef&t=864891801886160784&line=0&token=xxx
 #EXTINF:-1  tvg-name="TVBPlus" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPlus.png" group-title="港澳台频道" source-id="144",TVBPlus
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=58c7f18e56cd65ef&t=186592741088053160&line=2&token=xxx
+#EXTINF:-1  tvg-name="TVBPlus" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPlus.png" group-title="港澳台频道" source-id="226",TVBPlus
+http://cc.123.rr.kg/163189/tvbp
 #EXTINF:-1 group-title="港澳台频道" source-id="146",TVBPlus
 https://vdm6-hw.nbgdsygs.com/live/h6-2.m3u8
 #EXTINF:-1  tvg-name="凤凰香港" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/凤凰香港.png" group-title="港澳台频道" source-id="147",凤凰香港
@@ -4787,10 +4827,8 @@ http://192.151.150.154/live/hbys.m3u8
 http://198.204.228.26/live/hbys.m3u8
 #EXTINF:-1  tvg-name="湖北影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北影视.png" group-title="其他" source-id="94",湖北影视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbys
-#EXTINF:-1  tvg-name="湖北影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北影视.png" group-title="其他" source-id="630",湖北影视
-http://kkk.888.3116598.xyz/api.php?n=ghbzhx&id=BPlzf9&tk=YGJeCMRBQ0DY
-#EXTINF:-1  tvg-name="湖北影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北影视.png" group-title="其他" source-id="631",湖北影视
-http://38.75.136.137:82/live2/hbtv.m3u8?id=hbys&usign=aN9l8ZcDvS5vZ_FmDIxoAA@@Referer=https://m.hbtv.com.cn/@@
+#EXTINF:-1  tvg-name="湖北影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北影视.png" group-title="其他" source-id="672",湖北影视
+http://38.75.136.137:82/live2/hbtv.m3u8?id=hbys&usign=wHmksju9hIEDgIVD22NMEQ@@Referer=https://m.hbtv.com.cn/@@
 #EXTINF:-1 group-title="其他" source-id="96",湖北影视
 http://183.94.146.79:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="其他" source-id="97",湖北影视
@@ -4967,12 +5005,14 @@ http://live.xmcdn.com/live/57/64.m3u8
 http://api2.52tb.xyz/info?id=375&token=20230120rdbtgv
 #EXTINF:-1  tvg-name="五星体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/五星体育.png" group-title="其他" source-id="183",五星体育
 http://198.204.228.26/live/wxtyhd.m3u8
-#EXTINF:-1  tvg-name="五星体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/五星体育.png" group-title="其他" source-id="632",五星体育
-http://121.199.48.54/live1/jsbv2b.m3u8?id=wxtyhd&usign=aN9l8ZcDvS5vZ_FmDIxoAA
-#EXTINF:-1  tvg-name="五星体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/五星体育.png" group-title="其他" source-id="633",五星体育
-http://121.199.48.54/live1/jsbv1.m3u8?id=wxtyhd&usign=aN9l8ZcDvS5vZ_FmDIxoAA
-#EXTINF:-1  tvg-name="五星体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/五星体育.png" group-title="其他" source-id="634",五星体育
-http://38.75.136.137:82/live2/shkk.m3u8?id=wxtyhd&usign=aN9l8ZcDvS5vZ_FmDIxoAA
+#EXTINF:-1  tvg-name="五星体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/五星体育.png" group-title="其他" source-id="673",五星体育
+http://107.150.60.122/live/wxtyhd.m3u8
+#EXTINF:-1  tvg-name="五星体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/五星体育.png" group-title="其他" source-id="674",五星体育
+http://121.199.48.54/live1/jsbv2b.m3u8?id=wxtyhd&usign=wHmksju9hIEDgIVD22NMEQ
+#EXTINF:-1  tvg-name="五星体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/五星体育.png" group-title="其他" source-id="675",五星体育
+http://121.199.48.54/live1/jsbv1.m3u8?id=wxtyhd&usign=wHmksju9hIEDgIVD22NMEQ
+#EXTINF:-1  tvg-name="五星体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/五星体育.png" group-title="其他" source-id="676",五星体育
+http://38.75.136.137:82/live2/shkk.m3u8?id=wxtyhd&usign=wHmksju9hIEDgIVD22NMEQ
 #EXTINF:-1  tvg-name="五星体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/五星体育.png" group-title="其他" source-id="187",五星体育
 http://zteres.sn.chinamobile.com:6060/000000001000/2000000002000000007/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000007&livemode=1&stbId=3
 #EXTINF:-1 group-title="其他" source-id="188",五星体育
@@ -4989,10 +5029,28 @@ http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
 http://121.199.48.54/live1/jsbv1.m3u8?id=jbtyhd&usign=iAC6PpvqWaMuHJ-udIHnjw
 #EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="194",劲爆体育
 http://121.199.48.54/live1/jsbv2b.m3u8?id=jbtyhd&usign=iAC6PpvqWaMuHJ-udIHnjw
-#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="635",劲爆体育
-http://121.199.48.54/live1/jsbv2b.m3u8?id=jbtyhd&usign=aN9l8ZcDvS5vZ_FmDIxoAA
-#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="636",劲爆体育
-http://121.199.48.54/live1/jsbv1.m3u8?id=jbtyhd&usign=aN9l8ZcDvS5vZ_FmDIxoAA
+#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="677",劲爆体育
+http://173.208.212.130:8181/720p/jbtyhd.m3u8
+#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="678",劲爆体育
+http://198.204.228.26/live/jbtyhd.m3u8
+#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="679",劲爆体育
+http://38.75.136.137:98/gslb/dsdqbv/jbtyhd.m3u8?auth=test20251009
+#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="680",劲爆体育
+http://173.208.212.130:8181/1080p/jbtyhd.m3u8
+#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="681",劲爆体育
+http://107.150.60.122/live/jbtyhd.m3u8
+#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="682",劲爆体育
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jbtyhd
+#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="683",劲爆体育
+http://38.75.136.137:98/gslb/dsdqpub/jbtyhd.m3u8?auth=testpub
+#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="684",劲爆体育
+http://192.151.150.154/live/jbtyhd.m3u8
+#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="685",劲爆体育
+http://204.12.221.218:8181/3m1080p/jbtyhd.m3u8
+#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="686",劲爆体育
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jbtyhd&usign=wHmksju9hIEDgIVD22NMEQ
+#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="687",劲爆体育
+http://121.199.48.54/live1/jsbv1.m3u8?id=jbtyhd&usign=wHmksju9hIEDgIVD22NMEQ
 #EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="197",劲爆体育
 http://8.138.7.223/tv/migu3.php?id=jbty
 #EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="其他" source-id="198",劲爆体育
@@ -5231,8 +5289,6 @@ http://k.061899.xyz/k.php?id=cgtnjl
 http://gslbserv.itv.cmvideo.cn:80/8428799834696888424/1.m3u8?channel-id=ystenlive&Contentid=8428799834696888424&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="其他" source-id="309",CGTN纪录
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600084781
-#EXTINF:-1 tvg-name="CGTN纪录" tvg-id="CGTN纪录" tvg-logo="https://tb.zbds.top/logo/CGTN纪录.png" group-title="其他" source-id="643",CGTN纪录
-https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 #EXTINF:-1 group-title="其他" source-id="311",浙江之江纪录
 http://ali-xwl.cztv.com/live/channel121080Plxw.m3u8
 #EXTINF:-1 group-title="其他" source-id="312",浙江之江纪录
@@ -5241,6 +5297,8 @@ https://ali-xwl.cztv.com/live/channel121080Pnew.m3u8
 https://ali-xwl.cztv.com/live/channel12720Pnew.m3u8
 #EXTINF:-1 group-title="其他" source-id="314",浙江之江纪录
 http://A/ku9/js/web.js?id=https://www.cztv.com/liveTV/112
+#EXTINF:-1 tvg-name="浙江之江纪录" group-title="其他" source-id="688",浙江之江纪录
+https://iptv-search.com/live/fav/VTJf7y7q1jkVGrTNcYs818lDPGODavmK/88ba94e7
 #EXTINF:-1  tvg-name="CETV1" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV1.png" group-title="其他" source-id="316",CETV1
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225652/index.m3u8
 #EXTINF:-1  tvg-name="CETV1" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV1.png" group-title="其他" source-id="317",CETV1
@@ -5279,8 +5337,8 @@ https://my9.ltd/tv/migu/?pid=923287154
 http://xch819.cn:7788/923287154
 #EXTINF:-1  tvg-name="CETV1" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV1.png" group-title="其他" source-id="334",CETV1
 https://iptv.raind.fun/923287154
-#EXTINF:-1  tvg-name="CETV1" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV1.png" group-title="其他" source-id="644",CETV1
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv1/50/20240709/index.m3u8?msisdn=202612060802561b5bc515a45645b78bef6ab2e69f1573&mdspid=&spid=699004&netType=0&sid=5910022150&pid=2028597139&timestamp=20261206080256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287154&ParentNodeID=-99&assertID=5910022150&client_ip=171.8.79.254&SecurityKey=20261206080256&promotionId=&mvid=5900006636&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f973a4b30c53193adf5bd30acfdb1530
+#EXTINF:-1  tvg-name="CETV1" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV1.png" group-title="其他" source-id="689",CETV1
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv1/50/20240709/index.m3u8?msisdn=2026120708025690e51ced0438441d895b866bf30a2340&mdspid=&spid=699004&netType=0&sid=5910022150&pid=2028597139&timestamp=20261207080256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287154&ParentNodeID=-99&assertID=5910022150&client_ip=171.8.79.254&SecurityKey=20261207080256&promotionId=&mvid=5900006636&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d0d4860e303df5f0da0cc31abaa09c09
 #EXTINF:-1 group-title="其他" source-id="336",CETV1
 http://k.061899.xyz/k.php?id=cetv1
 #EXTINF:-1 group-title="其他" source-id="337",CETV1
@@ -5319,18 +5377,20 @@ https://my9.ltd/tv/migu/?pid=923287211
 http://xch819.cn:7788/923287211
 #EXTINF:-1  tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="其他" source-id="354",CETV2
 https://iptv.raind.fun/923287211
-#EXTINF:-1  tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="其他" source-id="645",CETV2
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv2/50/20240709/index.m3u8?msisdn=202612060802563b0b47e52e9d43ec8d8f1fcda75e2227&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261206080256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=171.8.79.254&SecurityKey=20261206080256&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6691e22d19c5a45e174aae1ee2b2baef
-#EXTINF:-1  tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="其他" source-id="646",CETV2
-http://114.254.36.150:8888/rtp/239.3.1.54:4120
-#EXTINF:-1  tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="其他" source-id="647",CETV2
-http://123.118.59.22:8686/rtp/239.3.1.54:4120
-#EXTINF:-1  tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="其他" source-id="648",CETV2
-http://124.165.188.116:7788/923287211
+#EXTINF:-1  tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="其他" source-id="690",CETV2
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv2/50/20240709/index.m3u8?msisdn=202612070802561ff2d92364f54f3b84a3ab9c65af3524&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261207080256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=171.8.79.254&SecurityKey=20261207080256&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ab40b68202fe8fa6179651279b720df7
+#EXTINF:-1  tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="其他" source-id="691",CETV2
+http://61.138.99.166:10080/hls/18/index.m3u8
+#EXTINF:-1  tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="其他" source-id="692",CETV2
+http://1.58.65.143:4000/rtp/229.58.190.59:5000
+#EXTINF:-1  tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="其他" source-id="693",CETV2
+http://221.220.132.15:8012/rtp/239.3.1.54:4120
 #EXTINF:-1  tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="其他" source-id="356",CETV2
 http://111.196.134.194:20000/rtp/239.3.1.54:4120
-#EXTINF:-1  tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="其他" source-id="649",CETV2
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv2/50/20240709/index.m3u8?msisdn=202612051202566d7d4f31be9f4ece944a0828e46d4997&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261205120256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=171.8.79.254&SecurityKey=20261205120256&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e5a060c164a0058f4df64339a6e628f5
+#EXTINF:-1  tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="其他" source-id="645",CETV2
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv2/50/20240709/index.m3u8?msisdn=202612060802563b0b47e52e9d43ec8d8f1fcda75e2227&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261206080256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=171.8.79.254&SecurityKey=20261206080256&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6691e22d19c5a45e174aae1ee2b2baef
+#EXTINF:-1  tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="其他" source-id="694",CETV2
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv2/50/20240709/index.m3u8?msisdn=20261206120256b7d759c59e44489abae61d62ce3ba587&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261206120256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=171.8.79.254&SecurityKey=20261206120256&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=4b2767fbc47358c0843e0051f94d4ebd
 #EXTINF:-1  tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="其他" source-id="357",CETV2
 http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226425/index.m3u8
 #EXTINF:-1 group-title="其他" source-id="358",CETV2
@@ -5355,6 +5415,8 @@ http://198.204.228.26/live/cetv3.m3u8
 http://107.150.60.122/live/cetv3.m3u8
 #EXTINF:-1 group-title="其他" source-id="368",CETV3
 http://183.222.15.202:4321/rtp/239.11.0.247:5140
+#EXTINF:-1 tvg-id="CETV3.cn@SD" tvg-logo="https://i.imgur.com/nkXzRJ6.png" group-title="其他" source-id="695",CETV3
+http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="369",CETV4
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
 #EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="370",CETV4
@@ -5381,18 +5443,16 @@ https://my9.ltd/tv/migu/?pid=923287339
 http://xch819.cn:7788/923287339
 #EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="381",CETV4
 https://iptv.raind.fun/923287339
-#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="650",CETV4
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv4/50/20240709/index.m3u8?msisdn=2026120608025693bb434e4a9d46bba0a6155b46c64351&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261206080256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=171.8.79.254&SecurityKey=20261206080256&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5539bf9b62371a3e38b5568198d1909c
-#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="651",CETV4
-http://114.254.36.150:8888/rtp/239.3.1.56:4120
-#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="652",CETV4
-http://123.118.59.22:8686/rtp/239.3.1.56:4120
-#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="653",CETV4
-http://124.165.188.116:7788/923287339
-#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="383",CETV4
-http://39.77.158.179:4002/rtp/239.253.254.116:8000
-#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="654",CETV4
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv4/50/20240709/index.m3u8?msisdn=202612051202575a235fbd2efd480088746a5e501053de&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261205120257&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=171.8.79.254&SecurityKey=20261205120257&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=7d25f6fc5b08902f1c120880579198f8
+#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="696",CETV4
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv4/50/20240709/index.m3u8?msisdn=20261207080256c9f1783aa4f840c696e738c27a2d111f&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261207080256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=171.8.79.254&SecurityKey=20261207080256&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0bd53c6c4f88cf71ef565f31dd8f2280
+#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="697",CETV4
+http://221.220.132.15:8012/rtp/239.3.1.56:4120
+#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="698",CETV4
+http://1.58.65.143:4000/rtp/229.58.190.66:5000
+#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="384",CETV4
+http://106.59.3.189:55555/rtp/239.200.201.122:8784
+#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="699",CETV4
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv4/50/20240709/index.m3u8?msisdn=2026120612025618dd7fc6779b45268d7c0161313eda73&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261206120256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=171.8.79.254&SecurityKey=20261206120256&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=035f909afbaa44f6f0ff7653dfbb71cf
 #EXTINF:-1  tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="其他" source-id="385",CETV4
 http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
 #EXTINF:-1 group-title="其他" source-id="386",CETV4
@@ -5481,8 +5541,6 @@ http://A/ku9/js/web.js?id=https://www.yangshipin.cn/tv/home?pid=600014550
 http://mg.cttv.vip/609017205
 #EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" group-title="其他" source-id="428",CGTN
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
-#EXTINF:-1 tvg-name="CGTN" tvg-id="CGTN纪录" tvg-logo="https://tb.zbds.top/logo/CGTN.png" group-title="其他" source-id="655",CGTN
-http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 #EXTINF:-1 group-title="其他" source-id="429",上海新闻综合
 http://k.061899.xyz/k.php?id=shxw
 #EXTINF:-1 group-title="其他" source-id="430",上海新闻综合
@@ -5549,6 +5607,8 @@ http://123.160.234.160:85/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 http://117.66.250.157:5003/hntv-149
 #EXTINF:-1 group-title="其他" source-id="461",河南新闻
 http://123.160.172.52:85/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河南新闻" group-title="其他" source-id="700",河南新闻
+https://iptv-search.com/live/fav/VTJf7y7q1jkVGrTNcYs818lDPGODavmK/a725f872
 #EXTINF:-1 group-title="其他" source-id="463",浙江新闻频道
 http://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
 #EXTINF:-1 group-title="其他" source-id="464",浙江新闻频道
@@ -5581,16 +5641,26 @@ http://121.199.48.54/live1/jsbv2b.m3u8?id=fjxw&usign=iAC6PpvqWaMuHJ-udIHnjw
 http://live.xmcdn.com/live/792/64.m3u8
 #EXTINF:-1  tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="其他" source-id="478",福建新闻
 http://120.40.39.246:352/newlive/live/hls/18/live.m3u8
-#EXTINF:-1  tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="其他" source-id="656",福建新闻
-http://121.199.48.54/live1/jsbv2b.m3u8?id=fjxw&usign=aN9l8ZcDvS5vZ_FmDIxoAA
-#EXTINF:-1  tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="其他" source-id="657",福建新闻
-http://121.199.48.54/live1/jsbv1.m3u8?id=fjxw&usign=aN9l8ZcDvS5vZ_FmDIxoAA
-#EXTINF:-1  tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="其他" source-id="658",福建新闻
-http://121.199.48.54/live1/fjtv.m3u8?id=fjxw&usign=aN9l8ZcDvS5vZ_FmDIxoAA
+#EXTINF:-1  tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="其他" source-id="701",福建新闻
+http://107.150.60.122/live/fjxw.m3u8
+#EXTINF:-1  tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="其他" source-id="702",福建新闻
+http://173.208.212.130:8181/1080p/fjxw.m3u8
+#EXTINF:-1  tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="其他" source-id="703",福建新闻
+http://173.208.212.130:8181/720p/fjxw.m3u8
+#EXTINF:-1  tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="其他" source-id="704",福建新闻
+http://192.151.150.154/live/fjxw.m3u8
+#EXTINF:-1  tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="其他" source-id="705",福建新闻
+http://198.204.228.26/live/fjxw.m3u8
+#EXTINF:-1  tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="其他" source-id="706",福建新闻
+http://204.12.221.218:8181/3m1080p/fjxw.m3u8
+#EXTINF:-1  tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="其他" source-id="707",福建新闻
+http://38.75.136.137:98/gslb/dsdqbv/fjxw.m3u8?auth=test20251009
 #EXTINF:-1 group-title="其他" source-id="482",福建新闻
 http://A/ku9/js/web.js?id=https://live.fjtv.net/xwpd/
 #EXTINF:-1 group-title="其他" source-id="483",福建新闻
 http://110.80.17.38:9999/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="福建新闻" group-title="其他" source-id="708",福建新闻
+https://iptv-search.com/live/fav/VTJf7y7q1jkVGrTNcYs818lDPGODavmK/a1cc4b7a
 #EXTINF:-1  tvg-name="河南梨园" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南梨园.png" group-title="其他" source-id="485",河南梨园
 http://1.94.31.214/php/hntv.php?id=hnly
 #EXTINF:-1 group-title="其他" source-id="486",河南梨园
@@ -5603,6 +5673,8 @@ http://117.66.250.157:5003/hntv-154
 http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=16
 #EXTINF:-1 group-title="其他" source-id="490",河南梨园
 http://123.160.172.52:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河南梨园" group-title="其他" source-id="709",河南梨园
+https://iptv-search.com/live/fav/VTJf7y7q1jkVGrTNcYs818lDPGODavmK/f4c7df90
 #EXTINF:-1 group-title="其他" source-id="492",岭南戏曲
 http://120.238.84.45:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="其他" source-id="493",岭南戏曲
@@ -5629,6 +5701,8 @@ http://mg.cttv.vip/637444975
 http://117.66.250.157:5003/hntv-194
 #EXTINF:-1 group-title="其他" source-id="504",国学频道
 http://123.12.8.224:85/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="国学频道" group-title="其他" source-id="710",国学频道
+https://iptv-search.com/live/fav/VTJf7y7q1jkVGrTNcYs818lDPGODavmK/e0d37715
 #EXTINF:-1 group-title="其他" source-id="506",中国天气
 http://221.7.49.226:50085/tsfile/live/0018_8.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="其他" source-id="507",中国天气
@@ -5693,12 +5767,12 @@ http://39.165.39.49:85/tsfile/live/1109_1.m3u8?key=txiptv&playlive=0&authid=0
 http://121.199.48.54/live1/hatv.m3u8?id=hatv3&usign=iAC6PpvqWaMuHJ-udIHnjw
 #EXTINF:-1  tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="其他" source-id="537",河南民生
 http://123.207.224.130:123/henan/henan.php?id=hnms
-#EXTINF:-1  tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="其他" source-id="659",河南民生
-http://222.89.19.132:808/hls/18/index.m3u8
-#EXTINF:-1  tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="其他" source-id="660",河南民生
-http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=e0e63c63a0b7c71148ccc1243934ca88&wsTime=1796457787
-#EXTINF:-1  tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="其他" source-id="661",河南民生
-http://121.199.48.54/live1/hatv.m3u8?id=hatv3&usign=aN9l8ZcDvS5vZ_FmDIxoAA
+#EXTINF:-1  tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="其他" source-id="711",河南民生
+http://222.89.19.83:808/hls/18/index.m3u8
+#EXTINF:-1  tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="其他" source-id="712",河南民生
+http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=6f9327ac1f366a71a57f6796d5cce4f8&wsTime=1796540667
+#EXTINF:-1  tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="其他" source-id="713",河南民生
+http://121.199.48.54/live1/hatv.m3u8?id=hatv3&usign=wHmksju9hIEDgIVD22NMEQ
 #EXTINF:-1 group-title="其他" source-id="539",河南民生
 http://zmgd.zyrnet.com:8888/hls/22/index.m3u8
 #EXTINF:-1 group-title="其他" source-id="540",河南民生
@@ -5715,6 +5789,8 @@ http://117.66.250.157:5003/hntv-146
 http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=15
 #EXTINF:-1 group-title="其他" source-id="546",河南民生
 http://123.160.172.52:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河南民生" group-title="其他" source-id="714",河南民生
+https://iptv-search.com/live/fav/VTJf7y7q1jkVGrTNcYs818lDPGODavmK/7abe6d0b
 #EXTINF:-1  tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="其他" source-id="548",河南都市
 http://222.89.19.132:808/hls/17/index.m3u8
 #EXTINF:-1  tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="其他" source-id="549",河南都市
@@ -5727,8 +5803,10 @@ http://zzssw01.55555.io:9901/tsfile/live/1002_1.m3u8
 http://123.207.224.130:123/henan/henan.php?id=hnds
 #EXTINF:-1  tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="其他" source-id="553",河南都市
 http://1.94.31.214/php/hntv.php?id=hnds
-#EXTINF:-1  tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="其他" source-id="662",河南都市
-http://121.199.48.54/live1/hatv.m3u8?id=hatv2&usign=aN9l8ZcDvS5vZ_FmDIxoAA
+#EXTINF:-1  tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="其他" source-id="715",河南都市
+http://222.89.19.83:808/hls/17/index.m3u8
+#EXTINF:-1  tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="其他" source-id="716",河南都市
+http://121.199.48.54/live1/hatv.m3u8?id=hatv2&usign=wHmksju9hIEDgIVD22NMEQ
 #EXTINF:-1 group-title="其他" source-id="556",河南都市
 http://zmgd.zyrnet.com:8888/hls/21/index.m3u8
 #EXTINF:-1 group-title="其他" source-id="557",河南都市
@@ -5741,6 +5819,8 @@ http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=13
 http://A/ku9/js/web.js?id=https://www.hntv2.net/index.html%23/pages/tv/index
 #EXTINF:-1 group-title="其他" source-id="561",河南都市
 http://123.160.172.52:85/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河南都市" group-title="其他" source-id="717",河南都市
+https://iptv-search.com/live/fav/VTJf7y7q1jkVGrTNcYs818lDPGODavmK/5f2b159f
 #EXTINF:-1  tvg-name="湖北经视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北经视.png" group-title="其他" source-id="563",湖北经视
 http://38.75.136.137:98/gslb/dsdqpub/hbjs.m3u8?auth=testpub
 #EXTINF:-1  tvg-name="湖北经视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北经视.png" group-title="其他" source-id="564",湖北经视
@@ -5753,8 +5833,8 @@ http://107.150.60.122/live/hbjs.m3u8
 http://198.204.228.26/live/hbjs.m3u8
 #EXTINF:-1  tvg-name="湖北经视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北经视.png" group-title="其他" source-id="568",湖北经视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbjs
-#EXTINF:-1  tvg-name="湖北经视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北经视.png" group-title="其他" source-id="663",湖北经视
-http://38.75.136.137:82/live2/hbtv.m3u8?id=hbjs&usign=aN9l8ZcDvS5vZ_FmDIxoAA@@Referer=https://m.hbtv.com.cn/@@
+#EXTINF:-1  tvg-name="湖北经视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北经视.png" group-title="其他" source-id="718",湖北经视
+http://38.75.136.137:82/live2/hbtv.m3u8?id=hbjs&usign=wHmksju9hIEDgIVD22NMEQ@@Referer=https://m.hbtv.com.cn/@@
 #EXTINF:-1 group-title="其他" source-id="570",湖北经视
 http://183.94.146.79:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="其他" source-id="571",湖北经视
@@ -5777,8 +5857,8 @@ http://192.151.150.154/live/hbls.m3u8
 http://198.204.228.26/live/hbls.m3u8
 #EXTINF:-1  tvg-name="湖北垄上" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北垄上.png" group-title="其他" source-id="580",湖北垄上
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbls
-#EXTINF:-1  tvg-name="湖北垄上" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北垄上.png" group-title="其他" source-id="664",湖北垄上
-http://38.75.136.137:82/live2/hbtv.m3u8?id=hbls&usign=aN9l8ZcDvS5vZ_FmDIxoAA@@Referer=https://m.hbtv.com.cn/@@
+#EXTINF:-1  tvg-name="湖北垄上" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北垄上.png" group-title="其他" source-id="719",湖北垄上
+http://38.75.136.137:82/live2/hbtv.m3u8?id=hbls&usign=wHmksju9hIEDgIVD22NMEQ@@Referer=https://m.hbtv.com.cn/@@
 #EXTINF:-1 group-title="其他" source-id="582",湖北垄上
 http://183.94.146.79:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="其他" source-id="583",湖北垄上
@@ -5821,16 +5901,18 @@ https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8\r\n
 https://ali-xwl.cztv.com/live/channel02720Pnew.m3u8
 #EXTINF:-1  tvg-name="浙江钱江" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江钱江.png" group-title="其他" source-id="602",浙江钱江
 https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
-#EXTINF:-1  tvg-name="浙江钱江" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江钱江.png" group-title="其他" source-id="665",浙江钱江
-http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv2&usign=aN9l8ZcDvS5vZ_FmDIxoAA
-#EXTINF:-1  tvg-name="浙江钱江" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江钱江.png" group-title="其他" source-id="666",浙江钱江
-http://121.199.48.54/live1/zjtv.m3u8?id=zjtv2&usign=aN9l8ZcDvS5vZ_FmDIxoAA
-#EXTINF:-1  tvg-name="浙江钱江" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江钱江.png" group-title="其他" source-id="667",浙江钱江
-http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv2&usign=aN9l8ZcDvS5vZ_FmDIxoAA
+#EXTINF:-1  tvg-name="浙江钱江" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江钱江.png" group-title="其他" source-id="720",浙江钱江
+http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv2&usign=wHmksju9hIEDgIVD22NMEQ
+#EXTINF:-1  tvg-name="浙江钱江" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江钱江.png" group-title="其他" source-id="721",浙江钱江
+http://121.199.48.54/live1/zjtv.m3u8?id=zjtv2&usign=wHmksju9hIEDgIVD22NMEQ
+#EXTINF:-1  tvg-name="浙江钱江" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江钱江.png" group-title="其他" source-id="722",浙江钱江
+http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv2&usign=wHmksju9hIEDgIVD22NMEQ
 #EXTINF:-1 group-title="其他" source-id="606",浙江钱江
 http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
 #EXTINF:-1 group-title="其他" source-id="607",浙江钱江
 http://A/ku9/js/web.js?id=https://www.cztv.com/liveTV/102
+#EXTINF:-1 tvg-name="浙江钱江" group-title="其他" source-id="723",浙江钱江
+https://iptv-search.com/live/fav/VTJf7y7q1jkVGrTNcYs818lDPGODavmK/74b2b54e
 #EXTINF:-1  tvg-name="浙江民生休闲" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江民生休闲.png" group-title="其他" source-id="609",浙江民生休闲
 https://ali-xwl.cztv.com/live/channel061080Plxw.m3u8
 #EXTINF:-1  tvg-name="浙江民生休闲" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江民生休闲.png" group-title="其他" source-id="610",浙江民生休闲
@@ -5855,14 +5937,16 @@ https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
 https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?
 #EXTINF:-1  tvg-name="浙江民生休闲" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江民生休闲.png" group-title="其他" source-id="620",浙江民生休闲
 https://ali-xwl.cztv.com/live/channel06720Pnew.m3u8
-#EXTINF:-1  tvg-name="浙江民生休闲" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江民生休闲.png" group-title="其他" source-id="668",浙江民生休闲
-http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv6&usign=aN9l8ZcDvS5vZ_FmDIxoAA
-#EXTINF:-1  tvg-name="浙江民生休闲" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江民生休闲.png" group-title="其他" source-id="669",浙江民生休闲
-http://121.199.48.54/live1/zjtv.m3u8?id=zjtv6&usign=aN9l8ZcDvS5vZ_FmDIxoAA
-#EXTINF:-1  tvg-name="浙江民生休闲" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江民生休闲.png" group-title="其他" source-id="670",浙江民生休闲
-http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv6&usign=aN9l8ZcDvS5vZ_FmDIxoAA
+#EXTINF:-1  tvg-name="浙江民生休闲" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江民生休闲.png" group-title="其他" source-id="724",浙江民生休闲
+http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv6&usign=wHmksju9hIEDgIVD22NMEQ
+#EXTINF:-1  tvg-name="浙江民生休闲" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江民生休闲.png" group-title="其他" source-id="725",浙江民生休闲
+http://121.199.48.54/live1/zjtv.m3u8?id=zjtv6&usign=wHmksju9hIEDgIVD22NMEQ
+#EXTINF:-1  tvg-name="浙江民生休闲" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江民生休闲.png" group-title="其他" source-id="726",浙江民生休闲
+http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv6&usign=wHmksju9hIEDgIVD22NMEQ
 #EXTINF:-1 group-title="其他" source-id="624",浙江民生休闲
 http://A/ku9/js/web.js?id=https://www.cztv.com/liveTV/106
+#EXTINF:-1 tvg-name="浙江民生休闲" group-title="其他" source-id="727",浙江民生休闲
+https://iptv-search.com/live/fav/VTJf7y7q1jkVGrTNcYs818lDPGODavmK/8fc5860b
 #EXTINF:-1 tvg-name="浙江民生休闲" group-title="其他" source-id="671",浙江民生休闲
 https://iptv-search.com/live/fav/VTJf7y7q1jkVGrTNcYs818lDPGODavmK/1d9a054b
 #EXTINF:-1 group-title="其他" source-id="627",江苏城市

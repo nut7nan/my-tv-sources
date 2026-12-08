@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-06T22:44:17.158551+00:00",
+  "time": "2026-12-08T04:57:08.943842+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 4939,
-      "added": 1568,
+      "entries": 5445,
+      "added": 1602,
       "duplicates": 23,
-      "invalid": 34,
-      "filtered": 3348
+      "invalid": 33,
+      "filtered": 3820
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -69,11 +69,11 @@
     {
       "source": "bang359/dsj / iphone.txt",
       "scope": "channel-list",
-      "entries": 83,
+      "entries": 78,
       "added": 26,
       "duplicates": 27,
       "invalid": 0,
-      "filtered": 30
+      "filtered": 25
     },
     {
       "source": "bang359/dsj / ku9.txt",
@@ -96,20 +96,20 @@
     {
       "source": "cupid940322 / china-local.m3u8",
       "scope": "channel-list",
-      "entries": 610,
-      "added": 2,
+      "entries": 985,
+      "added": 11,
       "duplicates": 0,
       "invalid": 0,
-      "filtered": 608
+      "filtered": 974
     },
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 6212,
-      "added": 8,
-      "duplicates": 40,
+      "entries": 6336,
+      "added": 6,
+      "duplicates": 39,
       "invalid": 0,
-      "filtered": 6164
+      "filtered": 6291
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -123,20 +123,20 @@
     {
       "source": "iptv-org.github.io cn.m3u / cn.m3u",
       "scope": "channel-list",
-      "entries": 159,
-      "added": 1,
+      "entries": 164,
+      "added": 2,
       "duplicates": 20,
       "invalid": 0,
-      "filtered": 138
+      "filtered": 142
     }
   ],
   "total_channels": 193,
   "new_channels": 0,
-  "total_lines": 3028,
+  "total_lines": 3070,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 890
+      "lines": 905
     },
     "local": {
       "channels": 27,
@@ -144,7 +144,7 @@
     },
     "hmt": {
       "channels": 12,
-      "lines": 220
+      "lines": 225
     },
     "international": {
       "channels": 0,
@@ -152,7 +152,7 @@
     },
     "other": {
       "channels": 48,
-      "lines": 635
+      "lines": 657
     },
     "Documentary-EN": {
       "channels": 25,
@@ -177,8 +177,8 @@
     "requested": 57,
     "matched": 57,
     "missing": [],
-    "entries": 2948,
-    "filtered": 2891,
+    "entries": 2944,
+    "filtered": 2887,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
@@ -248,8 +248,8 @@
         "channel": "CBC"
       }
     ],
-    "entries": 2066,
-    "filtered": 2046,
+    "entries": 2061,
+    "filtered": 2041,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
