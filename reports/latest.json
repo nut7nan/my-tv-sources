@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-09T01:46:35.126341+00:00",
+  "time": "2026-12-10T06:12:43.456758+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 5244,
-      "added": 1592,
+      "entries": 5257,
+      "added": 1590,
       "duplicates": 23,
       "invalid": 28,
-      "filtered": 3629
+      "filtered": 3644
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -33,45 +33,45 @@
     {
       "source": "Best-fan IPTV / cn_all_status.m3u8",
       "scope": "channel-list",
-      "entries": 477,
-      "added": 330,
-      "duplicates": 88,
+      "entries": 440,
+      "added": 309,
+      "duplicates": 76,
       "invalid": 0,
-      "filtered": 59
+      "filtered": 55
     },
     {
       "source": "bang359/dsj / dsj.txt",
       "scope": "channel-list",
       "entries": 653,
-      "added": 365,
-      "duplicates": 101,
+      "added": 362,
+      "duplicates": 104,
       "invalid": 1,
       "filtered": 187
     },
     {
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "channel-list",
-      "entries": 1261,
-      "added": 303,
-      "duplicates": 77,
+      "entries": 1266,
+      "added": 301,
+      "duplicates": 80,
       "invalid": 3,
-      "filtered": 881
+      "filtered": 885
     },
     {
       "source": "bang359/dsj / dsjcs1.txt",
       "scope": "channel-list",
-      "entries": 1316,
-      "added": 31,
-      "duplicates": 366,
+      "entries": 1320,
+      "added": 27,
+      "duplicates": 369,
       "invalid": 3,
-      "filtered": 919
+      "filtered": 924
     },
     {
       "source": "bang359/dsj / iphone.txt",
       "scope": "channel-list",
       "entries": 78,
-      "added": 25,
-      "duplicates": 28,
+      "added": 24,
+      "duplicates": 29,
       "invalid": 0,
       "filtered": 25
     },
@@ -96,8 +96,8 @@
     {
       "source": "cupid940322 / china-local.m3u8",
       "scope": "channel-list",
-      "entries": 990,
-      "added": 12,
+      "entries": 991,
+      "added": 13,
       "duplicates": 0,
       "invalid": 0,
       "filtered": 978
@@ -105,11 +105,11 @@
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 6225,
-      "added": 10,
-      "duplicates": 35,
+      "entries": 6271,
+      "added": 7,
+      "duplicates": 41,
       "invalid": 0,
-      "filtered": 6180
+      "filtered": 6223
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -124,23 +124,23 @@
       "source": "iptv-org.github.io cn.m3u / cn.m3u",
       "scope": "channel-list",
       "entries": 164,
-      "added": 2,
-      "duplicates": 20,
+      "added": 1,
+      "duplicates": 21,
       "invalid": 0,
       "filtered": 142
     }
   ],
-  "total_channels": 193,
+  "total_channels": 192,
   "new_channels": 0,
-  "total_lines": 3102,
+  "total_lines": 3065,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 900
+      "lines": 903
     },
     "local": {
       "channels": 27,
-      "lines": 1234
+      "lines": 1195
     },
     "hmt": {
       "channels": 12,
@@ -155,8 +155,8 @@
       "lines": 651
     },
     "Documentary-EN": {
-      "channels": 25,
-      "lines": 27
+      "channels": 24,
+      "lines": 26
     },
     "Sports-EN": {
       "channels": 28,
@@ -175,15 +175,20 @@
   "english": {
     "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
     "requested": 57,
-    "matched": 57,
-    "missing": [],
-    "entries": 2949,
-    "filtered": 2892,
+    "matched": 56,
+    "missing": [
+      {
+        "category": "Documentary-EN",
+        "channel": "BBC Earth Romania"
+      }
+    ],
+    "entries": 2938,
+    "filtered": 2882,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
-        "channels": 23,
-        "lines": 24
+        "channels": 22,
+        "lines": 23
       },
       "Sports-EN": {
         "channels": 26,
@@ -248,13 +253,13 @@
         "channel": "CBC"
       }
     ],
-    "entries": 2062,
-    "filtered": 2042,
+    "entries": 2058,
+    "filtered": 2038,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
-        "channels": 25,
-        "lines": 27
+        "channels": 24,
+        "lines": 26
       },
       "Sports-EN": {
         "channels": 28,
