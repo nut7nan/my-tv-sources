@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-11T08:00:02.873165+00:00",
+  "time": "2026-12-12T08:09:27.075594+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
@@ -33,18 +33,18 @@
     {
       "source": "Best-fan IPTV / cn_all_status.m3u8",
       "scope": "channel-list",
-      "entries": 608,
-      "added": 406,
-      "duplicates": 140,
+      "entries": 596,
+      "added": 409,
+      "duplicates": 107,
       "invalid": 0,
-      "filtered": 62
+      "filtered": 80
     },
     {
       "source": "bang359/dsj / dsj.txt",
       "scope": "channel-list",
       "entries": 653,
-      "added": 361,
-      "duplicates": 105,
+      "added": 359,
+      "duplicates": 107,
       "invalid": 1,
       "filtered": 187
     },
@@ -52,8 +52,8 @@
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "channel-list",
       "entries": 1266,
-      "added": 302,
-      "duplicates": 79,
+      "added": 305,
+      "duplicates": 76,
       "invalid": 3,
       "filtered": 885
     },
@@ -70,8 +70,8 @@
       "source": "bang359/dsj / iphone.txt",
       "scope": "channel-list",
       "entries": 78,
-      "added": 24,
-      "duplicates": 29,
+      "added": 22,
+      "duplicates": 31,
       "invalid": 0,
       "filtered": 25
     },
@@ -96,20 +96,20 @@
     {
       "source": "cupid940322 / china-local.m3u8",
       "scope": "channel-list",
-      "entries": 965,
+      "entries": 966,
       "added": 12,
       "duplicates": 0,
       "invalid": 0,
-      "filtered": 953
+      "filtered": 954
     },
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 6109,
-      "added": 8,
-      "duplicates": 40,
+      "entries": 6296,
+      "added": 7,
+      "duplicates": 45,
       "invalid": 0,
-      "filtered": 6061
+      "filtered": 6244
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -132,19 +132,19 @@
   ],
   "total_channels": 192,
   "new_channels": 0,
-  "total_lines": 3168,
+  "total_lines": 3169,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 951
+      "lines": 950
     },
     "local": {
       "channels": 27,
-      "lines": 1247
+      "lines": 1252
     },
     "hmt": {
       "channels": 12,
-      "lines": 224
+      "lines": 226
     },
     "international": {
       "channels": 0,
@@ -152,7 +152,7 @@
     },
     "other": {
       "channels": 48,
-      "lines": 654
+      "lines": 649
     },
     "Documentary-EN": {
       "channels": 24,
@@ -182,8 +182,8 @@
         "channel": "BBC Earth Romania"
       }
     ],
-    "entries": 2947,
-    "filtered": 2891,
+    "entries": 2928,
+    "filtered": 2872,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
@@ -253,8 +253,8 @@
         "channel": "CBC"
       }
     ],
-    "entries": 2065,
-    "filtered": 2045,
+    "entries": 2066,
+    "filtered": 2046,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
