@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-13T06:21:36.710689+00:00",
+  "time": "2026-12-14T06:20:01.633862+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 4803,
-      "added": 1576,
+      "entries": 4808,
+      "added": 1578,
       "duplicates": 23,
       "invalid": 27,
-      "filtered": 3204
+      "filtered": 3207
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -43,8 +43,8 @@
       "source": "bang359/dsj / dsj.txt",
       "scope": "channel-list",
       "entries": 653,
-      "added": 369,
-      "duplicates": 97,
+      "added": 370,
+      "duplicates": 96,
       "invalid": 1,
       "filtered": 187
     },
@@ -96,20 +96,20 @@
     {
       "source": "cupid940322 / china-local.m3u8",
       "scope": "channel-list",
-      "entries": 968,
-      "added": 12,
+      "entries": 616,
+      "added": 3,
       "duplicates": 0,
       "invalid": 0,
-      "filtered": 956
+      "filtered": 613
     },
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 6244,
-      "added": 6,
-      "duplicates": 46,
+      "entries": 6311,
+      "added": 7,
+      "duplicates": 39,
       "invalid": 0,
-      "filtered": 6192
+      "filtered": 6265
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -130,21 +130,21 @@
       "filtered": 142
     }
   ],
-  "total_channels": 192,
+  "total_channels": 191,
   "new_channels": 0,
-  "total_lines": 3150,
+  "total_lines": 3144,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 908
+      "lines": 910
     },
     "local": {
       "channels": 27,
-      "lines": 1280
+      "lines": 1281
     },
     "hmt": {
       "channels": 12,
-      "lines": 224
+      "lines": 225
     },
     "international": {
       "channels": 0,
@@ -152,15 +152,15 @@
     },
     "other": {
       "channels": 48,
-      "lines": 646
+      "lines": 637
     },
     "Documentary-EN": {
       "channels": 24,
       "lines": 26
     },
     "Sports-EN": {
-      "channels": 28,
-      "lines": 29
+      "channels": 27,
+      "lines": 28
     },
     "Cartoon-EN": {
       "channels": 23,
@@ -175,15 +175,19 @@
   "english": {
     "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
     "requested": 57,
-    "matched": 56,
+    "matched": 55,
     "missing": [
       {
         "category": "Documentary-EN",
         "channel": "BBC Earth Romania"
+      },
+      {
+        "category": "Sports-EN",
+        "channel": "beIN Sports USA"
       }
     ],
     "entries": 2935,
-    "filtered": 2879,
+    "filtered": 2880,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
@@ -191,8 +195,8 @@
         "lines": 23
       },
       "Sports-EN": {
-        "channels": 26,
-        "lines": 26
+        "channels": 25,
+        "lines": 25
       },
       "Cartoon-EN": {
         "channels": 21,
@@ -253,8 +257,8 @@
         "channel": "CBC"
       }
     ],
-    "entries": 2068,
-    "filtered": 2048,
+    "entries": 2066,
+    "filtered": 2046,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
@@ -262,8 +266,8 @@
         "lines": 26
       },
       "Sports-EN": {
-        "channels": 28,
-        "lines": 29
+        "channels": 27,
+        "lines": 28
       },
       "Cartoon-EN": {
         "channels": 23,

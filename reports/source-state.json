@@ -1,5 +1,5 @@
 {
-  "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u": "e4f3ea51c746d7c3ab1eaac6af6389d828644e97a1b8fcc22cfdc7a067290b1d",
+  "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u": "8a02ebccc0955869ee4f8712271b310b70ade1997729105d9491fe50ab895b85",
   "config/supplemental.m3u": "8473e14987e3386a5fe61e8979cfbb45f06ad50c651ff83a02bef51b4836c0d9",
   "https://guovin.github.io/iptv-api/ipv4.m3u": "972910acff86a00b60bee0aaa1513d76e94ac431b3becaa8404abf9270e43fbd",
   "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all_status.m3u8": "67f747c3f8aed2b525e70c6f2166bf8c6fd650b20a59c0123e314db223ce9131",
@@ -9,12 +9,12 @@
   "https://raw.githubusercontent.com/bang359/dsj/main/iphone.txt": "768efc92ac5ead9e234dd621d4a0274e4a2baeb901f14c0244281b5ee3a73f1d",
   "https://raw.githubusercontent.com/bang359/dsj/main/ku9.txt": "4df9453698a350ac4e5120b02c8b7a5f060396d955aab8313a0fac2628eaae57",
   "https://raw.githubusercontent.com/bang359/dsj/main/yc.txt": "e592d058d8d2a4e9db186cfac7ca7e4c34dcf452918793165b7075397935472f",
-  "https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local.m3u8": "f21ccb32cb01a7bae38aacf019b3b1dbd108769639d4bad1d9cef5fde7810ba2",
-  "https://raw.githubusercontent.com/cs3306/IPTV-Sources/main/data/output/iptv_collection.m3u": "c0b25779962bc2997c9e473c03acaeb6bab11a805d3e1068c8913b79f5f76201",
+  "https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local.m3u8": "6d2b1fde49916f58c7ad92095073f69750b38d4e28c66cfbdff0a92545d895e8",
+  "https://raw.githubusercontent.com/cs3306/IPTV-Sources/main/data/output/iptv_collection.m3u": "eeb5f4f9b6d2ac42becf78f67027e7d87eddb3d7c6a03a68a7b19aa1bf9b5d62",
   "https://chaniug.github.io/IPTV-Collector/iptv-cn.m3u": "0d303b2bac7a83f626bd60ee5840d665ca94556b04103a604883051d07e749ee",
   "https://iptv-org.github.io/iptv/countries/cn.m3u": "f9586e0b38266dbf28edefdd0522540dd60ee87bd216702e7c24879178816893",
-  "https://iptv-org.github.io/iptv/languages/eng.m3u": "20df9a58ca185c2ad73f20031fb3754a8294635c77093237a7077d40e6743890",
-  "https://iptv-org.github.io/iptv/countries/us.m3u": "3a9dee892de63daab5df6e751454d58af301f734aae77c24b5eb2e9b32f01054",
+  "https://iptv-org.github.io/iptv/languages/eng.m3u": "533d685d721b65d8c69dea0cd86bba40b653ec9e7efcf114ae10e5948b7d02e8",
+  "https://iptv-org.github.io/iptv/countries/us.m3u": "672e3f58fe3ed7eeb6c3d213c7a2c2791fe440f6ba611fec74f1732883fdfd0b",
   "https://iptv-org.github.io/iptv/countries/uk.m3u": "77c16e88e6679b6cd2d6e4edf6291f4e85517369ca4a6ec59de340349cade92e",
-  "https://iptv-org.github.io/iptv/countries/ca.m3u": "4ec41cc377aa71d3f229ef7329e4dfdf8f50c85ebc3acb63a5408cf12f85fb47"
+  "https://iptv-org.github.io/iptv/countries/ca.m3u": "a349c2f3ccdbe3b01a2b87c66dd0144aecb5eb2bf1e3d967e7066e31bb395db5"
 }
