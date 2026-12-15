@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 group-title="Sports-EN" source-id="1",beINSports1
 http://iptv.4666888.xyz/iptv2A.php?id=3
+#EXTINF:-1 tvg-id="410316" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Sports-EN" source-id="30",beINSports1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
 #EXTINF:-1 group-title="Sports-EN" source-id="2",Sky Sports F1
 http://iptv.4666888.xyz/iptv2A.php?id=4
 #EXTINF:-1 group-title="Sports-EN" source-id="3",SkySportsFootball
