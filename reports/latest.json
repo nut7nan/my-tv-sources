@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-16T07:39:59.178233+00:00",
+  "time": "2026-12-16T22:59:37.072826+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 4996,
-      "added": 1597,
+      "entries": 5427,
+      "added": 1635,
       "duplicates": 23,
       "invalid": 14,
-      "filtered": 3376
+      "filtered": 3769
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -33,18 +33,18 @@
     {
       "source": "Best-fan IPTV / cn_all_status.m3u8",
       "scope": "channel-list",
-      "entries": 561,
-      "added": 413,
-      "duplicates": 86,
+      "entries": 422,
+      "added": 269,
+      "duplicates": 87,
       "invalid": 0,
-      "filtered": 62
+      "filtered": 66
     },
     {
       "source": "bang359/dsj / dsj.txt",
       "scope": "channel-list",
       "entries": 653,
-      "added": 375,
-      "duplicates": 91,
+      "added": 372,
+      "duplicates": 94,
       "invalid": 1,
       "filtered": 187
     },
@@ -52,8 +52,8 @@
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "channel-list",
       "entries": 1262,
-      "added": 315,
-      "duplicates": 66,
+      "added": 311,
+      "duplicates": 70,
       "invalid": 3,
       "filtered": 881
     },
@@ -61,8 +61,8 @@
       "source": "bang359/dsj / dsjcs1.txt",
       "scope": "channel-list",
       "entries": 1321,
-      "added": 31,
-      "duplicates": 368,
+      "added": 27,
+      "duplicates": 372,
       "invalid": 3,
       "filtered": 922
     },
@@ -70,8 +70,8 @@
       "source": "bang359/dsj / iphone.txt",
       "scope": "channel-list",
       "entries": 78,
-      "added": 23,
-      "duplicates": 30,
+      "added": 29,
+      "duplicates": 24,
       "invalid": 0,
       "filtered": 25
     },
@@ -96,20 +96,20 @@
     {
       "source": "cupid940322 / china-local.m3u8",
       "scope": "channel-list",
-      "entries": 926,
+      "entries": 924,
       "added": 12,
       "duplicates": 0,
       "invalid": 0,
-      "filtered": 914
+      "filtered": 912
     },
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 6313,
+      "entries": 6426,
       "added": 8,
-      "duplicates": 39,
+      "duplicates": 40,
       "invalid": 0,
-      "filtered": 6266
+      "filtered": 6378
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -132,19 +132,19 @@
   ],
   "total_channels": 190,
   "new_channels": 0,
-  "total_lines": 3271,
+  "total_lines": 3160,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 972
+      "lines": 910
     },
     "local": {
       "channels": 27,
-      "lines": 1315
+      "lines": 1241
     },
     "hmt": {
       "channels": 12,
-      "lines": 227
+      "lines": 235
     },
     "international": {
       "channels": 0,
@@ -152,7 +152,7 @@
     },
     "other": {
       "channels": 48,
-      "lines": 666
+      "lines": 683
     },
     "Documentary-EN": {
       "channels": 24,
