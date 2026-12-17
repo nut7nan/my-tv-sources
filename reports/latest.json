@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-16T22:59:37.072826+00:00",
+  "time": "2026-12-17T20:28:56.018278+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 5427,
-      "added": 1635,
+      "entries": 5263,
+      "added": 1615,
       "duplicates": 23,
       "invalid": 14,
-      "filtered": 3769
+      "filtered": 3625
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -52,8 +52,8 @@
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "channel-list",
       "entries": 1262,
-      "added": 311,
-      "duplicates": 70,
+      "added": 310,
+      "duplicates": 71,
       "invalid": 3,
       "filtered": 881
     },
@@ -96,20 +96,20 @@
     {
       "source": "cupid940322 / china-local.m3u8",
       "scope": "channel-list",
-      "entries": 924,
+      "entries": 918,
       "added": 12,
       "duplicates": 0,
       "invalid": 0,
-      "filtered": 912
+      "filtered": 906
     },
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 6426,
-      "added": 8,
-      "duplicates": 40,
+      "entries": 6522,
+      "added": 7,
+      "duplicates": 42,
       "invalid": 0,
-      "filtered": 6378
+      "filtered": 6473
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -130,21 +130,21 @@
       "filtered": 142
     }
   ],
-  "total_channels": 190,
+  "total_channels": 192,
   "new_channels": 0,
-  "total_lines": 3160,
+  "total_lines": 3142,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 910
+      "lines": 908
     },
     "local": {
       "channels": 27,
-      "lines": 1241
+      "lines": 1242
     },
     "hmt": {
       "channels": 12,
-      "lines": 235
+      "lines": 230
     },
     "international": {
       "channels": 0,
@@ -152,11 +152,11 @@
     },
     "other": {
       "channels": 48,
-      "lines": 683
+      "lines": 667
     },
     "Documentary-EN": {
-      "channels": 24,
-      "lines": 26
+      "channels": 25,
+      "lines": 28
     },
     "Sports-EN": {
       "channels": 27,
@@ -164,18 +164,18 @@
     },
     "Cartoon-EN": {
       "channels": 22,
-      "lines": 29
+      "lines": 30
     },
     "General-EN": {
-      "channels": 5,
-      "lines": 7
+      "channels": 6,
+      "lines": 8
     }
   },
   "missing": [],
   "english": {
     "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
     "requested": 57,
-    "matched": 54,
+    "matched": 53,
     "missing": [
       {
         "category": "Documentary-EN",
@@ -188,10 +188,14 @@
       {
         "category": "Cartoon-EN",
         "channel": "Disney Channel (United States)"
+      },
+      {
+        "category": "Cartoon-EN",
+        "channel": "Nickelodeon (United States)"
       }
     ],
-    "entries": 2960,
-    "filtered": 2906,
+    "entries": 2969,
+    "filtered": 2916,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
@@ -203,14 +207,14 @@
         "lines": 26
       },
       "Cartoon-EN": {
-        "channels": 20,
-        "lines": 26
+        "channels": 19,
+        "lines": 25
       }
     }
   },
   "country": {
     "requested": 27,
-    "matched": 15,
+    "matched": 16,
     "missing": [
       {
         "category": "Documentary-EN",
@@ -254,20 +258,16 @@
       },
       {
         "category": "General-EN",
-        "channel": "ITV1"
-      },
-      {
-        "category": "General-EN",
         "channel": "CBC"
       }
     ],
-    "entries": 2068,
-    "filtered": 2048,
+    "entries": 2081,
+    "filtered": 2057,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
-        "channels": 24,
-        "lines": 26
+        "channels": 25,
+        "lines": 28
       },
       "Sports-EN": {
         "channels": 27,
@@ -275,11 +275,11 @@
       },
       "Cartoon-EN": {
         "channels": 22,
-        "lines": 29
+        "lines": 30
       },
       "General-EN": {
-        "channels": 5,
-        "lines": 7
+        "channels": 6,
+        "lines": 8
       }
     },
     "urls": [

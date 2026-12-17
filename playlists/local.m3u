@@ -1779,6 +1779,8 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002498
 #EXTINF:-1 group-title="地方台" source-id="831",黑龙江卫视
 http://A/ku9/js/web.js?id=https://www.hljtv.com/live/folder418/
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.cn/tv/黑龙江卫视.png" tvg-id="黑龙江卫视" group-title="地方台" source-id="832",黑龙江卫视
+http://107.150.60.122/live/hljwshd.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="" group-title="地方台" source-id="833",黑龙江卫视
 http://118.81.195.79:9003/hls/31/index.m3u8
 #EXTINF:-1  tvg-name="陕西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="地方台" source-id="834",陕西卫视
@@ -2393,8 +2395,8 @@ http://gslbserv.itv.cmvideo.cn:80/4821787565788875765/1.m3u8?channel-id=ystenliv
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600190407
 #EXTINF:-1 group-title="地方台" source-id="1114",山西卫视
 http://A/ku9/js/web.js?id=https://www.sxrtv.com/tv/index.shtml
-#EXTINF:-1 tvg-name="山西卫视" group-title="地方台" source-id="1863",山西卫视
-https://iptv-search.com/live/fav/IucNHqzIowxhdD9MpChFeYDc4mnM4n1M/986bd697
+#EXTINF:-1 tvg-name="山西卫视" group-title="地方台" source-id="1865",山西卫视
+https://iptv-search.com/live/fav/m7Ec15Afw0fF34u6jmT4YytC5QcwJvpO/abfe5f2b
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="" group-title="地方台" source-id="1116",山西卫视
 http://118.81.195.79:9003/hls/19/index.m3u8
 #EXTINF:-1  tvg-name="内蒙古卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="地方台" source-id="1117",内蒙古卫视
