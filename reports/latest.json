@@ -1,23 +1,23 @@
 {
-  "time": "2026-12-17T20:28:56.018278+00:00",
+  "time": "2026-12-18T20:27:16.035012+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 5263,
-      "added": 1615,
-      "duplicates": 23,
-      "invalid": 14,
-      "filtered": 3625
+      "entries": 5045,
+      "added": 1573,
+      "duplicates": 19,
+      "invalid": 29,
+      "filtered": 3453
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
       "scope": "channel-list",
       "entries": 76,
-      "added": 44,
-      "duplicates": 15,
+      "added": 41,
+      "duplicates": 18,
       "invalid": 0,
       "filtered": 17
     },
@@ -25,53 +25,53 @@
       "source": "Guovin IPv4 / ipv4.m3u",
       "scope": "channel-list",
       "entries": 277,
-      "added": 78,
-      "duplicates": 92,
+      "added": 36,
+      "duplicates": 134,
       "invalid": 0,
       "filtered": 107
     },
     {
       "source": "Best-fan IPTV / cn_all_status.m3u8",
       "scope": "channel-list",
-      "entries": 422,
-      "added": 269,
-      "duplicates": 87,
+      "entries": 482,
+      "added": 312,
+      "duplicates": 100,
       "invalid": 0,
-      "filtered": 66
+      "filtered": 70
     },
     {
       "source": "bang359/dsj / dsj.txt",
       "scope": "channel-list",
       "entries": 653,
-      "added": 372,
-      "duplicates": 94,
+      "added": 369,
+      "duplicates": 97,
       "invalid": 1,
       "filtered": 187
     },
     {
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "channel-list",
-      "entries": 1262,
-      "added": 310,
-      "duplicates": 71,
+      "entries": 1207,
+      "added": 297,
+      "duplicates": 70,
       "invalid": 3,
-      "filtered": 881
+      "filtered": 840
     },
     {
       "source": "bang359/dsj / dsjcs1.txt",
       "scope": "channel-list",
-      "entries": 1321,
-      "added": 27,
-      "duplicates": 372,
+      "entries": 1264,
+      "added": 31,
+      "duplicates": 355,
       "invalid": 3,
-      "filtered": 922
+      "filtered": 878
     },
     {
       "source": "bang359/dsj / iphone.txt",
       "scope": "channel-list",
       "entries": 78,
-      "added": 29,
-      "duplicates": 24,
+      "added": 23,
+      "duplicates": 30,
       "invalid": 0,
       "filtered": 25
     },
@@ -88,8 +88,8 @@
       "source": "bang359/dsj / yc.txt",
       "scope": "channel-list",
       "entries": 643,
-      "added": 45,
-      "duplicates": 88,
+      "added": 46,
+      "duplicates": 87,
       "invalid": 2,
       "filtered": 510
     },
@@ -105,11 +105,11 @@
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 6522,
-      "added": 7,
+      "entries": 6610,
+      "added": 6,
       "duplicates": 42,
       "invalid": 0,
-      "filtered": 6473
+      "filtered": 6562
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -130,21 +130,21 @@
       "filtered": 142
     }
   ],
-  "total_channels": 192,
+  "total_channels": 187,
   "new_channels": 0,
-  "total_lines": 3142,
+  "total_lines": 3080,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 908
+      "lines": 906
     },
     "local": {
       "channels": 27,
-      "lines": 1242
+      "lines": 1223
     },
     "hmt": {
       "channels": 12,
-      "lines": 230
+      "lines": 219
     },
     "international": {
       "channels": 0,
@@ -152,15 +152,15 @@
     },
     "other": {
       "channels": 48,
-      "lines": 667
+      "lines": 644
     },
     "Documentary-EN": {
       "channels": 25,
       "lines": 28
     },
     "Sports-EN": {
-      "channels": 27,
-      "lines": 29
+      "channels": 22,
+      "lines": 22
     },
     "Cartoon-EN": {
       "channels": 22,
@@ -171,7 +171,32 @@
       "lines": 8
     }
   },
-  "missing": [],
+  "missing": [
+    {
+      "category": "Sports-EN",
+      "channel": "Sky Sports F1"
+    },
+    {
+      "category": "Sports-EN",
+      "channel": "SkySportsFootball"
+    },
+    {
+      "category": "Sports-EN",
+      "channel": "SkyTennis+"
+    },
+    {
+      "category": "Sports-EN",
+      "channel": "TNT Sports 1"
+    },
+    {
+      "category": "Sports-EN",
+      "channel": "NowSports1"
+    },
+    {
+      "category": "Sports-EN",
+      "channel": "FightSports"
+    }
+  ],
   "english": {
     "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
     "requested": 57,
@@ -194,8 +219,8 @@
         "channel": "Nickelodeon (United States)"
       }
     ],
-    "entries": 2969,
-    "filtered": 2916,
+    "entries": 2973,
+    "filtered": 2920,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
@@ -203,8 +228,8 @@
         "lines": 23
       },
       "Sports-EN": {
-        "channels": 25,
-        "lines": 26
+        "channels": 19,
+        "lines": 19
       },
       "Cartoon-EN": {
         "channels": 19,
@@ -270,8 +295,8 @@
         "lines": 28
       },
       "Sports-EN": {
-        "channels": 27,
-        "lines": 29
+        "channels": 22,
+        "lines": 22
       },
       "Cartoon-EN": {
         "channels": 22,
