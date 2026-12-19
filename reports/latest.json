@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-18T20:27:16.035012+00:00",
+  "time": "2026-12-19T19:44:01.886056+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 5045,
-      "added": 1573,
+      "entries": 5222,
+      "added": 1593,
       "duplicates": 19,
       "invalid": 29,
-      "filtered": 3453
+      "filtered": 3610
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -52,8 +52,8 @@
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "channel-list",
       "entries": 1207,
-      "added": 297,
-      "duplicates": 70,
+      "added": 294,
+      "duplicates": 73,
       "invalid": 3,
       "filtered": 840
     },
@@ -61,8 +61,8 @@
       "source": "bang359/dsj / dsjcs1.txt",
       "scope": "channel-list",
       "entries": 1264,
-      "added": 31,
-      "duplicates": 355,
+      "added": 38,
+      "duplicates": 348,
       "invalid": 3,
       "filtered": 878
     },
@@ -70,8 +70,8 @@
       "source": "bang359/dsj / iphone.txt",
       "scope": "channel-list",
       "entries": 78,
-      "added": 23,
-      "duplicates": 30,
+      "added": 22,
+      "duplicates": 31,
       "invalid": 0,
       "filtered": 25
     },
@@ -96,20 +96,20 @@
     {
       "source": "cupid940322 / china-local.m3u8",
       "scope": "channel-list",
-      "entries": 918,
-      "added": 12,
+      "entries": 748,
+      "added": 11,
       "duplicates": 0,
       "invalid": 0,
-      "filtered": 906
+      "filtered": 737
     },
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 6610,
-      "added": 6,
-      "duplicates": 42,
+      "entries": 6613,
+      "added": 4,
+      "duplicates": 44,
       "invalid": 0,
-      "filtered": 6562
+      "filtered": 6565
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -132,19 +132,19 @@
   ],
   "total_channels": 187,
   "new_channels": 0,
-  "total_lines": 3080,
+  "total_lines": 3099,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 906
+      "lines": 908
     },
     "local": {
       "channels": 27,
-      "lines": 1223
+      "lines": 1229
     },
     "hmt": {
       "channels": 12,
-      "lines": 219
+      "lines": 221
     },
     "international": {
       "channels": 0,
@@ -152,23 +152,23 @@
     },
     "other": {
       "channels": 48,
-      "lines": 644
+      "lines": 654
     },
     "Documentary-EN": {
-      "channels": 25,
-      "lines": 28
+      "channels": 26,
+      "lines": 29
     },
     "Sports-EN": {
       "channels": 22,
       "lines": 22
     },
     "Cartoon-EN": {
-      "channels": 22,
-      "lines": 30
+      "channels": 21,
+      "lines": 29
     },
     "General-EN": {
       "channels": 6,
-      "lines": 8
+      "lines": 7
     }
   },
   "missing": [
@@ -200,7 +200,7 @@
   "english": {
     "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
     "requested": 57,
-    "matched": 53,
+    "matched": 52,
     "missing": [
       {
         "category": "Documentary-EN",
@@ -217,10 +217,14 @@
       {
         "category": "Cartoon-EN",
         "channel": "Nickelodeon (United States)"
+      },
+      {
+        "category": "Cartoon-EN",
+        "channel": "BBC Four/CBeebies"
       }
     ],
-    "entries": 2973,
-    "filtered": 2920,
+    "entries": 2965,
+    "filtered": 2913,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
@@ -232,22 +236,18 @@
         "lines": 19
       },
       "Cartoon-EN": {
-        "channels": 19,
-        "lines": 25
+        "channels": 18,
+        "lines": 24
       }
     }
   },
   "country": {
     "requested": 27,
-    "matched": 16,
+    "matched": 17,
     "missing": [
       {
         "category": "Documentary-EN",
         "channel": "BBC Earth"
-      },
-      {
-        "category": "Documentary-EN",
-        "channel": "Nat Geo Wild"
       },
       {
         "category": "Documentary-EN",
@@ -286,25 +286,25 @@
         "channel": "CBC"
       }
     ],
-    "entries": 2081,
-    "filtered": 2057,
+    "entries": 2082,
+    "filtered": 2058,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
-        "channels": 25,
-        "lines": 28
+        "channels": 26,
+        "lines": 29
       },
       "Sports-EN": {
         "channels": 22,
         "lines": 22
       },
       "Cartoon-EN": {
-        "channels": 22,
-        "lines": 30
+        "channels": 21,
+        "lines": 29
       },
       "General-EN": {
         "channels": 6,
-        "lines": 8
+        "lines": 7
       }
     },
     "urls": [
