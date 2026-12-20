@@ -43,7 +43,7 @@ iptv-org 英语来源保留非音乐频道。美国、英国和加拿大列表�
 
 本地频道地区索引（历史快照，已停止每日更新）：[regional/index.json](regional/index.json)。
 
-每条线路的 EXTINF 含 source-id。应用显示“源 N”时直接读取该值。编号按分类和完整播放地址分配，删除后保留占用记录，地址恢复时沿用原编号。
+每条线路的 EXTINF 同时提供永久数字编号 source-id 和显示短码 source-code。1～999 保留原数字，从 1000 起按 A00～ZZZ、A000～ZZZZ 依次扩展，首位为 A～Z，其余位采用 0～9、A～Z 的 36 进制。旧版应用仍可读取数字编号。编号按分类和完整播放地址分配，删除后保留占用记录，地址恢复时沿用原编号。
 
 Actions → Daily IPTV → Run workflow 可手动运行。每个来源30秒超时、12MB上限，必需来源失败或英语名单完全无匹配则保留上次完整列表并记录失败。补充来源失败时跳过并写入 supplemental_failures。部分频道缺失时报告missing，下次重试，不用相似频道替代。reports/latest.json记录来源过滤、重复及分类数量。
 

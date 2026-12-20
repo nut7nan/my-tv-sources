@@ -6,7 +6,28 @@ from pathlib import Path
 
 REGISTRY = Path("config/source-ids.json")
 GROUP = re.compile(r'\s+group-title="([^"]*)"')
-SOURCE_ID = re.compile(r'\s+source-id="[^"]*"')
+SOURCE_ID = re.compile(r'\s+source-(?:id|code)="[^"]*"')
+
+
+DIGITS = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+
+
+def source_code(source_id):
+    """Keep 1..999, then allocate A00..ZZZ, A000..ZZZZ and so on."""
+    if source_id < 1:
+        raise ValueError("Invalid source ID")
+    if source_id < 1000:
+        return str(source_id)
+    offset = source_id - 1000
+    width = 2
+    while offset >= 26 * 36 ** width:
+        offset -= 26 * 36 ** width
+        width += 1
+    suffix = []
+    for _ in range(width):
+        offset, digit = divmod(offset, 36)
+        suffix.append(DIGITS[digit])
+    return chr(ord("A") + offset) + "".join(reversed(suffix))
 
 
 def assign_ids(playlists, categories, registry):
@@ -33,7 +54,7 @@ def assign_ids(playlists, categories, registry):
                 state["next_id"] += 1
             metadata, name = metadata.rsplit(",", 1)
             source_id = state["addresses"][digest]
-            lines[index] = f'{SOURCE_ID.sub("", metadata)} source-id="{source_id}",{name}'
+            lines[index] = f'{SOURCE_ID.sub("", metadata)} source-code="{source_code(source_id)}" source-id="{source_id}",{name}'
         playlists[filename] = "\n".join(lines) + "\n"
 
 
