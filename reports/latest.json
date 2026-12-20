@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-19T19:44:01.886056+00:00",
+  "time": "2026-12-20T19:56:21.386393+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 5222,
-      "added": 1593,
+      "entries": 5201,
+      "added": 1600,
       "duplicates": 19,
       "invalid": 29,
-      "filtered": 3610
+      "filtered": 3582
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -33,45 +33,45 @@
     {
       "source": "Best-fan IPTV / cn_all_status.m3u8",
       "scope": "channel-list",
-      "entries": 482,
-      "added": 312,
-      "duplicates": 100,
+      "entries": 440,
+      "added": 282,
+      "duplicates": 94,
       "invalid": 0,
-      "filtered": 70
+      "filtered": 64
     },
     {
       "source": "bang359/dsj / dsj.txt",
       "scope": "channel-list",
       "entries": 653,
-      "added": 369,
-      "duplicates": 97,
+      "added": 371,
+      "duplicates": 95,
       "invalid": 1,
       "filtered": 187
     },
     {
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "channel-list",
-      "entries": 1207,
-      "added": 294,
-      "duplicates": 73,
+      "entries": 1208,
+      "added": 295,
+      "duplicates": 72,
       "invalid": 3,
-      "filtered": 840
+      "filtered": 841
     },
     {
       "source": "bang359/dsj / dsjcs1.txt",
       "scope": "channel-list",
       "entries": 1264,
-      "added": 38,
-      "duplicates": 348,
+      "added": 32,
+      "duplicates": 353,
       "invalid": 3,
-      "filtered": 878
+      "filtered": 879
     },
     {
       "source": "bang359/dsj / iphone.txt",
       "scope": "channel-list",
       "entries": 78,
-      "added": 22,
-      "duplicates": 31,
+      "added": 11,
+      "duplicates": 42,
       "invalid": 0,
       "filtered": 25
     },
@@ -88,28 +88,28 @@
       "source": "bang359/dsj / yc.txt",
       "scope": "channel-list",
       "entries": 643,
-      "added": 46,
-      "duplicates": 87,
+      "added": 54,
+      "duplicates": 79,
       "invalid": 2,
       "filtered": 510
     },
     {
       "source": "cupid940322 / china-local.m3u8",
       "scope": "channel-list",
-      "entries": 748,
-      "added": 11,
+      "entries": 918,
+      "added": 12,
       "duplicates": 0,
       "invalid": 0,
-      "filtered": 737
+      "filtered": 906
     },
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 6613,
-      "added": 4,
+      "entries": 6545,
+      "added": 6,
       "duplicates": 44,
       "invalid": 0,
-      "filtered": 6565
+      "filtered": 6495
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -130,21 +130,21 @@
       "filtered": 142
     }
   ],
-  "total_channels": 187,
+  "total_channels": 182,
   "new_channels": 0,
-  "total_lines": 3099,
+  "total_lines": 3068,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 908
+      "lines": 896
     },
     "local": {
       "channels": 27,
-      "lines": 1229
+      "lines": 1204
     },
     "hmt": {
       "channels": 12,
-      "lines": 221
+      "lines": 223
     },
     "international": {
       "channels": 0,
@@ -152,19 +152,19 @@
     },
     "other": {
       "channels": 48,
-      "lines": 654
+      "lines": 663
     },
     "Documentary-EN": {
-      "channels": 26,
-      "lines": 29
+      "channels": 24,
+      "lines": 27
     },
     "Sports-EN": {
-      "channels": 22,
-      "lines": 22
+      "channels": 17,
+      "lines": 17
     },
     "Cartoon-EN": {
-      "channels": 21,
-      "lines": 29
+      "channels": 23,
+      "lines": 31
     },
     "General-EN": {
       "channels": 6,
@@ -200,44 +200,64 @@
   "english": {
     "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
     "requested": 57,
-    "matched": 52,
+    "matched": 47,
     "missing": [
       {
         "category": "Documentary-EN",
         "channel": "BBC Earth Romania"
       },
       {
+        "category": "Documentary-EN",
+        "channel": "BBC Earth Turkiye"
+      },
+      {
+        "category": "Documentary-EN",
+        "channel": "National Geographic (Poland)"
+      },
+      {
+        "category": "Sports-EN",
+        "channel": "Fox Sports 2"
+      },
+      {
         "category": "Sports-EN",
         "channel": "beIN Sports USA"
       },
       {
-        "category": "Cartoon-EN",
-        "channel": "Disney Channel (United States)"
+        "category": "Sports-EN",
+        "channel": "Eleven Sports 1"
       },
       {
-        "category": "Cartoon-EN",
-        "channel": "Nickelodeon (United States)"
+        "category": "Sports-EN",
+        "channel": "Eleven Sports 2"
+      },
+      {
+        "category": "Sports-EN",
+        "channel": "Eleven Sports 3"
+      },
+      {
+        "category": "Sports-EN",
+        "channel": "Eleven Sports 4"
       },
       {
         "category": "Cartoon-EN",
         "channel": "BBC Four/CBeebies"
       }
     ],
-    "entries": 2965,
-    "filtered": 2913,
+    "entries": 2942,
+    "filtered": 2895,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
-        "channels": 22,
-        "lines": 23
+        "channels": 20,
+        "lines": 21
       },
       "Sports-EN": {
-        "channels": 19,
-        "lines": 19
+        "channels": 14,
+        "lines": 14
       },
       "Cartoon-EN": {
-        "channels": 18,
-        "lines": 24
+        "channels": 20,
+        "lines": 26
       }
     }
   },
@@ -286,21 +306,21 @@
         "channel": "CBC"
       }
     ],
-    "entries": 2082,
-    "filtered": 2058,
+    "entries": 2076,
+    "filtered": 2051,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
-        "channels": 26,
-        "lines": 29
+        "channels": 24,
+        "lines": 27
       },
       "Sports-EN": {
-        "channels": 22,
-        "lines": 22
+        "channels": 17,
+        "lines": 17
       },
       "Cartoon-EN": {
-        "channels": 21,
-        "lines": 29
+        "channels": 23,
+        "lines": 31
       },
       "General-EN": {
         "channels": 6,
