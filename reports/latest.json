@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-20T19:56:21.386393+00:00",
+  "time": "2026-12-21T22:56:23.094823+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 5201,
-      "added": 1600,
+      "entries": 5212,
+      "added": 1602,
       "duplicates": 19,
       "invalid": 29,
-      "filtered": 3582
+      "filtered": 3591
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -33,11 +33,11 @@
     {
       "source": "Best-fan IPTV / cn_all_status.m3u8",
       "scope": "channel-list",
-      "entries": 440,
-      "added": 282,
-      "duplicates": 94,
+      "entries": 367,
+      "added": 219,
+      "duplicates": 86,
       "invalid": 0,
-      "filtered": 64
+      "filtered": 62
     },
     {
       "source": "bang359/dsj / dsj.txt",
@@ -52,8 +52,8 @@
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "channel-list",
       "entries": 1208,
-      "added": 295,
-      "duplicates": 72,
+      "added": 297,
+      "duplicates": 70,
       "invalid": 3,
       "filtered": 841
     },
@@ -70,8 +70,8 @@
       "source": "bang359/dsj / iphone.txt",
       "scope": "channel-list",
       "entries": 78,
-      "added": 11,
-      "duplicates": 42,
+      "added": 16,
+      "duplicates": 37,
       "invalid": 0,
       "filtered": 25
     },
@@ -105,11 +105,11 @@
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 6545,
-      "added": 6,
+      "entries": 8180,
+      "added": 5,
       "duplicates": 44,
       "invalid": 0,
-      "filtered": 6495
+      "filtered": 8131
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -132,19 +132,19 @@
   ],
   "total_channels": 182,
   "new_channels": 0,
-  "total_lines": 3068,
+  "total_lines": 3014,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 896
+      "lines": 881
     },
     "local": {
       "channels": 27,
-      "lines": 1204
+      "lines": 1165
     },
     "hmt": {
       "channels": 12,
-      "lines": 223
+      "lines": 224
     },
     "international": {
       "channels": 0,
@@ -152,7 +152,7 @@
     },
     "other": {
       "channels": 48,
-      "lines": 663
+      "lines": 662
     },
     "Documentary-EN": {
       "channels": 24,
@@ -163,15 +163,19 @@
       "lines": 17
     },
     "Cartoon-EN": {
-      "channels": 23,
-      "lines": 31
+      "channels": 22,
+      "lines": 30
     },
     "General-EN": {
-      "channels": 6,
-      "lines": 7
+      "channels": 7,
+      "lines": 8
     }
   },
   "missing": [
+    {
+      "category": "Sports-EN",
+      "channel": "beINSports1"
+    },
     {
       "category": "Sports-EN",
       "channel": "Sky Sports F1"
@@ -216,10 +220,6 @@
       },
       {
         "category": "Sports-EN",
-        "channel": "Fox Sports 2"
-      },
-      {
-        "category": "Sports-EN",
         "channel": "beIN Sports USA"
       },
       {
@@ -241,10 +241,14 @@
       {
         "category": "Cartoon-EN",
         "channel": "BBC Four/CBeebies"
+      },
+      {
+        "category": "Cartoon-EN",
+        "channel": "Cartoon Network (Japan) HD"
       }
     ],
-    "entries": 2942,
-    "filtered": 2895,
+    "entries": 2973,
+    "filtered": 2926,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
@@ -256,14 +260,14 @@
         "lines": 14
       },
       "Cartoon-EN": {
-        "channels": 20,
-        "lines": 26
+        "channels": 19,
+        "lines": 25
       }
     }
   },
   "country": {
     "requested": 27,
-    "matched": 17,
+    "matched": 18,
     "missing": [
       {
         "category": "Documentary-EN",
@@ -299,15 +303,11 @@
       },
       {
         "category": "General-EN",
-        "channel": "FOX"
-      },
-      {
-        "category": "General-EN",
         "channel": "CBC"
       }
     ],
-    "entries": 2076,
-    "filtered": 2051,
+    "entries": 2099,
+    "filtered": 2073,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
@@ -319,12 +319,12 @@
         "lines": 17
       },
       "Cartoon-EN": {
-        "channels": 23,
-        "lines": 31
+        "channels": 22,
+        "lines": 30
       },
       "General-EN": {
-        "channels": 6,
-        "lines": 7
+        "channels": 7,
+        "lines": 8
       }
     },
     "urls": [
