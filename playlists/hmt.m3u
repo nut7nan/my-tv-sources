@@ -45,6 +45,8 @@ http://k.061899.xyz/k.php?id=fhzw
 http://zmgd.zyrnet.com:8888/hls/110/index.m3u8
 #EXTINF:-1 group-title="港澳台频道" source-code="26" source-id="26",凤凰中文
 http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 group-title="港澳台频道" source-code="311" source-id="311",凤凰中文
+https://cdn3.indevs.in/stream/live/fhzw/
 #EXTINF:-1 group-title="港澳台频道" source-code="28" source-id="28",凤凰中文
 http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.m3u8
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="" group-title="港澳台频道" source-code="29" source-id="29",凤凰中文
@@ -201,8 +203,8 @@ https://o11.163189.xyz/stream/live/tvbxh/#https://cdn10.163189.xyz/stream/163189
 http://tv.cloudcdn.me:80/live.ts?channelId=133057&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1  tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB%E6%98%9F%E6%B2%B3.png" group-title="港澳台频道" source-code="222" source-id="222",TVB星河
 http://tv.cloudcdn.me:80/live.ts?channelId=133059&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
-#EXTINF:-1  tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB%E6%98%9F%E6%B2%B3.png" group-title="港澳台频道" source-code="305" source-id="305",TVB星河
-http://ktpremium.world:2095/live/80996723/20332/25977.ts
+#EXTINF:-1  tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB%E6%98%9F%E6%B2%B3.png" group-title="港澳台频道" source-code="312" source-id="312",TVB星河
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=2
 #EXTINF:-1 group-title="港澳台频道" source-code="99" source-id="99",TVB星河
 http://120.198.95.220:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1  tvg-name="ViuTV" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ViuTV.png" group-title="港澳台频道" source-code="102" source-id="102",ViuTV
@@ -309,6 +311,8 @@ https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
 https://o11.163189.xyz/stream/tvb/tvbp/#http://r.jdshipin.com/Nr5jq
 #EXTINF:-1  tvg-name="TVBPlus" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPlus.png" group-title="港澳台频道" source-code="309" source-id="309",TVBPlus
 http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAxMi8wLnRz&key=888
+#EXTINF:-1  tvg-name="TVBPlus" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPlus.png" group-title="港澳台频道" source-code="225" source-id="225",TVBPlus
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=58c7f18e56cd65ef&t=864891801886160784&line=0&token=xxx
 #EXTINF:-1  tvg-name="TVBPlus" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPlus.png" group-title="港澳台频道" source-code="306" source-id="306",TVBPlus
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=2
 #EXTINF:-1 group-title="港澳台频道" source-code="146" source-id="146",TVBPlus
@@ -381,6 +385,8 @@ http://php.jdshipin.com/TVOD/iptv.php?id=tvbxw
 http://iptv12k.com:35461/live/8032022060101/452381/1012.m3u8
 #EXTINF:-1  tvg-name="无线新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png" group-title="港澳台频道" source-code="179" source-id="179",无线新闻
 http://iptv12k.com:35461/live/test167/12345/1012.m3u8
+#EXTINF:-1  tvg-name="无线新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png" group-title="港澳台频道" source-code="313" source-id="313",无线新闻
+http://ktpremium.world:2095/live/80996723/20332/492389.ts
 #EXTINF:-1 group-title="港澳台频道" source-code="182" source-id="182",无线新闻
 http://120.234.44.98:18180/TV00000000000000000034@HHZT
 #EXTINF:-1  tvg-name="纬来体育台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BA%AC%E6%9D%A5%E4%BD%93%E8%82%B2%E5%8F%B0.png" group-title="港澳台频道" source-code="185" source-id="185",纬来体育台
@@ -399,8 +405,6 @@ http://iptv12k.com:35461/live/test167/12345/1237.m3u8
 http://api3.52tb.xyz/info?id=376&token=20221127jxwhhemby
 #EXTINF:-1  tvg-name="纬来体育台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BA%AC%E6%9D%A5%E4%BD%93%E8%82%B2%E5%8F%B0.png" group-title="港澳台频道" source-code="194" source-id="194",纬来体育台
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=c0331d87d7f452e2&t=63773627755443505&line=0&token=xxx
-#EXTINF:-1  tvg-name="纬来体育台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BA%AC%E6%9D%A5%E4%BD%93%E8%82%B2%E5%8F%B0.png" group-title="港澳台频道" source-code="281" source-id="281",纬来体育台
-http://62.210.89.250:24696/?id=90ccfa6f4022c11d
 #EXTINF:-1  tvg-name="东森综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E7%BB%BC%E5%90%88%E5%8F%B0.png" group-title="港澳台频道" source-code="198" source-id="198",东森综合台
 https://cdn.iptv8k.top/dl/jrys.php?id=221&time=20240926215313&ip=111.229.253.40
 #EXTINF:-1  tvg-name="东森综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E7%BB%BC%E5%90%88%E5%8F%B0.png" group-title="港澳台频道" source-code="199" source-id="199",东森综合台
@@ -419,8 +423,6 @@ http://iptv12k.com:35461/live/8032022060101/452381/1280.m3u8
 http://iptv12k.com:35461/live/test167/12345/1280.m3u8
 #EXTINF:-1  tvg-name="东森综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E7%BB%BC%E5%90%88%E5%8F%B0.png" group-title="港澳台频道" source-code="310" source-id="310",东森综合台
 http://50.7.38.210:8072/ettvzhonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-#EXTINF:-1  tvg-name="东森综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E7%BB%BC%E5%90%88%E5%8F%B0.png" group-title="港澳台频道" source-code="307" source-id="307",东森综合台
-http://ktpremium.world:2095/live/80996723/20332/1003297.ts
 #EXTINF:-1  tvg-name="民视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86.png" group-title="港澳台频道" source-code="207" source-id="207",民视
 http://4gtv.cnlive.club/channel/n7222a63c/index.m3u8?q=1782639885837
 #EXTINF:-1  tvg-name="民视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86.png" group-title="港澳台频道" source-code="220" source-id="220",民视
@@ -443,7 +445,5 @@ http://183.239.108.37:1698/hls/133/index.m3u8
 http://211.72.174.95:8115/0.ts
 #EXTINF:-1  tvg-name="民视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86.png" group-title="港澳台频道" source-code="308" source-id="308",民视
 http://ktpremium.world:2095/live/80996723/20332/515015.ts
-#EXTINF:-1  tvg-name="民视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86.png" group-title="港澳台频道" source-code="283" source-id="283",民视
-http://62.210.89.250:24696/?id=99e4f49a931ce6f3
 #EXTINF:-1 group-title="港澳台频道" source-code="219" source-id="219",民视
 rtmp://f13h.mine.nu/sat/tv051
