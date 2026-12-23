@@ -89,8 +89,6 @@ http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv1/
 http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=1
 #EXTINF:-1 group-title="央视" source-code="45" source-id="45",CCTV1
 http://A/ku9/js/web.js?id=https://m-live.cctvnews.cctv.com/live/landscape.html?liveRoomNumber=11200132825562653886%26toc_style_id=feeds_only_back%26share_to=copy_url%26track_id=c3e89ea6-77d8-4230-89a3-a492aa16ee4c
-#EXTINF:-1 tvg-id="572136" tvg-name="CCTV-14" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="央视" source-code="625" source-id="625",CCTV1
-http://198.204.228.26/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="" group-title="央视" source-code="46" source-id="46",CCTV1
 https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
 #EXTINF:-1  tvg-name="CCTV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV2.png" group-title="央视" source-code="47" source-id="47",CCTV2
@@ -1383,8 +1381,8 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-16-HQ/G_CCTV-16-HQ.m3u8
 http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视" source-code="724" source-id="724",CCTV16
 http://121.57.88.206:898/hls/16/index.m3u8
-#EXTINF:-1 group-title="央视" source-code="AGG" source-id="1592",CCTV16
-http://62.210.89.250:24696/?id=8ca2bef5f655512b
+#EXTINF:-1 group-title="央视" source-code="AHN" source-id="1635",CCTV16
+https://my5353.com/cctv164k
 #EXTINF:-1 group-title="央视" source-code="726" source-id="726",CCTV16
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600098637
 #EXTINF:-1 group-title="央视" source-code="727" source-id="727",CCTV16
@@ -1491,8 +1489,6 @@ http://60.4.28.14:8077/rtp/239.253.92.219:6228
 http://106.59.3.189:55555/rtp/239.200.200.202:8784
 #EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-code="ACX" source-id="1465",CCTV4K
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv4k
-#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-code="AHI" source-id="1630",CCTV4K
-http://124.235.218.154:8800/rtp/239.37.0.34:5540
 #EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="央视" source-code="AHJ" source-id="1631",CCTV4K
 http://14.145.187.183:4022/rtp/239.77.1.180:5146
 #EXTINF:-1 group-title="央视" source-code="145" source-id="145",CCTV4K
@@ -1691,12 +1687,12 @@ http://8.138.7.223/tv/migu3.php?id=fxzl
 https://my9.ltd/tv/migu/?pid=624878970
 #EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="央视" source-code="866" source-id="866",发现之旅
 http://xch819.cn:7788/624878970
-#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="央视" source-code="AHK" source-id="1632",发现之旅
-http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=20261222060245ef9feccffcfe45a0ac1cd7e863c5933c&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261222060245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=218.28.233.106&SecurityKey=20261222060245&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=70a6c105793e65403dfb1d45fe309679
-#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="央视" source-code="AHL" source-id="1633",发现之旅
-http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=2026122110024534e199d29b8849848508a7ed06c317ee&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261221100245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=218.28.233.106&SecurityKey=20261221100245&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8971020dc17df25460b16672c51ca9b3
-#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="央视" source-code="AHM" source-id="1634",发现之旅
-http://14.145.187.183:4022/rtp/239.77.1.112:5146
+#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="央视" source-code="AHO" source-id="1636",发现之旅
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=20261223060245d8a11f6e38824a89b8e090418be7e39e&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261223060245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=218.28.233.106&SecurityKey=20261223060245&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=7ada6cbd7547ead324323659044859da
+#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="央视" source-code="AHP" source-id="1637",发现之旅
+http://114.228.118.145:7788/624878970
+#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="央视" source-code="AHQ" source-id="1638",发现之旅
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=20261222100245870bd1214eb741f2bc7ede2ae1ddbe2c&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261222100245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=218.28.233.106&SecurityKey=20261222100245&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f8ef304ef1af5c24678b4057dd3fecfa
 #EXTINF:-1 group-title="央视" source-code="AG2" source-id="1578",发现之旅
 http://218.81.0.25:3000/624878970
 #EXTINF:-1 group-title="央视" source-code="867" source-id="867",发现之旅

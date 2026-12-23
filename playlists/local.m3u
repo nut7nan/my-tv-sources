@@ -1199,6 +1199,8 @@ http://116.77.33.98:44330/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
 http://120.238.84.45:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="579" source-id="579",四川卫视
 http://gslbserv.itv.cmvideo.cn:80/8744805262559782299/1.m3u8?channel-id=ystenlive&Contentid=8744805262559782299&livemode=1&stbId=toShengfen&mode=1
+#EXTINF:-1 group-title="地方台" source-code="ASN" source-id="2031",四川卫视
+http://167.88.62.43:64019/0.ts
 #EXTINF:-1 group-title="地方台" source-code="581" source-id="581",四川卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002516
 #EXTINF:-1 group-title="地方台" source-code="582" source-id="582",四川卫视
@@ -1689,6 +1691,8 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG
 http://120.238.84.45:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="829" source-id="829",黑龙江卫视
 http://gslbserv.itv.cmvideo.cn:80/8467838254824392379/1.m3u8?channel-id=ystenlive&Contentid=8467838254824392379&livemode=1&stbId=toShengfen&mode=1
+#EXTINF:-1 group-title="地方台" source-code="ASO" source-id="2032",黑龙江卫视
+http://167.88.62.43:64014/0.ts
 #EXTINF:-1 group-title="地方台" source-code="830" source-id="830",黑龙江卫视
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002498
 #EXTINF:-1 group-title="地方台" source-code="831" source-id="831",黑龙江卫视
@@ -2247,8 +2251,8 @@ http://gslbserv.itv.cmvideo.cn:80/4821787565788875765/1.m3u8?channel-id=ystenliv
 http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600190407
 #EXTINF:-1 group-title="地方台" source-code="A36" source-id="1114",山西卫视
 http://A/ku9/js/web.js?id=https://www.sxrtv.com/tv/index.shtml
-#EXTINF:-1 tvg-name="山西卫视" group-title="地方台" source-code="ASM" source-id="2030",山西卫视
-https://iptv-search.com/live/fav/FogcK6vs3qBrK0VUTlVMPZCUduccw14o/07b0437f
+#EXTINF:-1 tvg-name="山西卫视" group-title="地方台" source-code="ASP" source-id="2033",山西卫视
+https://iptv-search.com/live/fav/MSFnODUOLZ2copVgqKipIc4KBTnEaENq/cddb45e4
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="" group-title="地方台" source-code="A38" source-id="1116",山西卫视
 http://118.81.195.79:9003/hls/19/index.m3u8
 #EXTINF:-1  tvg-name="内蒙古卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="地方台" source-code="A39" source-id="1117",内蒙古卫视
