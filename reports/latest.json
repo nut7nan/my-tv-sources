@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-25T21:15:10.778646+00:00",
+  "time": "2026-12-26T20:03:27.892861+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 4771,
-      "added": 1578,
+      "entries": 4923,
+      "added": 1597,
       "duplicates": 21,
       "invalid": 29,
-      "filtered": 3172
+      "filtered": 3305
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -61,8 +61,8 @@
       "source": "bang359/dsj / dsjcs1.txt",
       "scope": "channel-list",
       "entries": 1299,
-      "added": 37,
-      "duplicates": 350,
+      "added": 36,
+      "duplicates": 351,
       "invalid": 8,
       "filtered": 912
     },
@@ -96,20 +96,20 @@
     {
       "source": "cupid940322 / china-local.m3u8",
       "scope": "channel-list",
-      "entries": 1159,
+      "entries": 1157,
       "added": 11,
       "duplicates": 0,
       "invalid": 0,
-      "filtered": 1148
+      "filtered": 1146
     },
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 7702,
-      "added": 5,
+      "entries": 7414,
+      "added": 4,
       "duplicates": 43,
       "invalid": 0,
-      "filtered": 7654
+      "filtered": 7367
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -123,20 +123,20 @@
     {
       "source": "iptv-org.github.io cn.m3u / cn.m3u",
       "scope": "channel-list",
-      "entries": 165,
+      "entries": 164,
       "added": 2,
       "duplicates": 20,
       "invalid": 0,
-      "filtered": 143
+      "filtered": 142
     }
   ],
   "total_channels": 183,
   "new_channels": 0,
-  "total_lines": 3019,
+  "total_lines": 3037,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 881
+      "lines": 884
     },
     "local": {
       "channels": 27,
@@ -144,7 +144,7 @@
     },
     "hmt": {
       "channels": 12,
-      "lines": 220
+      "lines": 223
     },
     "international": {
       "channels": 0,
@@ -152,15 +152,15 @@
     },
     "other": {
       "channels": 48,
-      "lines": 641
+      "lines": 653
     },
     "Documentary-EN": {
-      "channels": 24,
-      "lines": 27
+      "channels": 25,
+      "lines": 28
     },
     "Sports-EN": {
-      "channels": 18,
-      "lines": 18
+      "channels": 17,
+      "lines": 17
     },
     "Cartoon-EN": {
       "channels": 22,
@@ -172,6 +172,10 @@
     }
   },
   "missing": [
+    {
+      "category": "Sports-EN",
+      "channel": "beINSports1"
+    },
     {
       "category": "Sports-EN",
       "channel": "Sky Sports F1"
@@ -200,12 +204,8 @@
   "english": {
     "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
     "requested": 57,
-    "matched": 48,
+    "matched": 49,
     "missing": [
-      {
-        "category": "Documentary-EN",
-        "channel": "BBC Earth Romania"
-      },
       {
         "category": "Documentary-EN",
         "channel": "BBC Earth Turkiye"
@@ -239,17 +239,17 @@
         "channel": "Cartoon Network (Japan) HD"
       }
     ],
-    "entries": 2971,
-    "filtered": 2923,
+    "entries": 2975,
+    "filtered": 2926,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
-        "channels": 20,
-        "lines": 21
+        "channels": 21,
+        "lines": 22
       },
       "Sports-EN": {
-        "channels": 16,
-        "lines": 16
+        "channels": 15,
+        "lines": 15
       },
       "Cartoon-EN": {
         "channels": 19,
@@ -302,17 +302,17 @@
         "channel": "CBC"
       }
     ],
-    "entries": 2097,
-    "filtered": 2073,
+    "entries": 2099,
+    "filtered": 2075,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
-        "channels": 24,
-        "lines": 27
+        "channels": 25,
+        "lines": 28
       },
       "Sports-EN": {
-        "channels": 18,
-        "lines": 18
+        "channels": 17,
+        "lines": 17
       },
       "Cartoon-EN": {
         "channels": 22,

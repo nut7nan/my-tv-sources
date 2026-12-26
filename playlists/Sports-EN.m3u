@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="410316" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Sports-EN" source-code="34" source-id="34",beINSports1
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="Sports-EN" source-code="8" source-id="8",ESPN (United States) HD
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports-EN" source-code="9" source-id="9",ESPN 2 HD
