@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-26T20:03:27.892861+00:00",
+  "time": "2026-12-27T20:32:53.460742+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 4923,
-      "added": 1597,
+      "entries": 4899,
+      "added": 1600,
       "duplicates": 21,
       "invalid": 29,
-      "filtered": 3305
+      "filtered": 3278
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -33,11 +33,11 @@
     {
       "source": "Best-fan IPTV / cn_all_status.m3u8",
       "scope": "channel-list",
-      "entries": 411,
-      "added": 274,
-      "duplicates": 95,
+      "entries": 371,
+      "added": 227,
+      "duplicates": 100,
       "invalid": 0,
-      "filtered": 42
+      "filtered": 44
     },
     {
       "source": "bang359/dsj / dsj.txt",
@@ -52,8 +52,8 @@
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "channel-list",
       "entries": 1234,
-      "added": 290,
-      "duplicates": 75,
+      "added": 281,
+      "duplicates": 84,
       "invalid": 3,
       "filtered": 869
     },
@@ -70,8 +70,8 @@
       "source": "bang359/dsj / iphone.txt",
       "scope": "channel-list",
       "entries": 78,
-      "added": 9,
-      "duplicates": 43,
+      "added": 8,
+      "duplicates": 44,
       "invalid": 0,
       "filtered": 26
     },
@@ -105,11 +105,11 @@
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 7414,
-      "added": 4,
-      "duplicates": 43,
+      "entries": 7249,
+      "added": 3,
+      "duplicates": 44,
       "invalid": 0,
-      "filtered": 7367
+      "filtered": 7202
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -124,23 +124,23 @@
       "source": "iptv-org.github.io cn.m3u / cn.m3u",
       "scope": "channel-list",
       "entries": 164,
-      "added": 2,
-      "duplicates": 20,
+      "added": 1,
+      "duplicates": 21,
       "invalid": 0,
       "filtered": 142
     }
   ],
   "total_channels": 183,
   "new_channels": 0,
-  "total_lines": 3037,
+  "total_lines": 2981,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 884
+      "lines": 846
     },
     "local": {
       "channels": 27,
-      "lines": 1195
+      "lines": 1177
     },
     "hmt": {
       "channels": 12,
@@ -239,8 +239,8 @@
         "channel": "Cartoon Network (Japan) HD"
       }
     ],
-    "entries": 2975,
-    "filtered": 2926,
+    "entries": 2957,
+    "filtered": 2908,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
