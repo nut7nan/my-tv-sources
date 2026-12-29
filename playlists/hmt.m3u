@@ -231,8 +231,6 @@ http://iptv12k.com:35461/live/8032022060101/452381/1008.m3u8
 http://iptv12k.com:35461/live/test167/12345/1008.m3u8
 #EXTINF:-1  tvg-name="ViuTV" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ViuTV.png" group-title="港澳台频道" source-code="104" source-id="104",ViuTV
 https://hrtv.118138.xyz/hr/VklVVFY.m3u8
-#EXTINF:-1  tvg-name="ViuTV" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ViuTV.png" group-title="港澳台频道" source-code="328" source-id="328",ViuTV
-http://70.39.201.210/gatt?id=gat%3A%3Aviutv
 #EXTINF:-1  tvg-name="TVBPearl" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPearl.png" group-title="港澳台频道" source-code="108" source-id="108",TVBPearl
 http://cdn5.163189.xyz/163189/mztvtt
 #EXTINF:-1  tvg-name="TVBPearl" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPearl.png" group-title="港澳台频道" source-code="109" source-id="109",TVBPearl
@@ -303,8 +301,8 @@ http://jy.bhzz.today:2026/YY1/WMHS.php?id=58c7f18e56cd65ef&t=421654433350041247&
 https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
 #EXTINF:-1  tvg-name="TVBPlus" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPlus.png" group-title="港澳台频道" source-code="143" source-id="143",TVBPlus
 https://o11.163189.xyz/stream/tvb/tvbp/#http://r.jdshipin.com/Nr5jq
-#EXTINF:-1  tvg-name="TVBPlus" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPlus.png" group-title="港澳台频道" source-code="144" source-id="144",TVBPlus
-http://jy.bhzz.today:2026/YY1/WMHS.php?id=58c7f18e56cd65ef&t=186592741088053160&line=2&token=xxx
+#EXTINF:-1  tvg-name="TVBPlus" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPlus.png" group-title="港澳台频道" source-code="142" source-id="142",TVBPlus
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=58c7f18e56cd65ef&t=734122235061123442&line=4&token=xxx
 #EXTINF:-1 group-title="港澳台频道" source-code="146" source-id="146",TVBPlus
 https://vdm6-hw.nbgdsygs.com/live/h6-2.m3u8
 #EXTINF:-1  tvg-name="凤凰香港" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF.png" group-title="港澳台频道" source-code="147" source-id="147",凤凰香港

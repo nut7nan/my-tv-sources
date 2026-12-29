@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-27T20:32:53.460742+00:00",
+  "time": "2026-12-29T00:35:36.476354+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 4899,
-      "added": 1600,
+      "entries": 4910,
+      "added": 1595,
       "duplicates": 21,
       "invalid": 29,
-      "filtered": 3278
+      "filtered": 3294
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -33,18 +33,18 @@
     {
       "source": "Best-fan IPTV / cn_all_status.m3u8",
       "scope": "channel-list",
-      "entries": 371,
-      "added": 227,
-      "duplicates": 100,
+      "entries": 440,
+      "added": 290,
+      "duplicates": 94,
       "invalid": 0,
-      "filtered": 44
+      "filtered": 56
     },
     {
       "source": "bang359/dsj / dsj.txt",
       "scope": "channel-list",
       "entries": 653,
-      "added": 346,
-      "duplicates": 120,
+      "added": 345,
+      "duplicates": 121,
       "invalid": 1,
       "filtered": 187
     },
@@ -52,8 +52,8 @@
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "channel-list",
       "entries": 1234,
-      "added": 281,
-      "duplicates": 84,
+      "added": 297,
+      "duplicates": 68,
       "invalid": 3,
       "filtered": 869
     },
@@ -61,8 +61,8 @@
       "source": "bang359/dsj / dsjcs1.txt",
       "scope": "channel-list",
       "entries": 1299,
-      "added": 36,
-      "duplicates": 351,
+      "added": 37,
+      "duplicates": 350,
       "invalid": 8,
       "filtered": 912
     },
@@ -70,8 +70,8 @@
       "source": "bang359/dsj / iphone.txt",
       "scope": "channel-list",
       "entries": 78,
-      "added": 8,
-      "duplicates": 44,
+      "added": 6,
+      "duplicates": 46,
       "invalid": 0,
       "filtered": 26
     },
@@ -88,8 +88,8 @@
       "source": "bang359/dsj / yc.txt",
       "scope": "channel-list",
       "entries": 643,
-      "added": 54,
-      "duplicates": 79,
+      "added": 53,
+      "duplicates": 80,
       "invalid": 2,
       "filtered": 510
     },
@@ -105,11 +105,11 @@
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 7249,
-      "added": 3,
-      "duplicates": 44,
+      "entries": 6434,
+      "added": 5,
+      "duplicates": 42,
       "invalid": 0,
-      "filtered": 7202
+      "filtered": 6387
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -123,28 +123,28 @@
     {
       "source": "iptv-org.github.io cn.m3u / cn.m3u",
       "scope": "channel-list",
-      "entries": 164,
+      "entries": 165,
       "added": 1,
       "duplicates": 21,
       "invalid": 0,
-      "filtered": 142
+      "filtered": 143
     }
   ],
-  "total_channels": 183,
+  "total_channels": 182,
   "new_channels": 0,
-  "total_lines": 2981,
+  "total_lines": 3053,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 846
+      "lines": 861
     },
     "local": {
       "channels": 27,
-      "lines": 1177
+      "lines": 1231
     },
     "hmt": {
       "channels": 12,
-      "lines": 223
+      "lines": 222
     },
     "international": {
       "channels": 0,
@@ -152,15 +152,15 @@
     },
     "other": {
       "channels": 48,
-      "lines": 653
+      "lines": 658
     },
     "Documentary-EN": {
       "channels": 25,
       "lines": 28
     },
     "Sports-EN": {
-      "channels": 17,
-      "lines": 17
+      "channels": 16,
+      "lines": 16
     },
     "Cartoon-EN": {
       "channels": 22,
@@ -204,7 +204,7 @@
   "english": {
     "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
     "requested": 57,
-    "matched": 49,
+    "matched": 48,
     "missing": [
       {
         "category": "Documentary-EN",
@@ -213,6 +213,10 @@
       {
         "category": "Documentary-EN",
         "channel": "National Geographic (Poland)"
+      },
+      {
+        "category": "Sports-EN",
+        "channel": "beIN Sports USA"
       },
       {
         "category": "Sports-EN",
@@ -239,8 +243,8 @@
         "channel": "Cartoon Network (Japan) HD"
       }
     ],
-    "entries": 2957,
-    "filtered": 2908,
+    "entries": 2896,
+    "filtered": 2848,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
@@ -248,8 +252,8 @@
         "lines": 22
       },
       "Sports-EN": {
-        "channels": 15,
-        "lines": 15
+        "channels": 14,
+        "lines": 14
       },
       "Cartoon-EN": {
         "channels": 19,
@@ -302,8 +306,8 @@
         "channel": "CBC"
       }
     ],
-    "entries": 2099,
-    "filtered": 2075,
+    "entries": 2073,
+    "filtered": 2049,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
@@ -311,8 +315,8 @@
         "lines": 28
       },
       "Sports-EN": {
-        "channels": 17,
-        "lines": 17
+        "channels": 16,
+        "lines": 16
       },
       "Cartoon-EN": {
         "channels": 22,
