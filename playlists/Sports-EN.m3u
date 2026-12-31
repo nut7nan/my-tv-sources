@@ -1,39 +1,367 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="Sports-EN" source-code="8" source-id="8",ESPN (United States) HD
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-#EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports-EN" source-code="9" source-id="9",ESPN 2 HD
-http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-#EXTINF:-1 tvg-id="ESPN2.us@SD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports-EN" source-code="37" source-id="37",ESPN 2 HD
-http://23.237.104.27:8080/USA_ESPN2/index.m3u8
-#EXTINF:-1 tvg-id="FoxSports1.us@HD" tvg-logo="https://i.imgur.com/O9BapV9.png" group-title="Sports-EN" source-code="10" source-id="10",Fox Sports 1
-http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-#EXTINF:-1 tvg-id="FoxSports2.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/fs2_c.png" group-title="Sports-EN" source-code="32" source-id="32",Fox Sports 2
-http://23.237.104.27:8080/USA_FS1/index.m3u8
+#EXTINF:-1 tvg-id="ESPN.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports-EN" source-code="33" source-id="33",ESPN (United States) HD
+http://23.237.104.27:8080/USA_ESPN1/index.m3u8
+#EXTINF:-1 tvg-id="ESPN.us" tvg-name="ESPN" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="31" source-id="31",ESPN (United States) HD
+http://212.5.144.156:8080/espn/index.m3u8
 #EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us@SD" tvg-logo="https://i.imgur.com/eMjutHS.png" group-title="Sports-EN" source-code="13" source-id="13",CBS Sports Golazo Network
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us" tvg-name="CBS Sports Golazo Network" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="39" source-id="39",CBS Sports Golazo Network
+https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us" tvg-name="CBS Sports Golazo Network" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="40" source-id="40",CBS Sports Golazo Network
+https://proped3fhg87.airspace-cdn.cbsivideo.com/golazo-live-dai/master/golazo-live-dai.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="Sports-EN" source-code="14" source-id="14",beIN SPORTS XTRA
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="CBSSportsHQ.us@SD" tvg-logo="https://i.imgur.com/q8BENJg.png" group-title="Sports-EN" source-code="15" source-id="15",CBS Sports HQ
-https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
-#EXTINF:-1 tvg-id="ESPNU.us@HD" tvg-logo="https://i.imgur.com/HiBrysh.png" group-title="Sports-EN" source-code="16" source-id="16",ESPNU HD
-http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
-#EXTINF:-1 tvg-id="ESPN8TheOcho.us@ESPN8TheOchoHD" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png" group-title="Sports-EN" source-code="17" source-id="17",ESPN8: The Ocho
-https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-name="beIN SPORTS XTRA" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="41" source-id="41",beIN SPORTS XTRA
+https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-name="beIN SPORTS XTRA" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="42" source-id="42",beIN SPORTS XTRA
+https://bein-xtra-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-name="beIN SPORTS XTRA" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="43" source-id="43",beIN SPORTS XTRA
+https://d9ssxzmclhfo4.cloudfront.net/bein_sports.m3u8
 #EXTINF:-1 tvg-id="NBCSportsNOW.us@SD" tvg-logo="https://i.imgur.com/EzNf2Yx.png" group-title="Sports-EN" source-code="18" source-id="18",NBC Sports NOW
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+#EXTINF:-1 tvg-id="NBCSportsNOW.us" tvg-name="NBC Sports NOW" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="44" source-id="44",NBC Sports NOW
+https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="NBCSportsNOW.us" tvg-name="NBC Sports NOW" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="45" source-id="45",NBC Sports NOW
+https://jmp2.uk/plu-6549306c83595c000815a696.m3u8
+#EXTINF:-1 tvg-id="NBCSportsNOW.us" tvg-name="NBC Sports NOW" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="46" source-id="46",NBC Sports NOW
+https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="FuboSportsNetwork.us@SD" tvg-logo="https://i.imgur.com/qFNRJLb.png" group-title="Sports-EN" source-code="19" source-id="19",Fubo Sports Network
 https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="FuboSportsNetwork.us@HD" tvg-logo="https://i.imgur.com/qFNRJLb.png" group-title="Sports-EN" source-code="38" source-id="38",Fubo Sports Network
 http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
+#EXTINF:-1 tvg-id="FuboSportsNetwork.us" tvg-name="Fubo Sports Network" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="47" source-id="47",Fubo Sports Network
+https://wurlfubo.global.transmit.live/hls/67eb094ee3ed1615e41629ae/v1/fubotv_fubo_sports_network_1/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="FTFSports.us@SD" tvg-logo="https://i.imgur.com/yvUjOI3.png" group-title="Sports-EN" source-code="20" source-id="20",FTF Sports
 https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
+#EXTINF:-1 tvg-id="FTFSports.us" tvg-name="FTF Sports" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="48" source-id="48",FTF Sports
+https://1657061170.rsc.cdn77.org/HLS/FTF-LINEAR.m3u8
+#EXTINF:-1 tvg-id="FTFSports.us" tvg-name="FTF Sports" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="49" source-id="49",FTF Sports
+https://a-cdn.klowdtv.com/live2/ftf_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="DDSports.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Sports-EN" source-code="21" source-id="21",DD Sports HD
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
-#EXTINF:-1 tvg-id="MarqueeSportsNetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Marquee_Sports_Network_Logo.svg/960px-Marquee_Sports_Network_Logo.svg.png" group-title="Sports-EN" source-code="26" source-id="26",Marquee Sports Network
-https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8
+#EXTINF:-1 tvg-id="DDSports.in" tvg-name="DD Sports" tvg-language="ben;bho;eng;hin;kan;sgn;tam;tel" tvg-quality="1080p" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Sports-EN" source-code="50" source-id="50",DD Sports HD
+https://fta.ektv.in/live/280/master.m3u8
+#EXTINF:-1 tvg-id="DDSports.in" tvg-name="DD Sports" tvg-language="ben;bho;eng;hin;kan;sgn;tam;tel" tvg-quality="720p" group-title="Sports-EN" source-code="51" source-id="51",DD Sports HD
+https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
 #EXTINF:-1 tvg-id="NBATV.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="Sports-EN" source-code="27" source-id="27",NBA TV
 http://23.237.104.106:8080/USA_NBA/index.m3u8
-#EXTINF:-1 tvg-id="ESPN.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports-EN" source-code="33" source-id="33",ESPN
-http://23.237.104.27:8080/USA_ESPN1/index.m3u8
-#EXTINF:-1 tvg-id="SkySportsMainEvent.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png" group-title="Sports-EN" source-code="36" source-id="36",Sky Sports Main Event
-http://94.130.33.171:8089/115/index.m3u8
+#EXTINF:-1 tvg-id="NBATV.us" tvg-name="NBA TV" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="52" source-id="52",NBA TV
+http://rezofoot.tv/NBATV/index.m3u8
+#EXTINF:-1 tvg-id="NBATV.us" tvg-name="NBA TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="53" source-id="53",NBA TV
+https://amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NBATV.us" tvg-name="NBA TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="54" source-id="54",NBA TV
+https://pb-5pdyic0cu7tri.akamaized.net/NBA.m3u8
+#EXTINF:-1 tvg-id="ACCDigitalNetwork.us" tvg-name="ACC Digital Network" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="55" source-id="55",ACC Digital Network
+https://amg01258-raycom-amg01258c6-vizio-us-2847.playouts.now.amagi.tv/playlist/amg01258-raycomsportsfast-accdigitalnetworkroku-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="ACCDigitalNetwork.us" tvg-name="ACC Digital Network" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="56" source-id="56",ACC Digital Network
+https://d53csymoczzde.cloudfront.net/ACC_Digital_Network.m3u8
+#EXTINF:-1 tvg-id="ACCDigitalNetwork.us" tvg-name="ACC Digital Network" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="57" source-id="57",ACC Digital Network
+https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us" tvg-name="American Ninja Warrior" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="58" source-id="58",American Ninja Warrior
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
+#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us" tvg-name="American Ninja Warrior" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="59" source-id="59",American Ninja Warrior
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993042/hls/master.m3u8?ads.afid=405342864&ads.asnw=169843&ads.channelId=99993042&ads.csid=lgchannels_us_nbcuamericanninjawarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99993042&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
+#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us" tvg-name="American Ninja Warrior" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="60" source-id="60",American Ninja Warrior
+https://xumo-drct-ch812-n4996.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="AntenaPlayEvents.ro" tvg-name="AntenaPlay Events" tvg-language="eng;ron" tvg-quality="576p" group-title="Sports-EN" source-code="61" source-id="61",AntenaPlay Events
+https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
+#EXTINF:-1 tvg-id="AntenaPlayEvents.ro" tvg-name="AntenaPlay Events" tvg-language="eng;ron" tvg-quality="576p" group-title="Sports-EN" source-code="62" source-id="62",AntenaPlay Events
+https://live77cdn2.antenaplay.ro/live2_sdi09/live2_sdi09_2600k.m3u8
+#EXTINF:-1 tvg-id="AntenaPlayEvents.ro" tvg-name="AntenaPlay Events" tvg-language="eng;ron" tvg-quality="576i" group-title="Sports-EN" source-code="63" source-id="63",AntenaPlay Events
+https://live77cdn2.antenaplay.ro/live2_sport07/live2_sport07_3500k.m3u8
+#EXTINF:-1 tvg-id="AntenaPlayEvents.ro" tvg-name="AntenaPlay Events" tvg-language="eng;ron" tvg-quality="576p" group-title="Sports-EN" source-code="64" source-id="64",AntenaPlay Events
+https://live77cdn2.antenaplay.ro/live2_srt/live2_srt_3000k.m3u8
+#EXTINF:-1 tvg-id="AntenaPlayEvents.ro" tvg-name="AntenaPlay Events" tvg-language="eng;ron" tvg-quality="576i" group-title="Sports-EN" source-code="65" source-id="65",AntenaPlay Events
+https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
+#EXTINF:-1 tvg-id="CricketGold.au" tvg-name="Cricket Gold" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="66" source-id="66",Cricket Gold
+https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
+#EXTINF:-1 tvg-id="CricketGold.au" tvg-name="Cricket Gold" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="67" source-id="67",Cricket Gold
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+#EXTINF:-1 tvg-id="CricketGold.au" tvg-name="Cricket Gold" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="68" source-id="68",Cricket Gold
+https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="69" source-id="69",FIFA+
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="70" source-id="70",FIFA+
+https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="71" source-id="71",FIFA+
+https://ba3e2e93.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c0VuZ2xpc2hfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="72" source-id="72",FIFA+
+https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="73" source-id="73",FIFA+
+https://d2w9q46ikgrcwx.cloudfront.net/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="74" source-id="74",FIFA+
+https://jmp2.uk/plu-63d91d2560bc8f0008a225e4.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="75" source-id="75",FIFA+
+https://jmp2.uk/plu-660bfc032433010008def35a.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="76" source-id="76",FIFA+
+https://jmp2.uk/plu-660bfc4424e1d000085b5f93.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="77" source-id="77",FIFA+
+https://jmp2.uk/plu-660bfc7b2433010008def3e3.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="78" source-id="78",FIFA+
+https://jmp2.uk/plu-660bfca524e1d000085b6007.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="79" source-id="79",FIFA+
+https://jmp2.uk/plu-660bfcd07bcd860008796ae8.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="80" source-id="80",FIFA+
+https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="81" source-id="81",FIFA+
+https://jmp2.uk/plu-660c29f80cd4630008f1547c.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="82" source-id="82",FIFA+
+https://jmp2.uk/plu-660c2a2d2433010008df7e92.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="83" source-id="83",FIFA+
+https://jmp2.uk/plu-66997d18a1b69e00082ee85f.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="84" source-id="84",FIFA+
+https://jmp2.uk/plu-66997e8d3a4ad20008e50be9.m3u8
+#EXTINF:-1 tvg-id="FUELTV.pt" tvg-name="FUEL TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="85" source-id="85",FUEL TV
+https://amg01074-fueltv-amg01074c1-firetv-us-3150.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FUELTV.pt" tvg-name="FUEL TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="86" source-id="86",FUEL TV
+https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="FUELTV.pt" tvg-name="FUEL TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="87" source-id="87",FUEL TV
+https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
+#EXTINF:-1 tvg-id="FUELTV.pt" tvg-name="FUEL TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="88" source-id="88",FUEL TV
+https://amg01074-fueltv-fueltvnz-samsungnz-i8ani.amagi.tv/playlist/amg01074-fueltv-fueltvnz-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="InTrouble.nl" tvg-name="InTrouble" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="89" source-id="89",InTrouble
+https://amg00861-amg00861c6-rlaxx-uk-3951.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="InTrouble.nl" tvg-name="InTrouble" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="90" source-id="90",InTrouble
+https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="InTrouble.nl" tvg-name="InTrouble" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="91" source-id="91",InTrouble
+https://amg00861-terncloud-amg00861c6-cineverse-us-964.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-introublehd-cineverseus/playlist.m3u8
+#EXTINF:-1 tvg-id="MonsterJam.us" tvg-name="Monster Jam" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="92" source-id="92",Monster Jam
+https://4b9627c7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X01vbnN0ZXJKYW1fSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="MonsterJam.us" tvg-name="Monster Jam" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="93" source-id="93",Monster Jam
+https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
+#EXTINF:-1 tvg-id="MonsterJam.us" tvg-name="Monster Jam" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="94" source-id="94",Monster Jam
+https://jmp2.uk/plu-65c33fd4dc10a40008f26af8.m3u8
+#EXTINF:-1 tvg-id="MonsterJam.us" tvg-name="Monster Jam" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="95" source-id="95",Monster Jam
+https://jmp2.uk/plu-65c340383a116800078c8454.m3u8
+#EXTINF:-1 tvg-id="MonsterJam.us" tvg-name="Monster Jam" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="96" source-id="96",Monster Jam
+https://jmp2.uk/plu-65c340983ba51e00083988e8.m3u8
+#EXTINF:-1 tvg-id="MonsterJam.us" tvg-name="Monster Jam" tvg-language="eng" tvg-quality="576i" group-title="Sports-EN" source-code="97" source-id="97",Monster Jam
+https://jmp2.uk/plu-65c69b683ba51e00084534a3.m3u8
+#EXTINF:-1 tvg-id="MonsterJam.us" tvg-name="Monster Jam" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="98" source-id="98",Monster Jam
+https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="NauticalChannel.it" tvg-name="Nautical Channel" tvg-language="eng;fra;ita" tvg-quality="720p" group-title="Sports-EN" source-code="99" source-id="99",Nautical Channel
+https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="NauticalChannel.it" tvg-name="Nautical Channel" tvg-language="eng;fra;ita" tvg-quality="576p" group-title="Sports-EN" source-code="100" source-id="100",Nautical Channel
+https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8
+#EXTINF:-1 tvg-id="NauticalChannel.it" tvg-name="Nautical Channel" tvg-language="eng;fra;ita" tvg-quality="576p" group-title="Sports-EN" source-code="101" source-id="101",Nautical Channel
+https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8
+#EXTINF:-1 tvg-id="NauticalChannel.it" tvg-name="Nautical Channel" tvg-language="eng;fra;ita" tvg-quality="720p" group-title="Sports-EN" source-code="102" source-id="102",Nautical Channel
+https://streams2.sofast.tv/vglive-sk-231198/index.m3u8
+#EXTINF:-1 tvg-id="Pac12Insider.us" tvg-name="Pac-12 Insider" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="103" source-id="103",Pac-12 Insider
+https://pac12-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Pac12Insider.us" tvg-name="Pac-12 Insider" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="104" source-id="104",Pac-12 Insider
+https://pac12-roku-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Pac12Insider.us" tvg-name="Pac-12 Insider" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="105" source-id="105",Pac-12 Insider
+https://pac12-samsungus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Pac12Insider.us" tvg-name="Pac-12 Insider" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="106" source-id="106",Pac-12 Insider
+https://pac12-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PFLMMA.us" tvg-name="PFL MMA" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="107" source-id="107",PFL MMA
+https://a883593c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1BGTE1NQV9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="PFLMMA.us" tvg-name="PFL MMA" tvg-language="eng" tvg-quality="576i" group-title="Sports-EN" source-code="108" source-id="108",PFL MMA
+https://jmp2.uk/plu-6334a574605f140007e233c4.m3u8
+#EXTINF:-1 tvg-id="PFLMMA.us" tvg-name="PFL MMA" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="109" source-id="109",PFL MMA
+https://jmp2.uk/plu-64f6163a30ab3300083d870e.m3u8
+#EXTINF:-1 tvg-id="PFLMMA.us" tvg-name="PFL MMA" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="110" source-id="110",PFL MMA
+https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
+#EXTINF:-1 tvg-id="PGATour.us" tvg-name="PGA Tour" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="111" source-id="111",PGA Tour
+https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="PGATour.us" tvg-name="PGA Tour" tvg-language="eng" tvg-quality="480i" group-title="Sports-EN" source-code="112" source-id="112",PGA Tour
+https://jmp2.uk/plu-5de94dacb394a300099fa22a.m3u8
+#EXTINF:-1 tvg-id="PGATour.us" tvg-name="PGA Tour" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="113" source-id="113",PGA Tour
+https://jmp2.uk/plu-66c86fed85e28d0008f8a9ec.m3u8
+#EXTINF:-1 tvg-id="PGATour.us" tvg-name="PGA Tour" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="114" source-id="114",PGA Tour
+https://jmp2.uk/plu-66c86fff9ba9e800080d8ebe.m3u8
+#EXTINF:-1 tvg-id="PGATour.us" tvg-name="PGA Tour" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="115" source-id="115",PGA Tour
+https://jmp2.uk/plu-66c870112630fc0008137ae2.m3u8
+#EXTINF:-1 tvg-id="PGATour.us" tvg-name="PGA Tour" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="116" source-id="116",PGA Tour
+https://jmp2.uk/plu-66d885aef0f17500084b6750.m3u8
+#EXTINF:-1 tvg-id="PGATour.us" tvg-name="PGA Tour" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="117" source-id="117",PGA Tour
+https://pb-783hpus5r91wv.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSnooker900.se" tvg-name="Pluto TV Snooker 900" tvg-language="dan;eng" tvg-quality="720p" group-title="Sports-EN" source-code="118" source-id="118",Pluto TV Snooker 900
+https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSnooker900.se" tvg-name="Pluto TV Snooker 900" tvg-language="eng;nor" tvg-quality="720p" group-title="Sports-EN" source-code="119" source-id="119",Pluto TV Snooker 900
+https://jmp2.uk/plu-68ac55fe3efb41cd979a6877.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSnooker900.se" tvg-name="Pluto TV Snooker 900" tvg-language="eng;swe" tvg-quality="720p" group-title="Sports-EN" source-code="120" source-id="120",Pluto TV Snooker 900
+https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSport.se" tvg-name="Pluto TV Sport" tvg-language="eng;swe" tvg-quality="720p" group-title="Sports-EN" source-code="121" source-id="121",Pluto TV Sport
+https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSport.se" tvg-name="Pluto TV Sport" tvg-language="eng;nor" tvg-quality="720p" group-title="Sports-EN" source-code="122" source-id="122",Pluto TV Sport
+https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSport.se" tvg-name="Pluto TV Sport" tvg-language="dan;eng" tvg-quality="720p" group-title="Sports-EN" source-code="123" source-id="123",Pluto TV Sport
+https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8
+#EXTINF:-1 tvg-id="RacerNetwork.us" tvg-name="Racer Network" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="124" source-id="124",Racer Network
+http://23.237.104.106:8080/USA_MAV_TV/index.m3u8
+#EXTINF:-1 tvg-id="RacerNetwork.us" tvg-name="Racer Network" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="125" source-id="125",Racer Network
+https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="RacerNetwork.us" tvg-name="Racer Network" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="126" source-id="126",Racer Network
+https://amg00378-mavtv-amg00378c2-samsung-nz-1791.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="RacerNetwork.us" tvg-name="Racer Network" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="127" source-id="127",Racer Network
+https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/mavtv-smn-xm/playlist.m3u8
+#EXTINF:-1 tvg-id="RacerSelect.us" tvg-name="Racer Select" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="128" source-id="128",Racer Select
+https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RacerSelect.us" tvg-name="Racer Select" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="129" source-id="129",Racer Select
+https://amg00378-maverickenterta-mavtv-vizious-y216k.amagi.tv/playlist/amg00378-maverickenterta-mavtv-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="RacerSelect.us" tvg-name="Racer Select" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="130" source-id="130",Racer Select
+https://d85qrcmltdfp8.cloudfront.net/MAVTV_Select.m3u8
+#EXTINF:-1 tvg-id="RallyTV.us" tvg-name="Rally TV" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="131" source-id="131",Rally TV
+https://jmp2.uk/plu-696e02423b9ce349c90edef9.m3u8
+#EXTINF:-1 tvg-id="RallyTV.us" tvg-name="Rally TV" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="132" source-id="132",Rally TV
+https://jmp2.uk/plu-696e024a7e92438c27a425a8.m3u8
+#EXTINF:-1 tvg-id="RallyTV.us" tvg-name="Rally TV" tvg-language="eng" tvg-quality="480i" group-title="Sports-EN" source-code="133" source-id="133",Rally TV
+https://jmp2.uk/plu-696e0fe49ba4ac18057433ac.m3u8
+#EXTINF:-1 tvg-id="RallyTV.us" tvg-name="Rally TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="134" source-id="134",Rally TV
+https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
+#EXTINF:-1 tvg-id="RealMadridTVEnglish.es" tvg-name="Real Madrid TV English" tvg-language="eng" tvg-quality="576i" group-title="Sports-EN" source-code="135" source-id="135",Real Madrid TV English
+http://88.212.15.50/live/real_madrid_tv/index.m3u8
+#EXTINF:-1 tvg-id="RealMadridTVEnglish.es" tvg-name="Real Madrid TV English" tvg-language="eng" tvg-quality="576i" group-title="Sports-EN" source-code="136" source-id="136",Real Madrid TV English
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
+#EXTINF:-1 tvg-id="RealMadridTVEnglish.es" tvg-name="Real Madrid TV English" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="137" source-id="137",Real Madrid TV English
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="138" source-id="138",Red Bull TV
+https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="139" source-id="139",Red Bull TV
+https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="140" source-id="140",Red Bull TV
+https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="141" source-id="141",Red Bull TV
+https://76b17ec8b2424026b8e1523836cc90e7.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-641-WORBEUENFAST-WHALETVPLUS/641/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="142" source-id="142",Red Bull TV
+https://d1hlbgn3fph0cz.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="143" source-id="143",Red Bull TV
+https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="144" source-id="144",Red Bull TV
+https://e7c8f7d5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVi0xX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="145" source-id="145",Red Bull TV
+https://freqsyndlin.redbull.com/644/vizio/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" tvg-language="deu;eng" tvg-quality="1080p" group-title="Sports-EN" source-code="146" source-id="146",Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" tvg-language="deu;eng" tvg-quality="720p" group-title="Sports-EN" source-code="147" source-id="147",Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" tvg-language="deu;eng" tvg-quality="1080p" group-title="Sports-EN" source-code="148" source-id="148",Red Bull TV
+https://shls-live-enc.edgenextcdn.net/out/v1/ad35123d4ad041068bce26ae67ee3180/index.m3u8
+#EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="SportsGrid" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="149" source-id="149",SportsGrid
+https://amg00315-sportsgrid-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="SportsGrid" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="150" source-id="150",SportsGrid
+https://sportsgrid-klowdtv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="SportsGrid" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="151" source-id="151",SportsGrid
+https://sportsgrid-plex.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="SportsGrid" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="152" source-id="152",SportsGrid
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="SportsGrid" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="153" source-id="153",SportsGrid
+https://sportsgrid-tribal.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="SportsGrid" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="154" source-id="154",SportsGrid
+https://vizioaaaa-sportsgrid-vizio-ugub0.amagi.tv/playlist/vizioAAAA-sportsgrid-vizio/playlist.m3u8
+#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="155" source-id="155",Strongman Champions League
+https://cb4748b76e2c4b11bb5790666256964b.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_StrongmanChampionsLeague/playlist.m3u8
+#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="156" source-id="156",Strongman Champions League
+https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="157" source-id="157",Strongman Champions League
+https://rightsboosterltd-scl-1-dk.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="158" source-id="158",Strongman Champions League
+https://rightsboosterltd-scl-1-fi.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="159" source-id="159",Strongman Champions League
+https://rightsboosterltd-scl-1-nl.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="160" source-id="160",Strongman Champions League
+https://rightsboosterltd-scl-1-no.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="161" source-id="161",Strongman Champions League
+https://rightsboosterltd-scl-1-se.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="162" source-id="162",Strongman Champions League
+https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SwerveCombat.us" tvg-name="Swerve Combat" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="163" source-id="163",Swerve Combat
+https://a-cdn.klowdtv.com/live3/swervecombat_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="SwerveCombat.us" tvg-name="Swerve Combat" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="164" source-id="164",Swerve Combat
+https://linear-253.frequency.stream/dist/stirr/253/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="SwerveCombat.us" tvg-name="Swerve Combat" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="165" source-id="165",Swerve Combat
+https://linear-253.frequency.stream/dist/xumo/253/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="SwerveCombat.us" tvg-name="Swerve Combat" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="166" source-id="166",Swerve Combat
+https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="167" source-id="167",Tennis Channel
+http://138.59.177.78:9999/play/a0gl/index.m3u8
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="168" source-id="168",Tennis Channel
+http://23.237.104.106:8080/USA_TENNIS/index.m3u8
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="169" source-id="169",Tennis Channel
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="170" source-id="170",Tennis Channel
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="171" source-id="171",Tennis Channel
+https://jmp2.uk/plu-6627621d56fc840008e47c90.m3u8
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="172" source-id="172",Tennis Channel
+https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-language="eng" tvg-quality="480i" group-title="Sports-EN" source-code="173" source-id="173",Tennis Channel
+https://jmp2.uk/plu-6870c9333ffa5e0c914e9205.m3u8
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="174" source-id="174",Tennis Channel
+https://jmp2.uk/plu-6870c97b759366af055fe371.m3u8
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="175" source-id="175",Tennis Channel
+https://jmp2.uk/plu-6870c9ca759366af055fe891.m3u8
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="176" source-id="176",Tennis Channel
+https://rezofoot.tv/Tennis/index.m3u8
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="177" source-id="177",Tennis Channel
+https://tennischannel-int-samsunguk.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="178" source-id="178",Tennis Channel
+https://tennischannelintl-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-name="Trace Sport Stars" tvg-language="eng;fra" tvg-quality="1080p" group-title="Sports-EN" source-code="179" source-id="179",Trace Sport Stars
+http://tracesportstars-samsunges.amagi.tv/hls/amagi_hls_data_samsunguk-tracesport-samsungspain/CDN/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-name="Trace Sport Stars" tvg-language="eng;fra" tvg-quality="1080p" group-title="Sports-EN" source-code="180" source-id="180",Trace Sport Stars
+https://amg01131-tracetv-amg01131c2-stirr-us-4392.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-name="Trace Sport Stars" tvg-language="eng;fra" tvg-quality="1080p" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Sports-EN" source-code="181" source-id="181",Trace Sport Stars
+https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-name="Trace Sport Stars" tvg-language="eng" tvg-quality="576i" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Sports-EN" source-code="182" source-id="182",Trace Sport Stars
+https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8
+#EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-name="Trace Sport Stars" tvg-language="eng;fra" tvg-quality="1080p" group-title="Sports-EN" source-code="183" source-id="183",Trace Sport Stars
+https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-name="Trace Sport Stars" tvg-language="eng;fra" tvg-quality="576p" group-title="Sports-EN" source-code="184" source-id="184",Trace Sport Stars
+https://mumbai-edge.smartplaytv.in/TraceSport/index.m3u8
+#EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-name="Trace Sport Stars" tvg-language="eng;fra" tvg-quality="1080p" group-title="Sports-EN" source-code="185" source-id="185",Trace Sport Stars
+https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-name="Trace Sport Stars" tvg-language="eng;fra" tvg-quality="1080p" group-title="Sports-EN" source-code="186" source-id="186",Trace Sport Stars
+https://tracesportstars-klowdtv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Unbeaten.us" tvg-name="Unbeaten" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="187" source-id="187",Unbeaten
+https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
+#EXTINF:-1 tvg-id="Unbeaten.us" tvg-name="Unbeaten" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="188" source-id="188",Unbeaten
+https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/UnbeatenSports-v2/playlist.m3u8
+#EXTINF:-1 tvg-id="Unbeaten.us" tvg-name="Unbeaten" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="189" source-id="189",Unbeaten
+https://unbeaten-tcl.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WillowSports.us" tvg-name="Willow Sports" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="190" source-id="190",Willow Sports
+https://amg01269-amg01269c1-distrotv-us-5379.playouts.now.amagi.tv/playlist/amg01269-willowtvfast-willowplus-distrotvus/playlist.m3u8
+#EXTINF:-1 tvg-id="WillowSports.us" tvg-name="Willow Sports" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="191" source-id="191",Willow Sports
+https://amg01269-amg01269c1-firetv-us-5377.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WillowSports.us" tvg-name="Willow Sports" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="192" source-id="192",Willow Sports
+https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
+#EXTINF:-1 tvg-id="WillowSports.us" tvg-name="Willow Sports" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="193" source-id="193",Willow Sports
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
+#EXTINF:-1 tvg-id="WillowSports.us" tvg-name="Willow Sports" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="194" source-id="194",Willow Sports
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+#EXTINF:-1 tvg-id="WillowSports.us" tvg-name="Willow Sports" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="195" source-id="195",Willow Sports
+https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="720p" group-title="Sports-EN" source-code="196" source-id="196",World Poker Tour
+https://amg00218-wptenterprisesi-worldpokertour-klowdtv-5619e.amagi.tv/playlist/amg00218-wptenterprisesi-worldpokertour-klowdtv/playlist.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="197" source-id="197",World Poker Tour
+https://amg00218-wptenterprisesi-worldpokertour-xumo-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="198" source-id="198",World Poker Tour
+https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="199" source-id="199",World Poker Tour
+https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="200" source-id="200",World Poker Tour
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="480i" group-title="Sports-EN" source-code="201" source-id="201",World Poker Tour
+https://jmp2.uk/plu-5616f9c0ada51f8004c4b091.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="576i" group-title="Sports-EN" source-code="202" source-id="202",World Poker Tour
+https://jmp2.uk/plu-5ad8d796e738977e2c31094a.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="480i" group-title="Sports-EN" source-code="203" source-id="203",World Poker Tour
+https://jmp2.uk/plu-608016e446d73500075ea7e0.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="480i" group-title="Sports-EN" source-code="204" source-id="204",World Poker Tour
+https://jmp2.uk/plu-6080381ab7c9ea00074ec64c.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="480i" group-title="Sports-EN" source-code="205" source-id="205",World Poker Tour
+https://jmp2.uk/plu-6177f8fdef21ab0007332b53.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="480i" group-title="Sports-EN" source-code="206" source-id="206",World Poker Tour
+https://jmp2.uk/plu-617805a67267650007573ffd.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="480i" group-title="Sports-EN" source-code="207" source-id="207",World Poker Tour
+https://jmp2.uk/plu-61781254560f2e00071b78ce.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="480i" group-title="Sports-EN" source-code="208" source-id="208",World Poker Tour
+https://jmp2.uk/plu-62ea4b755e8e770007387b79.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="480i" group-title="Sports-EN" source-code="209" source-id="209",World Poker Tour
+https://jmp2.uk/plu-63eba66da8b2270008436b10.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-language="eng" tvg-quality="1080p" group-title="Sports-EN" source-code="210" source-id="210",World Poker Tour
+https://pb-41uwb26l8gvwx.akamaized.net/World_Poker_Tour.m3u8
