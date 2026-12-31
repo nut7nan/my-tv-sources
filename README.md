@@ -39,6 +39,12 @@ iptv-org 英语来源保留非音乐频道。美国、英国和加拿大列表�
 - iptv-org English selected: https://iptv-org.github.io/iptv/languages/eng.m3u
 - iptv-org countries selected: https://iptv-org.github.io/iptv/countries/us.m3u, https://iptv-org.github.io/iptv/countries/uk.m3u, https://iptv-org.github.io/iptv/countries/ca.m3u
 
+## 线路整理规则
+
+仅保留格式有效的 HTTP/HTTPS 地址，排除显式本地、私网地址及嵌入账号的地址，不执行 DNS 或实播检测。保留原始完整地址和固定编号。同频道同地址保留一条，优先保留带公开请求头的记录。英文分类仅从现有英语及美英加清单按同一台标识 tvg-id 补充备用线路，允许清晰度后缀不同，不合并地区版本。
+
+上游 Geo-blocked（地区限制）、Not 24/7（非全天）写入 x-iptv-flags，在同频道内排后，避免误删唯一线路。公开的 User-Agent 和无查询参数的 Referer 写入 EXTINF 的 http-user-agent、http-referrer。旧版 APK 仍能读取两行格式，但不一定应用这些请求头。reports/latest.json 的 quality 统计新增备用线路、地区限制、非全天、请求头和二次去重数。
+
 ## 运行与限制
 
 本地频道地区索引（历史快照，已停止每日更新）：[regional/index.json](regional/index.json)。
