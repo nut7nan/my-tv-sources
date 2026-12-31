@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-31T02:55:02.834116+00:00",
+  "time": "2026-12-31T21:49:08.665875+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
@@ -51,18 +51,18 @@
     {
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "channel-list",
-      "entries": 1221,
-      "added": 293,
-      "duplicates": 69,
+      "entries": 1225,
+      "added": 294,
+      "duplicates": 71,
       "invalid": 10,
-      "filtered": 859
+      "filtered": 860
     },
     {
       "source": "bang359/dsj / dsjcs1.txt",
       "scope": "channel-list",
       "entries": 1272,
-      "added": 27,
-      "duplicates": 345,
+      "added": 25,
+      "duplicates": 347,
       "invalid": 32,
       "filtered": 900
     },
@@ -70,8 +70,8 @@
       "source": "bang359/dsj / iphone.txt",
       "scope": "channel-list",
       "entries": 78,
-      "added": 8,
-      "duplicates": 44,
+      "added": 9,
+      "duplicates": 43,
       "invalid": 0,
       "filtered": 26
     },
@@ -96,20 +96,20 @@
     {
       "source": "cupid940322 / china-local.m3u8",
       "scope": "channel-list",
-      "entries": 1222,
+      "entries": 1220,
       "added": 13,
       "duplicates": 0,
       "invalid": 0,
-      "filtered": 1209
+      "filtered": 1207
     },
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 6821,
-      "added": 5,
+      "entries": 7633,
+      "added": 4,
       "duplicates": 47,
       "invalid": 9,
-      "filtered": 6769
+      "filtered": 7582
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -132,10 +132,10 @@
   ],
   "total_channels": 184,
   "new_channels": 0,
-  "total_lines": 3135,
+  "total_lines": 3134,
   "categories": {
     "cctv": {
-      "lines": 810,
+      "lines": 809,
       "channels": 25
     },
     "local": {
@@ -204,8 +204,12 @@
   "english": {
     "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
     "requested": 57,
-    "matched": 48,
+    "matched": 47,
     "missing": [
+      {
+        "category": "Documentary-EN",
+        "channel": "History Asia"
+      },
       {
         "category": "Documentary-EN",
         "channel": "BBC Earth Turkiye"
@@ -243,13 +247,13 @@
         "channel": "Cartoon Network (Japan) HD"
       }
     ],
-    "entries": 2934,
-    "filtered": 2886,
+    "entries": 2939,
+    "filtered": 2892,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
-        "channels": 21,
-        "lines": 22
+        "channels": 20,
+        "lines": 21
       },
       "Sports-EN": {
         "channels": 14,
@@ -263,7 +267,7 @@
   },
   "country": {
     "requested": 27,
-    "matched": 18,
+    "matched": 17,
     "missing": [
       {
         "category": "Documentary-EN",
@@ -295,6 +299,10 @@
       },
       {
         "category": "General-EN",
+        "channel": "NBC"
+      },
+      {
+        "category": "General-EN",
         "channel": "CBS"
       },
       {
@@ -302,13 +310,13 @@
         "channel": "CBC"
       }
     ],
-    "entries": 2091,
-    "filtered": 2066,
+    "entries": 2098,
+    "filtered": 2075,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
-        "channels": 25,
-        "lines": 28
+        "channels": 24,
+        "lines": 27
       },
       "Sports-EN": {
         "channels": 17,
@@ -319,8 +327,8 @@
         "lines": 29
       },
       "General-EN": {
-        "channels": 7,
-        "lines": 8
+        "channels": 6,
+        "lines": 6
       }
     },
     "urls": [
@@ -339,8 +347,8 @@
   "english_selection": {
     "minimum_urls": 3,
     "feeds": {
-      "Open TV Atlas sports": 308,
-      "Open TV Atlas kids": 212,
+      "Open TV Atlas sports": 309,
+      "Open TV Atlas kids": 214,
       "Open TV Atlas music": 248
     },
     "excluded": {
@@ -353,7 +361,6 @@
         "BBC Earth US": 1,
         "Animal Planet (United States)": 1,
         "History (United States)": 1,
-        "History Asia": 1,
         "PBS Nature": 1,
         "Discovery Asia Taiwan": 1,
         "Discovery Channel Middle East & Africa": 1,
@@ -465,7 +472,7 @@
         "Tennis Channel 2": 2,
         "The Cowboy Channel Canada": 1,
         "TSN The Ocho": 1,
-        "TVMsport+": 1,
+        "TVMsport+": 2,
         "TVS Bowling Network": 1,
         "TVS Boxing": 1,
         "TVS Classic Sports": 1,
@@ -558,6 +565,7 @@
         "NCM Educational & Kids Channel": 1,
         "Nick Jr Club": 1,
         "Nick Jr.": 1,
+        "Nick Jr. (nickjr.cz)": 1,
         "Nick Jr. (nickjr.de)": 1,
         "Nick Jr. (nickjr.it)": 2,
         "Nick Jr. (nickjr.ro)": 1,
@@ -592,6 +600,7 @@
         "Pop Up": 1,
         "Shin-chan": 1,
         "Skwad Play": 1,
+        "Sky Kids": 1,
         "Smurf TV": 2,
         "SpongeBob SquarePants": 1,
         "Starz Kids & Family": 1,
@@ -610,13 +619,11 @@
       },
       "General-EN": {
         "ABC": 1,
-        "NBC": 1,
         "FOX": 1,
         "BBC One": 1,
         "BBC Two": 1,
         "ITV1": 1,
         "CTV": 1,
-        "CTV (ctv.ca@cftodt)": 1,
         "30A Music": 2,
         "360TuneBox": 1,
         "3ABN Praise Him Music Network": 1,

@@ -83,8 +83,8 @@ http://gslbserv.itv.cmvideo.cn:80/reallive-cctv1/1.m3u8?channel-id=ystenlive&Con
 http://gslbserv.itv.cmvideo.cn:80/reallive-hdcctv1/1.m3u8?channel-id=ystenlive&Contentid=reallive-hdcctv1&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视" source-code="A9Y" source-id="1358",CCTV1
 https://iptv.catvod.com/douyin/cctv1
-#EXTINF:-1 tvg-id="572136" tvg-name="CCTV-14" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="央视" source-code="630" source-id="630",CCTV1
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
+#EXTINF:-1 tvg-id="572136" tvg-name="CCTV-10" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-10.png" group-title="央视" source-code="439" source-id="439",CCTV1
+http://74.91.26.218:82/live/cctv10hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="" group-title="央视" source-code="46" source-id="46",CCTV1
 https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
 #EXTINF:-1  tvg-name="CCTV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV2.png" group-title="央视" source-code="47" source-id="47",CCTV2
@@ -325,8 +325,6 @@ http://120.238.84.45:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 http://121.57.88.206:898/hls/4/index.m3u8
 #EXTINF:-1 group-title="央视" source-code="180" source-id="180",CCTV4
 http://gslbserv.itv.cmvideo.cn:80/8183388942203045169/1.m3u8?channel-id=ystenlive&Contentid=8183388942203045169&livemode=1&stbId=toShengfen&mode=1
-#EXTINF:-1 tvg-name="CCTV4K" tvg-id="CCTV4K" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV4K.png" group-title="央视" source-code="AM0" source-id="1792",CCTV4
-http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8
 #EXTINF:-1  tvg-name="CCTV5" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5.png" group-title="央视" source-code="184" source-id="184",CCTV5
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8
 #EXTINF:-1  tvg-name="CCTV5" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5.png" group-title="央视" source-code="186" source-id="186",CCTV5
@@ -1311,14 +1309,14 @@ http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16
 http://go.bkpcp.top/mg/cctv16
 #EXTINF:-1 group-title="央视" source-code="721" source-id="721",CCTV16
 http://m.061899.xyz/mg/cctv16
-#EXTINF:-1 group-title="央视" source-code="725" source-id="725",CCTV16
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-16-HQ/G_CCTV-16-HQ.m3u8
 #EXTINF:-1 group-title="央视" source-code="723" source-id="723",CCTV16
 http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视" source-code="724" source-id="724",CCTV16
-http://121.57.88.206:898/hls/16/index.m3u8
 #EXTINF:-1 group-title="央视" source-code="AMT" source-id="1821",CCTV16
 https://meilikeai.cn/qeemnvzj
+#EXTINF:-1 group-title="央视" source-code="724" source-id="724",CCTV16
+http://121.57.88.206:898/hls/16/index.m3u8
+#EXTINF:-1 group-title="央视" source-code="725" source-id="725",CCTV16
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-16-HQ/G_CCTV-16-HQ.m3u8
 #EXTINF:-1  tvg-name="CCTV17" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV17.png" group-title="央视" source-code="729" source-id="729",CCTV17
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8
 #EXTINF:-1  tvg-name="CCTV17" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV17.png" group-title="央视" source-code="732" source-id="732",CCTV17
@@ -1615,7 +1613,7 @@ http://116.52.173.24:1234/624878970
 http://116.52.173.154:1234/624878970
 #EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="央视" source-code="AMY" source-id="1826",发现之旅
 http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=202612301002436c34728a4b0a499ca306aa6656af702d&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261230100243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=218.28.233.106&SecurityKey=20261230100243&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ddd879b613d447bac0c780d657dabe74
-#EXTINF:-1 group-title="央视" source-code="AG2" source-id="1578",发现之旅
-http://218.81.0.25:3000/624878970
+#EXTINF:-1 group-title="央视" source-code="AMZ" source-id="1827",发现之旅
+http://58.210.97.102:1234/624878970
 #EXTINF:-1 group-title="央视" source-code="867" source-id="867",发现之旅
 http://mg.cttv.vip/624878970

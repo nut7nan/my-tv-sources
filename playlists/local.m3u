@@ -247,8 +247,8 @@ http://zmgd.zyrnet.com:8888/hls/44/index.m3u8
 http://116.77.33.98:44330/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台" source-code="134" source-id="134",江苏卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
-#EXTINF:-1 group-title="地方台" source-code="AOE" source-id="1878",江苏卫视
-http://218.81.0.25:3000/623899368
+#EXTINF:-1 group-title="地方台" source-code="AZ0" source-id="2260",江苏卫视
+http://58.210.97.102:1234/623899368
 #EXTINF:-1 group-title="地方台" source-code="130" source-id="130",江苏卫视
 http://120.238.84.45:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="131" source-id="131",江苏卫视
@@ -343,8 +343,8 @@ http://m.061899.xyz/mg/dfws
 http://k.061899.xyz/k.php?id=dfws
 #EXTINF:-1 group-title="地方台" source-code="176" source-id="176",东方卫视
 http://ahmaslt.sohu.blog:8000/hls/25/index.m3u8
-#EXTINF:-1 group-title="地方台" source-code="AOH" source-id="1881",东方卫视
-http://218.81.0.25:3000/651632648
+#EXTINF:-1 group-title="地方台" source-code="AZ1" source-id="2261",东方卫视
+http://58.210.97.102:1234/651632648
 #EXTINF:-1 group-title="地方台" source-code="178" source-id="178",东方卫视
 http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="179" source-id="179",东方卫视
@@ -425,8 +425,8 @@ http://zmgd.zyrnet.com:8888/hls/79/index.m3u8
 http://116.77.33.98:44330/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台" source-code="222" source-id="222",北京卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
-#EXTINF:-1 group-title="地方台" source-code="AOJ" source-id="1883",北京卫视
-http://218.81.0.25:3000/630287636
+#EXTINF:-1 group-title="地方台" source-code="AZ2" source-id="2262",北京卫视
+http://58.210.97.102:1234/630287636
 #EXTINF:-1 group-title="地方台" source-code="218" source-id="218",北京卫视
 http://120.238.84.45:9901/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="219" source-id="219",北京卫视
@@ -505,8 +505,8 @@ http://116.77.33.98:44330/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
 http://lxajh.top/tv/hn.php?id=hnws
 #EXTINF:-1 group-title="地方台" source-code="264" source-id="264",河南卫视
 http://xn--z6ut02b.xn--qoqw77q.top/iptv.php?id=hnws
-#EXTINF:-1 group-title="地方台" source-code="AOS" source-id="1892",河南卫视
-http://218.81.0.25:3000/790187291
+#EXTINF:-1 group-title="地方台" source-code="AZ3" source-id="2263",河南卫视
+http://58.210.97.102:1234/790187291
 #EXTINF:-1 group-title="地方台" source-code="265" source-id="265",河南卫视
 http://120.238.84.45:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="266" source-id="266",河南卫视
@@ -593,8 +593,8 @@ http://ahmaslt.sohu.blog:8000/hls/36/index.m3u8
 http://zmgd.zyrnet.com:8888/hls/33/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="315" source-id="315",广东卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
-#EXTINF:-1 group-title="地方台" source-code="AOY" source-id="1898",广东卫视
-http://218.81.0.25:3000/608831231
+#EXTINF:-1 group-title="地方台" source-code="AZ4" source-id="2264",广东卫视
+http://58.210.97.102:1234/608831231
 #EXTINF:-1 group-title="地方台" source-code="309" source-id="309",广东卫视
 http://120.238.84.45:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="310" source-id="310",广东卫视
@@ -1033,8 +1033,8 @@ http://ahmaslt.sohu.blog:8000/hls/48/index.m3u8
 http://zmgd.zyrnet.com:8888/hls/41/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="531" source-id="531",辽宁卫视
 http://116.77.33.98:44330/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="地方台" source-code="APD" source-id="1913",辽宁卫视
-http://218.81.0.25:3000/630291707
+#EXTINF:-1 group-title="地方台" source-code="AZ5" source-id="2265",辽宁卫视
+http://58.210.97.102:1234/630291707
 #EXTINF:-1 group-title="地方台" source-code="532" source-id="532",辽宁卫视
 http://120.238.84.45:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="533" source-id="533",辽宁卫视
@@ -1133,12 +1133,12 @@ http://zmgd.zyrnet.com:8888/hls/55/index.m3u8
 http://116.77.33.98:44330/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台" source-code="580" source-id="580",四川卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
+#EXTINF:-1 group-title="地方台" source-code="ASN" source-id="2031",四川卫视
+http://167.88.62.43:64019/0.ts
 #EXTINF:-1 group-title="地方台" source-code="578" source-id="578",四川卫视
 http://120.238.84.45:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="579" source-id="579",四川卫视
 http://gslbserv.itv.cmvideo.cn:80/8744805262559782299/1.m3u8?channel-id=ystenlive&Contentid=8744805262559782299&livemode=1&stbId=toShengfen&mode=1
-#EXTINF:-1 group-title="地方台" source-code="ASN" source-id="2031",四川卫视
-http://167.88.62.43:64019/0.ts
 #EXTINF:-1 group-title="地方台" source-code="582" source-id="582",四川卫视
 http://222.214.208.34:59901/tsfile/live/0017_1.m3u8
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="" group-title="地方台" source-code="583" source-id="583",四川卫视
@@ -1217,8 +1217,8 @@ http://ahmaslt.sohu.blog:8000/hls/49/index.m3u8
 http://zmgd.zyrnet.com:8888/hls/59/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="621" source-id="621",重庆卫视
 http://116.77.33.98:44330/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="地方台" source-code="APJ" source-id="1919",重庆卫视
-http://218.81.0.25:3000/738910914
+#EXTINF:-1 group-title="地方台" source-code="AZ6" source-id="2266",重庆卫视
+http://58.210.97.102:1234/738910914
 #EXTINF:-1 group-title="地方台" source-code="623" source-id="623",重庆卫视
 http://120.238.84.45:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="624" source-id="624",重庆卫视
@@ -1295,8 +1295,8 @@ http://zmgd.zyrnet.com:8888/hls/40/index.m3u8
 http://116.77.33.98:44330/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台" source-code="666" source-id="666",湖北卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
-#EXTINF:-1 group-title="地方台" source-code="APN" source-id="1923",湖北卫视
-http://218.81.0.25:3000/947472496
+#EXTINF:-1 group-title="地方台" source-code="AZ7" source-id="2267",湖北卫视
+http://58.210.97.102:1234/947472496
 #EXTINF:-1 group-title="地方台" source-code="663" source-id="663",湖北卫视
 http://120.238.84.45:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="664" source-id="664",湖北卫视
@@ -1379,8 +1379,8 @@ http://ahmaslt.sohu.blog:8000/hls/39/index.m3u8
 http://zmgd.zyrnet.com:8888/hls/56/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="702" source-id="702",江西卫视
 http://116.77.33.98:44330/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="地方台" source-code="APQ" source-id="1926",江西卫视
-http://218.81.0.25:3000/783847495
+#EXTINF:-1 group-title="地方台" source-code="AZ8" source-id="2268",江西卫视
+http://58.210.97.102:1234/783847495
 #EXTINF:-1 group-title="地方台" source-code="703" source-id="703",江西卫视
 http://120.238.84.45:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="704" source-id="704",江西卫视
@@ -1479,8 +1479,8 @@ http://k.061899.xyz/k.php?id=dnws
 http://ahmaslt.sohu.blog:8000/hls/24/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="749" source-id="749",东南卫视
 http://zmgd.zyrnet.com:8888/hls/43/index.m3u8
-#EXTINF:-1 group-title="地方台" source-code="APU" source-id="1930",东南卫视
-http://218.81.0.25:3000/849116810
+#EXTINF:-1 group-title="地方台" source-code="AZ9" source-id="2269",东南卫视
+http://58.210.97.102:1234/849116810
 #EXTINF:-1 group-title="地方台" source-code="751" source-id="751",东南卫视
 http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="752" source-id="752",东南卫视
@@ -1563,8 +1563,8 @@ http://k.061899.xyz/k.php?id=hbws
 http://ahmaslt.sohu.blog:8000/hls/40/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="788" source-id="788",河北卫视
 http://zmgd.zyrnet.com:8888/hls/47/index.m3u8
-#EXTINF:-1 group-title="地方台" source-code="AQ0" source-id="1936",河北卫视
-http://218.81.0.25:3000/962042070
+#EXTINF:-1 group-title="地方台" source-code="AZA" source-id="2270",河北卫视
+http://58.210.97.102:1234/962042070
 #EXTINF:-1 group-title="地方台" source-code="789" source-id="789",河北卫视
 http://120.238.84.45:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="790" source-id="790",河北卫视
@@ -1729,8 +1729,8 @@ http://ahmaslt.sohu.blog:8000/hls/50/index.m3u8
 http://zmgd.zyrnet.com:8888/hls/54/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="869" source-id="869",陕西卫视
 http://116.77.33.98:44330/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="地方台" source-code="AQ9" source-id="1945",陕西卫视
-http://218.81.0.25:3000/738910838
+#EXTINF:-1 group-title="地方台" source-code="AZB" source-id="2271",陕西卫视
+http://58.210.97.102:1234/738910838
 #EXTINF:-1 group-title="地方台" source-code="872" source-id="872",陕西卫视
 http://gslbserv.itv.cmvideo.cn:80/7120278140251237664/1.m3u8?channel-id=ystenlive&Contentid=7120278140251237664&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台" source-code="875" source-id="875",陕西卫视
@@ -1981,8 +1981,8 @@ http://ahmaslt.sohu.blog:8000/hls/30/index.m3u8
 http://zmgd.zyrnet.com:8888/hls/61/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="989" source-id="989",吉林卫视
 http://116.77.33.98:44330/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="地方台" source-code="AQM" source-id="1958",吉林卫视
-http://218.81.0.25:3000/947472500
+#EXTINF:-1 group-title="地方台" source-code="AZC" source-id="2272",吉林卫视
+http://58.210.97.102:1234/947472500
 #EXTINF:-1 group-title="地方台" source-code="990" source-id="990",吉林卫视
 http://120.238.84.45:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="991" source-id="991",吉林卫视
@@ -2133,8 +2133,8 @@ http://ahmaslt.sohu.blog:8000/hls/59/index.m3u8
 http://zmgd.zyrnet.com:8888/hls/60/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="A1Z" source-id="1071",海南卫视
 http://123.207.224.130:123/hainan/hainan.php?id=hnws
-#EXTINF:-1 group-title="地方台" source-code="AQQ" source-id="1962",海南卫视
-http://218.81.0.25:3000/947472502
+#EXTINF:-1 group-title="地方台" source-code="AZD" source-id="2273",海南卫视
+http://58.210.97.102:1234/947472502
 #EXTINF:-1 group-title="地方台" source-code="A20" source-id="1072",海南卫视
 http://gslbserv.itv.cmvideo.cn:80/7899627377857656087/1.m3u8?channel-id=ystenlive&Contentid=7899627377857656087&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台" source-code="A23" source-id="1075",海南卫视
@@ -2215,8 +2215,8 @@ http://zmgd.zyrnet.com:8888/hls/57/index.m3u8
 http://hbhyjq.ufyct.com:1088/hls/56/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="A34" source-id="1112",山西卫视
 http://gslbserv.itv.cmvideo.cn:80/4821787565788875765/1.m3u8?channel-id=ystenlive&Contentid=4821787565788875765&livemode=1&stbId=toShengfen&mode=1
-#EXTINF:-1 tvg-name="山西卫视" group-title="地方台" source-code="AYZ" source-id="2259",山西卫视
-https://iptv-search.com/live/fav/FPoXcC6ewRZdAs7SroDsUSizYY0ujR41/111ce6d2
+#EXTINF:-1 tvg-name="山西卫视" group-title="地方台" source-code="AZE" source-id="2274",山西卫视
+https://iptv-search.com/live/fav/JI8GlpbhhhnLCbuWuINBxltU2bRudhkf/a7ab1809
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="" group-title="地方台" source-code="A38" source-id="1116",山西卫视
 http://118.81.195.79:9003/hls/19/index.m3u8
 #EXTINF:-1  tvg-name="内蒙古卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="地方台" source-code="A39" source-id="1117",内蒙古卫视

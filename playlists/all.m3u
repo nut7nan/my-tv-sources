@@ -83,8 +83,8 @@ http://gslbserv.itv.cmvideo.cn:80/reallive-cctv1/1.m3u8?channel-id=ystenlive&Con
 http://gslbserv.itv.cmvideo.cn:80/reallive-hdcctv1/1.m3u8?channel-id=ystenlive&Contentid=reallive-hdcctv1&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="央视" source-code="A9Y" source-id="1358",CCTV1
 https://iptv.catvod.com/douyin/cctv1
-#EXTINF:-1 tvg-id="572136" tvg-name="CCTV-14" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="央视" source-code="630" source-id="630",CCTV1
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
+#EXTINF:-1 tvg-id="572136" tvg-name="CCTV-10" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-10.png" group-title="央视" source-code="439" source-id="439",CCTV1
+http://74.91.26.218:82/live/cctv10hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="" group-title="央视" source-code="46" source-id="46",CCTV1
 https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
 #EXTINF:-1  tvg-name="CCTV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV2.png" group-title="央视" source-code="47" source-id="47",CCTV2
@@ -325,8 +325,6 @@ http://120.238.84.45:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 http://121.57.88.206:898/hls/4/index.m3u8
 #EXTINF:-1 group-title="央视" source-code="180" source-id="180",CCTV4
 http://gslbserv.itv.cmvideo.cn:80/8183388942203045169/1.m3u8?channel-id=ystenlive&Contentid=8183388942203045169&livemode=1&stbId=toShengfen&mode=1
-#EXTINF:-1 tvg-name="CCTV4K" tvg-id="CCTV4K" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV4K.png" group-title="央视" source-code="AM0" source-id="1792",CCTV4
-http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8
 #EXTINF:-1  tvg-name="CCTV5" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5.png" group-title="央视" source-code="184" source-id="184",CCTV5
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8
 #EXTINF:-1  tvg-name="CCTV5" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5.png" group-title="央视" source-code="186" source-id="186",CCTV5
@@ -1311,14 +1309,14 @@ http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16
 http://go.bkpcp.top/mg/cctv16
 #EXTINF:-1 group-title="央视" source-code="721" source-id="721",CCTV16
 http://m.061899.xyz/mg/cctv16
-#EXTINF:-1 group-title="央视" source-code="725" source-id="725",CCTV16
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-16-HQ/G_CCTV-16-HQ.m3u8
 #EXTINF:-1 group-title="央视" source-code="723" source-id="723",CCTV16
 http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视" source-code="724" source-id="724",CCTV16
-http://121.57.88.206:898/hls/16/index.m3u8
 #EXTINF:-1 group-title="央视" source-code="AMT" source-id="1821",CCTV16
 https://meilikeai.cn/qeemnvzj
+#EXTINF:-1 group-title="央视" source-code="724" source-id="724",CCTV16
+http://121.57.88.206:898/hls/16/index.m3u8
+#EXTINF:-1 group-title="央视" source-code="725" source-id="725",CCTV16
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-16-HQ/G_CCTV-16-HQ.m3u8
 #EXTINF:-1  tvg-name="CCTV17" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV17.png" group-title="央视" source-code="729" source-id="729",CCTV17
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8
 #EXTINF:-1  tvg-name="CCTV17" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV17.png" group-title="央视" source-code="732" source-id="732",CCTV17
@@ -1615,8 +1613,8 @@ http://116.52.173.24:1234/624878970
 http://116.52.173.154:1234/624878970
 #EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="央视" source-code="AMY" source-id="1826",发现之旅
 http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=202612301002436c34728a4b0a499ca306aa6656af702d&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261230100243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=218.28.233.106&SecurityKey=20261230100243&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ddd879b613d447bac0c780d657dabe74
-#EXTINF:-1 group-title="央视" source-code="AG2" source-id="1578",发现之旅
-http://218.81.0.25:3000/624878970
+#EXTINF:-1 group-title="央视" source-code="AMZ" source-id="1827",发现之旅
+http://58.210.97.102:1234/624878970
 #EXTINF:-1 group-title="央视" source-code="867" source-id="867",发现之旅
 http://mg.cttv.vip/624878970
 #EXTINF:-1  tvg-name="湖南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="地方台" source-code="1" source-id="1",湖南卫视
@@ -1867,8 +1865,8 @@ http://zmgd.zyrnet.com:8888/hls/44/index.m3u8
 http://116.77.33.98:44330/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台" source-code="134" source-id="134",江苏卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
-#EXTINF:-1 group-title="地方台" source-code="AOE" source-id="1878",江苏卫视
-http://218.81.0.25:3000/623899368
+#EXTINF:-1 group-title="地方台" source-code="AZ0" source-id="2260",江苏卫视
+http://58.210.97.102:1234/623899368
 #EXTINF:-1 group-title="地方台" source-code="130" source-id="130",江苏卫视
 http://120.238.84.45:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="131" source-id="131",江苏卫视
@@ -1963,8 +1961,8 @@ http://m.061899.xyz/mg/dfws
 http://k.061899.xyz/k.php?id=dfws
 #EXTINF:-1 group-title="地方台" source-code="176" source-id="176",东方卫视
 http://ahmaslt.sohu.blog:8000/hls/25/index.m3u8
-#EXTINF:-1 group-title="地方台" source-code="AOH" source-id="1881",东方卫视
-http://218.81.0.25:3000/651632648
+#EXTINF:-1 group-title="地方台" source-code="AZ1" source-id="2261",东方卫视
+http://58.210.97.102:1234/651632648
 #EXTINF:-1 group-title="地方台" source-code="178" source-id="178",东方卫视
 http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="179" source-id="179",东方卫视
@@ -2045,8 +2043,8 @@ http://zmgd.zyrnet.com:8888/hls/79/index.m3u8
 http://116.77.33.98:44330/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台" source-code="222" source-id="222",北京卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
-#EXTINF:-1 group-title="地方台" source-code="AOJ" source-id="1883",北京卫视
-http://218.81.0.25:3000/630287636
+#EXTINF:-1 group-title="地方台" source-code="AZ2" source-id="2262",北京卫视
+http://58.210.97.102:1234/630287636
 #EXTINF:-1 group-title="地方台" source-code="218" source-id="218",北京卫视
 http://120.238.84.45:9901/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="219" source-id="219",北京卫视
@@ -2125,8 +2123,8 @@ http://116.77.33.98:44330/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
 http://lxajh.top/tv/hn.php?id=hnws
 #EXTINF:-1 group-title="地方台" source-code="264" source-id="264",河南卫视
 http://xn--z6ut02b.xn--qoqw77q.top/iptv.php?id=hnws
-#EXTINF:-1 group-title="地方台" source-code="AOS" source-id="1892",河南卫视
-http://218.81.0.25:3000/790187291
+#EXTINF:-1 group-title="地方台" source-code="AZ3" source-id="2263",河南卫视
+http://58.210.97.102:1234/790187291
 #EXTINF:-1 group-title="地方台" source-code="265" source-id="265",河南卫视
 http://120.238.84.45:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="266" source-id="266",河南卫视
@@ -2213,8 +2211,8 @@ http://ahmaslt.sohu.blog:8000/hls/36/index.m3u8
 http://zmgd.zyrnet.com:8888/hls/33/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="315" source-id="315",广东卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
-#EXTINF:-1 group-title="地方台" source-code="AOY" source-id="1898",广东卫视
-http://218.81.0.25:3000/608831231
+#EXTINF:-1 group-title="地方台" source-code="AZ4" source-id="2264",广东卫视
+http://58.210.97.102:1234/608831231
 #EXTINF:-1 group-title="地方台" source-code="309" source-id="309",广东卫视
 http://120.238.84.45:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="310" source-id="310",广东卫视
@@ -2653,8 +2651,8 @@ http://ahmaslt.sohu.blog:8000/hls/48/index.m3u8
 http://zmgd.zyrnet.com:8888/hls/41/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="531" source-id="531",辽宁卫视
 http://116.77.33.98:44330/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="地方台" source-code="APD" source-id="1913",辽宁卫视
-http://218.81.0.25:3000/630291707
+#EXTINF:-1 group-title="地方台" source-code="AZ5" source-id="2265",辽宁卫视
+http://58.210.97.102:1234/630291707
 #EXTINF:-1 group-title="地方台" source-code="532" source-id="532",辽宁卫视
 http://120.238.84.45:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="533" source-id="533",辽宁卫视
@@ -2753,12 +2751,12 @@ http://zmgd.zyrnet.com:8888/hls/55/index.m3u8
 http://116.77.33.98:44330/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台" source-code="580" source-id="580",四川卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
+#EXTINF:-1 group-title="地方台" source-code="ASN" source-id="2031",四川卫视
+http://167.88.62.43:64019/0.ts
 #EXTINF:-1 group-title="地方台" source-code="578" source-id="578",四川卫视
 http://120.238.84.45:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="579" source-id="579",四川卫视
 http://gslbserv.itv.cmvideo.cn:80/8744805262559782299/1.m3u8?channel-id=ystenlive&Contentid=8744805262559782299&livemode=1&stbId=toShengfen&mode=1
-#EXTINF:-1 group-title="地方台" source-code="ASN" source-id="2031",四川卫视
-http://167.88.62.43:64019/0.ts
 #EXTINF:-1 group-title="地方台" source-code="582" source-id="582",四川卫视
 http://222.214.208.34:59901/tsfile/live/0017_1.m3u8
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="" group-title="地方台" source-code="583" source-id="583",四川卫视
@@ -2837,8 +2835,8 @@ http://ahmaslt.sohu.blog:8000/hls/49/index.m3u8
 http://zmgd.zyrnet.com:8888/hls/59/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="621" source-id="621",重庆卫视
 http://116.77.33.98:44330/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="地方台" source-code="APJ" source-id="1919",重庆卫视
-http://218.81.0.25:3000/738910914
+#EXTINF:-1 group-title="地方台" source-code="AZ6" source-id="2266",重庆卫视
+http://58.210.97.102:1234/738910914
 #EXTINF:-1 group-title="地方台" source-code="623" source-id="623",重庆卫视
 http://120.238.84.45:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="624" source-id="624",重庆卫视
@@ -2915,8 +2913,8 @@ http://zmgd.zyrnet.com:8888/hls/40/index.m3u8
 http://116.77.33.98:44330/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="地方台" source-code="666" source-id="666",湖北卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
-#EXTINF:-1 group-title="地方台" source-code="APN" source-id="1923",湖北卫视
-http://218.81.0.25:3000/947472496
+#EXTINF:-1 group-title="地方台" source-code="AZ7" source-id="2267",湖北卫视
+http://58.210.97.102:1234/947472496
 #EXTINF:-1 group-title="地方台" source-code="663" source-id="663",湖北卫视
 http://120.238.84.45:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="664" source-id="664",湖北卫视
@@ -2999,8 +2997,8 @@ http://ahmaslt.sohu.blog:8000/hls/39/index.m3u8
 http://zmgd.zyrnet.com:8888/hls/56/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="702" source-id="702",江西卫视
 http://116.77.33.98:44330/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="地方台" source-code="APQ" source-id="1926",江西卫视
-http://218.81.0.25:3000/783847495
+#EXTINF:-1 group-title="地方台" source-code="AZ8" source-id="2268",江西卫视
+http://58.210.97.102:1234/783847495
 #EXTINF:-1 group-title="地方台" source-code="703" source-id="703",江西卫视
 http://120.238.84.45:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="704" source-id="704",江西卫视
@@ -3099,8 +3097,8 @@ http://k.061899.xyz/k.php?id=dnws
 http://ahmaslt.sohu.blog:8000/hls/24/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="749" source-id="749",东南卫视
 http://zmgd.zyrnet.com:8888/hls/43/index.m3u8
-#EXTINF:-1 group-title="地方台" source-code="APU" source-id="1930",东南卫视
-http://218.81.0.25:3000/849116810
+#EXTINF:-1 group-title="地方台" source-code="AZ9" source-id="2269",东南卫视
+http://58.210.97.102:1234/849116810
 #EXTINF:-1 group-title="地方台" source-code="751" source-id="751",东南卫视
 http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="752" source-id="752",东南卫视
@@ -3183,8 +3181,8 @@ http://k.061899.xyz/k.php?id=hbws
 http://ahmaslt.sohu.blog:8000/hls/40/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="788" source-id="788",河北卫视
 http://zmgd.zyrnet.com:8888/hls/47/index.m3u8
-#EXTINF:-1 group-title="地方台" source-code="AQ0" source-id="1936",河北卫视
-http://218.81.0.25:3000/962042070
+#EXTINF:-1 group-title="地方台" source-code="AZA" source-id="2270",河北卫视
+http://58.210.97.102:1234/962042070
 #EXTINF:-1 group-title="地方台" source-code="789" source-id="789",河北卫视
 http://120.238.84.45:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="790" source-id="790",河北卫视
@@ -3349,8 +3347,8 @@ http://ahmaslt.sohu.blog:8000/hls/50/index.m3u8
 http://zmgd.zyrnet.com:8888/hls/54/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="869" source-id="869",陕西卫视
 http://116.77.33.98:44330/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="地方台" source-code="AQ9" source-id="1945",陕西卫视
-http://218.81.0.25:3000/738910838
+#EXTINF:-1 group-title="地方台" source-code="AZB" source-id="2271",陕西卫视
+http://58.210.97.102:1234/738910838
 #EXTINF:-1 group-title="地方台" source-code="872" source-id="872",陕西卫视
 http://gslbserv.itv.cmvideo.cn:80/7120278140251237664/1.m3u8?channel-id=ystenlive&Contentid=7120278140251237664&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台" source-code="875" source-id="875",陕西卫视
@@ -3601,8 +3599,8 @@ http://ahmaslt.sohu.blog:8000/hls/30/index.m3u8
 http://zmgd.zyrnet.com:8888/hls/61/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="989" source-id="989",吉林卫视
 http://116.77.33.98:44330/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="地方台" source-code="AQM" source-id="1958",吉林卫视
-http://218.81.0.25:3000/947472500
+#EXTINF:-1 group-title="地方台" source-code="AZC" source-id="2272",吉林卫视
+http://58.210.97.102:1234/947472500
 #EXTINF:-1 group-title="地方台" source-code="990" source-id="990",吉林卫视
 http://120.238.84.45:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" source-code="991" source-id="991",吉林卫视
@@ -3753,8 +3751,8 @@ http://ahmaslt.sohu.blog:8000/hls/59/index.m3u8
 http://zmgd.zyrnet.com:8888/hls/60/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="A1Z" source-id="1071",海南卫视
 http://123.207.224.130:123/hainan/hainan.php?id=hnws
-#EXTINF:-1 group-title="地方台" source-code="AQQ" source-id="1962",海南卫视
-http://218.81.0.25:3000/947472502
+#EXTINF:-1 group-title="地方台" source-code="AZD" source-id="2273",海南卫视
+http://58.210.97.102:1234/947472502
 #EXTINF:-1 group-title="地方台" source-code="A20" source-id="1072",海南卫视
 http://gslbserv.itv.cmvideo.cn:80/7899627377857656087/1.m3u8?channel-id=ystenlive&Contentid=7899627377857656087&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="地方台" source-code="A23" source-id="1075",海南卫视
@@ -3835,8 +3833,8 @@ http://zmgd.zyrnet.com:8888/hls/57/index.m3u8
 http://hbhyjq.ufyct.com:1088/hls/56/index.m3u8
 #EXTINF:-1 group-title="地方台" source-code="A34" source-id="1112",山西卫视
 http://gslbserv.itv.cmvideo.cn:80/4821787565788875765/1.m3u8?channel-id=ystenlive&Contentid=4821787565788875765&livemode=1&stbId=toShengfen&mode=1
-#EXTINF:-1 tvg-name="山西卫视" group-title="地方台" source-code="AYZ" source-id="2259",山西卫视
-https://iptv-search.com/live/fav/FPoXcC6ewRZdAs7SroDsUSizYY0ujR41/111ce6d2
+#EXTINF:-1 tvg-name="山西卫视" group-title="地方台" source-code="AZE" source-id="2274",山西卫视
+https://iptv-search.com/live/fav/JI8GlpbhhhnLCbuWuINBxltU2bRudhkf/a7ab1809
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="" group-title="地方台" source-code="A38" source-id="1116",山西卫视
 http://118.81.195.79:9003/hls/19/index.m3u8
 #EXTINF:-1  tvg-name="内蒙古卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="地方台" source-code="A39" source-id="1117",内蒙古卫视
@@ -4401,8 +4399,8 @@ http://m.061899.xyz/mg/dzdy
 http://go.bkpcp.top/mg/dzdy
 #EXTINF:-1 group-title="其他" source-code="23" source-id="23",CHC动作电影
 http://k.061899.xyz/k.php?id=dzdy
-#EXTINF:-1 group-title="其他" source-code="A6T" source-id="1245",CHC动作电影
-http://218.81.0.25:3000/644368714
+#EXTINF:-1 group-title="其他" source-code="AQ2" source-id="1938",CHC动作电影
+http://58.210.97.102:1234/644368714
 #EXTINF:-1 group-title="其他" source-code="849" source-id="849",CHC动作电影
 https://my5353.com/chc1
 #EXTINF:-1  tvg-name="CHC家庭影院" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="其他" source-code="26" source-id="26",CHC家庭影院
@@ -4453,8 +4451,8 @@ http://go.bkpcp.top/mg/jtyy
 http://k.061899.xyz/k.php?id=jtyy
 #EXTINF:-1 group-title="其他" source-code="49" source-id="49",CHC家庭影院
 http://120.238.84.45:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="其他" source-code="A71" source-id="1253",CHC家庭影院
-http://218.81.0.25:3000/644368373
+#EXTINF:-1 group-title="其他" source-code="AQ3" source-id="1939",CHC家庭影院
+http://58.210.97.102:1234/644368373
 #EXTINF:-1 group-title="其他" source-code="850" source-id="850",CHC家庭影院
 https://my5353.com/chc2
 #EXTINF:-1  tvg-name="CHC影迷电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png" group-title="其他" source-code="53" source-id="53",CHC影迷电影
@@ -4507,8 +4505,8 @@ http://k.061899.xyz/k.php?id=ymdy
 http://101.43.82.170:1234/952383261
 #EXTINF:-1 group-title="其他" source-code="76" source-id="76",CHC影迷电影
 http://112.27.5.218:9901/tsfile/live/faacts/1038_1.m3u8
-#EXTINF:-1 group-title="其他" source-code="A79" source-id="1261",CHC影迷电影
-http://218.81.0.25:3000/952383261
+#EXTINF:-1 group-title="其他" source-code="AQ4" source-id="1940",CHC影迷电影
+http://58.210.97.102:1234/952383261
 #EXTINF:-1 group-title="其他" source-code="851" source-id="851",CHC影迷电影
 https://my5353.com/chc3
 #EXTINF:-1 group-title="其他" source-code="67" source-id="67",CHC影迷电影
@@ -4945,8 +4943,8 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIAJIA/G_JIAJIA.m3u8
 http://k.061899.xyz/k.php?id=jjkt
 #EXTINF:-1 group-title="其他" source-code="290" source-id="290",嘉佳卡通
 http://zmgd.zyrnet.com:8888/hls/74/index.m3u8
-#EXTINF:-1 group-title="其他" source-code="A8D" source-id="1301",嘉佳卡通
-http://218.81.0.25:3000/614952364
+#EXTINF:-1 group-title="其他" source-code="AQ5" source-id="1941",嘉佳卡通
+http://58.210.97.102:1234/614952364
 #EXTINF:-1 group-title="其他" source-code="292" source-id="292",嘉佳卡通
 https://tv.ygo233.top/relay/gdtv-66.m3u8
 #EXTINF:-1 group-title="其他" source-code="294" source-id="294",广东少儿
@@ -4977,8 +4975,8 @@ http://ali-xwl.cztv.com/live/channel121080Plxw.m3u8
 https://ali-xwl.cztv.com/live/channel121080Pnew.m3u8
 #EXTINF:-1 group-title="其他" source-code="313" source-id="313",浙江之江纪录
 https://ali-xwl.cztv.com/live/channel12720Pnew.m3u8
-#EXTINF:-1 tvg-name="浙江之江纪录" group-title="其他" source-code="AOJ" source-id="1883",浙江之江纪录
-https://iptv-search.com/live/fav/FPoXcC6ewRZdAs7SroDsUSizYY0ujR41/f159d430
+#EXTINF:-1 tvg-name="浙江之江纪录" group-title="其他" source-code="AQ6" source-id="1942",浙江之江纪录
+https://iptv-search.com/live/fav/JI8GlpbhhhnLCbuWuINBxltU2bRudhkf/54643b43
 #EXTINF:-1  tvg-name="CETV1" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV1.png" group-title="其他" source-code="316" source-id="316",CETV1
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225652/index.m3u8
 #EXTINF:-1  tvg-name="CETV1" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV1.png" group-title="其他" source-code="AIN" source-id="1671",CETV1
@@ -5025,8 +5023,8 @@ http://k.061899.xyz/k.php?id=cetv1
 http://ahmaslt.sohu.blog:8000/hls/19/index.m3u8
 #EXTINF:-1 group-title="其他" source-code="338" source-id="338",CETV1
 http://zmgd.zyrnet.com:8888/hls/16/index.m3u8
-#EXTINF:-1 group-title="其他" source-code="A8L" source-id="1309",CETV1
-http://218.81.0.25:3000/923287154
+#EXTINF:-1 group-title="其他" source-code="AQ7" source-id="1943",CETV1
+http://58.210.97.102:1234/923287154
 #EXTINF:-1 group-title="其他" source-code="331" source-id="331",CETV1
 http://mg.cttv.vip/923287154
 #EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="" group-title="其他" source-code="341" source-id="341",CETV1
@@ -5081,8 +5079,8 @@ http://k.061899.xyz/k.php?id=cetv2
 http://ahmaslt.sohu.blog:8000/hls/21/index.m3u8
 #EXTINF:-1 group-title="其他" source-code="361" source-id="361",CETV2
 http://zmgd.zyrnet.com:8888/hls/49/index.m3u8
-#EXTINF:-1 group-title="其他" source-code="A8P" source-id="1313",CETV2
-http://218.81.0.25:3000/923287211
+#EXTINF:-1 group-title="其他" source-code="AQ8" source-id="1944",CETV2
+http://58.210.97.102:1234/923287211
 #EXTINF:-1 group-title="其他" source-code="350" source-id="350",CETV2
 http://mg.cttv.vip/923287211
 #EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="" group-title="其他" source-code="363" source-id="363",CETV2
@@ -5141,8 +5139,8 @@ http://k.061899.xyz/k.php?id=cetv4
 http://ahmaslt.sohu.blog:8000/hls/22/index.m3u8
 #EXTINF:-1 group-title="其他" source-code="388" source-id="388",CETV4
 http://zmgd.zyrnet.com:8888/hls/70/index.m3u8
-#EXTINF:-1 group-title="其他" source-code="A8U" source-id="1318",CETV4
-http://218.81.0.25:3000/923287339
+#EXTINF:-1 group-title="其他" source-code="AQ9" source-id="1945",CETV4
+http://58.210.97.102:1234/923287339
 #EXTINF:-1 group-title="其他" source-code="377" source-id="377",CETV4
 http://mg.cttv.vip/923287339
 #EXTINF:-1 group-title="其他" source-code="390" source-id="390",山东教育卫视
@@ -5207,16 +5205,16 @@ http://ahmaslt.sohu.blog:8000/hls/20/index.m3u8
 http://116.77.33.98:44330/tsfile/live/1003_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="其他" source-code="422" source-id="422",CGTN
 https://0472.org/hls/cgtn.m3u8
-#EXTINF:-1 group-title="其他" source-code="A93" source-id="1327",CGTN
-http://218.81.0.25:3000/609017205
+#EXTINF:-1 group-title="其他" source-code="AQA" source-id="1946",CGTN
+http://58.210.97.102:1234/609017205
 #EXTINF:-1 group-title="其他" source-code="427" source-id="427",CGTN
 http://mg.cttv.vip/609017205
 #EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" group-title="其他" source-code="428" source-id="428",CGTN
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 #EXTINF:-1 group-title="其他" source-code="429" source-id="429",上海新闻综合
 http://k.061899.xyz/k.php?id=shxw
-#EXTINF:-1 group-title="其他" source-code="A94" source-id="1328",上海新闻综合
-http://218.81.0.25:3000/651632657
+#EXTINF:-1 group-title="其他" source-code="AQB" source-id="1947",上海新闻综合
+http://58.210.97.102:1234/651632657
 #EXTINF:-1  tvg-name="广东新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E6%96%B0%E9%97%BB.png" group-title="其他" source-code="A95" source-id="1329",广东新闻
 https://satellitepull.cnr.cn/live/wxgdxwgb/playlist.m3u8
 #EXTINF:-1  tvg-name="广东新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E6%96%B0%E9%97%BB.png" group-title="其他" source-code="432" source-id="432",广东新闻
@@ -5273,8 +5271,8 @@ http://123.160.234.160:85/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 http://103.38.82.178:5006/hntv-149
 #EXTINF:-1 group-title="其他" source-code="461" source-id="461",河南新闻
 http://123.160.172.52:85/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河南新闻" group-title="其他" source-code="AON" source-id="1887",河南新闻
-https://iptv-search.com/live/fav/FPoXcC6ewRZdAs7SroDsUSizYY0ujR41/c7193ef2
+#EXTINF:-1 tvg-name="河南新闻" group-title="其他" source-code="AQC" source-id="1948",河南新闻
+https://iptv-search.com/live/fav/JI8GlpbhhhnLCbuWuINBxltU2bRudhkf/95375544
 #EXTINF:-1 group-title="其他" source-code="463" source-id="463",浙江新闻频道
 http://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
 #EXTINF:-1 group-title="其他" source-code="464" source-id="464",浙江新闻频道
@@ -5319,8 +5317,8 @@ http://121.199.48.54/live1/jsbv2b.m3u8?id=fjxw&usign=DVkpErjiqrvdBiW8-R4r0w
 http://121.199.48.54/live1/jsbv1.m3u8?id=fjxw&usign=DVkpErjiqrvdBiW8-R4r0w
 #EXTINF:-1  tvg-name="福建新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" group-title="其他" source-code="APR" source-id="1927",福建新闻
 http://121.199.48.54/live1/fjtv.m3u8?id=fjxw&usign=DVkpErjiqrvdBiW8-R4r0w
-#EXTINF:-1 tvg-name="福建新闻" group-title="其他" source-code="AOR" source-id="1891",福建新闻
-https://iptv-search.com/live/fav/FPoXcC6ewRZdAs7SroDsUSizYY0ujR41/9147327b
+#EXTINF:-1 tvg-name="福建新闻" group-title="其他" source-code="AQD" source-id="1949",福建新闻
+https://iptv-search.com/live/fav/JI8GlpbhhhnLCbuWuINBxltU2bRudhkf/e9d3cae8
 #EXTINF:-1  tvg-name="河南梨园" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8D%97%E6%A2%A8%E5%9B%AD.png" group-title="其他" source-code="485" source-id="485",河南梨园
 http://1.94.31.214/php/hntv.php?id=hnly
 #EXTINF:-1 group-title="其他" source-code="486" source-id="486",河南梨园
@@ -5331,8 +5329,8 @@ http://42.225.117.174:11199/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid
 http://103.38.82.178:5006/hntv-154
 #EXTINF:-1 group-title="其他" source-code="490" source-id="490",河南梨园
 http://123.160.172.52:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河南梨园" group-title="其他" source-code="AOS" source-id="1892",河南梨园
-https://iptv-search.com/live/fav/FPoXcC6ewRZdAs7SroDsUSizYY0ujR41/39700dcd
+#EXTINF:-1 tvg-name="河南梨园" group-title="其他" source-code="AQE" source-id="1950",河南梨园
+https://iptv-search.com/live/fav/JI8GlpbhhhnLCbuWuINBxltU2bRudhkf/4e0de657
 #EXTINF:-1 group-title="其他" source-code="492" source-id="492",岭南戏曲
 http://120.238.84.45:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="其他" source-code="493" source-id="493",岭南戏曲
@@ -5341,14 +5339,14 @@ http://183.239.108.37:1698/hls/75/index.m3u8
 https://tv.ygo233.top/relay/gdtv-15.m3u8
 #EXTINF:-1 group-title="其他" source-code="496" source-id="496",岭南戏曲
 http://38.75.136.137:98/gslb/dsdqpub/gdlnxq.m3u8?auth=testpub
-#EXTINF:-1 group-title="其他" source-code="A9J" source-id="1343",快乐垂钓
-http://218.81.0.25:3000/961930263
+#EXTINF:-1 group-title="其他" source-code="AQF" source-id="1951",快乐垂钓
+http://58.210.97.102:1234/961930263
 #EXTINF:-1 group-title="其他" source-code="498" source-id="498",快乐垂钓
 http://114.240.228.159:7788/961930263
 #EXTINF:-1 group-title="其他" source-code="499" source-id="499",快乐垂钓
 http://mg.cttv.vip/961930263
-#EXTINF:-1 group-title="其他" source-code="A9K" source-id="1344",四海钓鱼
-http://218.81.0.25:3000/637444975
+#EXTINF:-1 group-title="其他" source-code="AQG" source-id="1952",四海钓鱼
+http://58.210.97.102:1234/637444975
 #EXTINF:-1 group-title="其他" source-code="501" source-id="501",四海钓鱼
 http://114.240.228.159:7788/637444975
 #EXTINF:-1 group-title="其他" source-code="502" source-id="502",四海钓鱼
@@ -5357,14 +5355,14 @@ http://mg.cttv.vip/637444975
 http://103.38.82.178:5006/hntv-194
 #EXTINF:-1 group-title="其他" source-code="504" source-id="504",国学频道
 http://123.12.8.224:85/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="国学频道" group-title="其他" source-code="AOT" source-id="1893",国学频道
-https://iptv-search.com/live/fav/FPoXcC6ewRZdAs7SroDsUSizYY0ujR41/93c348be
+#EXTINF:-1 tvg-name="国学频道" group-title="其他" source-code="AQH" source-id="1953",国学频道
+https://iptv-search.com/live/fav/JI8GlpbhhhnLCbuWuINBxltU2bRudhkf/873f1948
 #EXTINF:-1 group-title="其他" source-code="506" source-id="506",中国天气
 http://221.7.49.226:50085/tsfile/live/0018_8.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="其他" source-code="507" source-id="507",中国天气
 http://124.165.34.10:8082/rtp/226.0.2.103:8736
-#EXTINF:-1 group-title="其他" source-code="A9M" source-id="1346",中国天气
-http://218.81.0.25:3000/959986621
+#EXTINF:-1 group-title="其他" source-code="AQI" source-id="1954",中国天气
+http://58.210.97.102:1234/959986621
 #EXTINF:-1  tvg-name="广东珠江" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" group-title="其他" source-code="AJC" source-id="1696",广东珠江
 http://cdn5.163189.xyz/163189/gdzj
 #EXTINF:-1  tvg-name="广东珠江" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" group-title="其他" source-code="509" source-id="509",广东珠江
@@ -5437,10 +5435,10 @@ http://42.225.117.174:11199/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid
 http://103.38.82.178:5006/hntv-146
 #EXTINF:-1 group-title="其他" source-code="546" source-id="546",河南民生
 http://123.160.172.52:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河南民生" group-title="其他" source-code="AOX" source-id="1897",河南民生
-https://iptv-search.com/live/fav/FPoXcC6ewRZdAs7SroDsUSizYY0ujR41/854cd8eb
-#EXTINF:-1 tvg-name="河南民生" tvg-logo="https://live.fanmingming.cn/tv/河南民生.png" group-title="其他" source-code="AOY" source-id="1898",河南民生
-https://iptv-search.com/live/fav/FPoXcC6ewRZdAs7SroDsUSizYY0ujR41/00fb20fe
+#EXTINF:-1 tvg-name="河南民生" tvg-logo="https://live.fanmingming.cn/tv/河南民生.png" group-title="其他" source-code="AQJ" source-id="1955",河南民生
+https://iptv-search.com/live/fav/JI8GlpbhhhnLCbuWuINBxltU2bRudhkf/00fb20fe
+#EXTINF:-1 tvg-name="河南民生" group-title="其他" source-code="AQK" source-id="1956",河南民生
+https://iptv-search.com/live/fav/JI8GlpbhhhnLCbuWuINBxltU2bRudhkf/501a3d71
 #EXTINF:-1  tvg-name="河南都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8D%97%E9%83%BD%E5%B8%82.png" group-title="其他" source-code="550" source-id="550",河南都市
 http://39.165.39.49:85/tsfile/live/1106_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1  tvg-name="河南都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8D%97%E9%83%BD%E5%B8%82.png" group-title="其他" source-code="551" source-id="551",河南都市
@@ -5461,10 +5459,10 @@ http://123.160.234.160:85/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 http://42.225.117.174:11199/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="其他" source-code="561" source-id="561",河南都市
 http://123.160.172.52:85/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河南都市" group-title="其他" source-code="AP1" source-id="1901",河南都市
-https://iptv-search.com/live/fav/FPoXcC6ewRZdAs7SroDsUSizYY0ujR41/5975d99c
-#EXTINF:-1 tvg-name="河南都市" tvg-logo="https://live.fanmingming.cn/tv/河南都市.png" group-title="其他" source-code="AP2" source-id="1902",河南都市
-https://iptv-search.com/live/fav/FPoXcC6ewRZdAs7SroDsUSizYY0ujR41/903b0ef0
+#EXTINF:-1 tvg-name="河南都市" tvg-logo="https://live.fanmingming.cn/tv/河南都市.png" group-title="其他" source-code="AQL" source-id="1957",河南都市
+https://iptv-search.com/live/fav/JI8GlpbhhhnLCbuWuINBxltU2bRudhkf/903b0ef0
+#EXTINF:-1 tvg-name="河南都市" group-title="其他" source-code="AQM" source-id="1958",河南都市
+https://iptv-search.com/live/fav/JI8GlpbhhhnLCbuWuINBxltU2bRudhkf/055f8d10
 #EXTINF:-1  tvg-name="湖北经视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8C%97%E7%BB%8F%E8%A7%86.png" group-title="其他" source-code="AJJ" source-id="1703",湖北经视
 http://38.75.136.137:82/live2/hbtv.m3u8?id=hbjs&usign=4BWxuh9_gg-smcul3IYEag@@Referer=https://m.hbtv.com.cn/@@
 #EXTINF:-1  tvg-name="湖北经视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8C%97%E7%BB%8F%E8%A7%86.png" group-title="其他" source-code="563" source-id="563",湖北经视
@@ -5545,8 +5543,8 @@ http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv2&usign=DVkpErjiqrvdBiW8-R4r0w
 http://121.199.48.54/live1/zjtv.m3u8?id=zjtv2&usign=DVkpErjiqrvdBiW8-R4r0w
 #EXTINF:-1  tvg-name="浙江钱江" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E9%92%B1%E6%B1%9F.png" group-title="其他" source-code="APY" source-id="1934",浙江钱江
 http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv2&usign=DVkpErjiqrvdBiW8-R4r0w
-#EXTINF:-1 tvg-name="浙江钱江" group-title="其他" source-code="AP8" source-id="1908",浙江钱江
-https://iptv-search.com/live/fav/FPoXcC6ewRZdAs7SroDsUSizYY0ujR41/166a2ba0
+#EXTINF:-1 tvg-name="浙江钱江" group-title="其他" source-code="AQN" source-id="1959",浙江钱江
+https://iptv-search.com/live/fav/JI8GlpbhhhnLCbuWuINBxltU2bRudhkf/fb8a0d63
 #EXTINF:-1  tvg-name="浙江民生休闲" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E6%B0%91%E7%94%9F%E4%BC%91%E9%97%B2.png" group-title="其他" source-code="A5G" source-id="1196",浙江民生休闲
 http://8.138.7.223/so/tool/live/20261103204729_00005.m3u8
 #EXTINF:-1  tvg-name="浙江民生休闲" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E6%B0%91%E7%94%9F%E4%BC%91%E9%97%B2.png" group-title="其他" source-code="613" source-id="613",浙江民生休闲
@@ -5585,10 +5583,10 @@ http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv6&usign=DVkpErjiqrvdBiW8-R4r0w
 http://121.199.48.54/live1/zjtv.m3u8?id=zjtv6&usign=DVkpErjiqrvdBiW8-R4r0w
 #EXTINF:-1  tvg-name="浙江民生休闲" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E6%B0%91%E7%94%9F%E4%BC%91%E9%97%B2.png" group-title="其他" source-code="AQ1" source-id="1937",浙江民生休闲
 http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv6&usign=DVkpErjiqrvdBiW8-R4r0w
-#EXTINF:-1 tvg-name="浙江民生休闲" group-title="其他" source-code="APC" source-id="1912",浙江民生休闲
-https://iptv-search.com/live/fav/FPoXcC6ewRZdAs7SroDsUSizYY0ujR41/a7cd7f26
-#EXTINF:-1 tvg-name="浙江民生休闲" group-title="其他" source-code="APD" source-id="1913",浙江民生休闲
-https://iptv-search.com/live/fav/FPoXcC6ewRZdAs7SroDsUSizYY0ujR41/4755094b
+#EXTINF:-1 tvg-name="浙江民生休闲" group-title="其他" source-code="AQO" source-id="1960",浙江民生休闲
+https://iptv-search.com/live/fav/JI8GlpbhhhnLCbuWuINBxltU2bRudhkf/5008f783
+#EXTINF:-1 tvg-name="浙江民生休闲" group-title="其他" source-code="AQP" source-id="1961",浙江民生休闲
+https://iptv-search.com/live/fav/JI8GlpbhhhnLCbuWuINBxltU2bRudhkf/536bfb0b
 #EXTINF:-1 group-title="其他" source-code="627" source-id="627",江苏城市
 http://106.52.119.159:1234/626064714
 #EXTINF:-1 group-title="其他" source-code="AH7" source-id="1619",江苏城市
