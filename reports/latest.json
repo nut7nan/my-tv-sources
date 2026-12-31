@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-31T00:04:44.337618+00:00",
+  "time": "2026-12-31T01:47:03.938340+00:00",
   "status": "published",
   "policy": "selected-english-and-country-channels",
   "sources": [
     {
       "source": "CCSH/IPTV / live.m3u",
       "scope": "channel-list",
-      "entries": 4883,
-      "added": 1594,
+      "entries": 4874,
+      "added": 1591,
       "duplicates": 21,
-      "invalid": 29,
-      "filtered": 3268
+      "invalid": 32,
+      "filtered": 3262
     },
     {
       "source": "User IPv4 supplement / supplemental.m3u",
@@ -51,20 +51,20 @@
     {
       "source": "bang359/dsj / dsjcs.txt",
       "scope": "channel-list",
-      "entries": 1228,
-      "added": 296,
+      "entries": 1221,
+      "added": 293,
       "duplicates": 69,
-      "invalid": 3,
-      "filtered": 863
+      "invalid": 10,
+      "filtered": 859
     },
     {
       "source": "bang359/dsj / dsjcs1.txt",
       "scope": "channel-list",
-      "entries": 1296,
-      "added": 37,
-      "duplicates": 350,
-      "invalid": 8,
-      "filtered": 909
+      "entries": 1272,
+      "added": 27,
+      "duplicates": 345,
+      "invalid": 32,
+      "filtered": 900
     },
     {
       "source": "bang359/dsj / iphone.txt",
@@ -78,20 +78,20 @@
     {
       "source": "bang359/dsj / ku9.txt",
       "scope": "channel-list",
-      "entries": 712,
-      "added": 134,
-      "duplicates": 1,
-      "invalid": 115,
-      "filtered": 577
+      "entries": 54,
+      "added": 1,
+      "duplicates": 0,
+      "invalid": 773,
+      "filtered": 53
     },
     {
       "source": "bang359/dsj / yc.txt",
       "scope": "channel-list",
-      "entries": 643,
+      "entries": 634,
       "added": 54,
-      "duplicates": 79,
-      "invalid": 2,
-      "filtered": 510
+      "duplicates": 76,
+      "invalid": 11,
+      "filtered": 504
     },
     {
       "source": "cupid940322 / china-local.m3u8",
@@ -105,11 +105,11 @@
     {
       "source": "cs3306 / iptv_collection.m3u",
       "scope": "channel-list",
-      "entries": 6830,
+      "entries": 6821,
       "added": 5,
       "duplicates": 47,
-      "invalid": 0,
-      "filtered": 6778
+      "invalid": 9,
+      "filtered": 6769
     },
     {
       "source": "chaniug.github.io iptv-cn.m3u / iptv-cn.m3u",
@@ -123,28 +123,28 @@
     {
       "source": "iptv-org.github.io cn.m3u / cn.m3u",
       "scope": "channel-list",
-      "entries": 167,
+      "entries": 161,
       "added": 2,
       "duplicates": 20,
-      "invalid": 0,
-      "filtered": 145
+      "invalid": 6,
+      "filtered": 139
     }
   ],
   "total_channels": 183,
   "new_channels": 0,
-  "total_lines": 3028,
+  "total_lines": 2882,
   "categories": {
     "cctv": {
       "channels": 25,
-      "lines": 867
+      "lines": 810
     },
     "local": {
       "channels": 27,
-      "lines": 1197
+      "lines": 1145
     },
     "hmt": {
       "channels": 12,
-      "lines": 222
+      "lines": 223
     },
     "international": {
       "channels": 0,
@@ -152,15 +152,15 @@
     },
     "other": {
       "channels": 48,
-      "lines": 660
+      "lines": 619
     },
     "Documentary-EN": {
       "channels": 25,
-      "lines": 28
+      "lines": 29
     },
     "Sports-EN": {
       "channels": 17,
-      "lines": 17
+      "lines": 19
     },
     "Cartoon-EN": {
       "channels": 22,
@@ -302,17 +302,17 @@
         "channel": "CBC"
       }
     ],
-    "entries": 2090,
-    "filtered": 2065,
+    "entries": 2091,
+    "filtered": 2066,
     "duplicates": 0,
     "categories": {
       "Documentary-EN": {
         "channels": 25,
-        "lines": 28
+        "lines": 29
       },
       "Sports-EN": {
         "channels": 17,
-        "lines": 17
+        "lines": 19
       },
       "Cartoon-EN": {
         "channels": 22,
@@ -328,6 +328,13 @@
       "https://iptv-org.github.io/iptv/countries/uk.m3u",
       "https://iptv-org.github.io/iptv/countries/ca.m3u"
     ]
+  },
+  "quality": {
+    "extra": 3,
+    "geo_blocked": 4,
+    "intermittent": 3,
+    "with_headers": 5,
+    "duplicates": 0
   },
   "supplemental_failures": []
 }
