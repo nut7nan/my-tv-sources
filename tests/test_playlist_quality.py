@@ -26,3 +26,24 @@ class QualityTest(unittest.TestCase):
         self.assertEqual(stats['extra'],1)
         self.assertNotIn('Example.uk',rendered['all'])
         self.assertEqual(rendered['all'],rendered['Test-EN'])
+
+class EnglishThresholdTest(unittest.TestCase):
+    def test_recovery_and_ids(self):
+        from scripts.playlist_quality import select_english
+        from scripts.source_ids import assign_ids
+        categories = [('Sports-EN','Sports-EN'),('local','地方台')]
+        registry = {}
+        base = '#EXTM3U\n#EXTINF:-1 group-title="地方台",Local\nhttps://example.org/local\n'
+        first = None
+        for count in [2,3,2,3]:
+            rendered = {'Sports-EN':'#EXTM3U\n','local':base,'all':base}
+            def parse(text):
+                for i in [0]+list(range(count)):
+                    yield 'ABC','https://example.org/'+str(i),'#EXTINF:-1 tvg-id="ABC.us"',''
+            select_english(rendered,[('test','Sports-EN','data')],parse,categories)
+            self.assertEqual(rendered['local'],base)
+            self.assertEqual(rendered['all'].count(',ABC'),3 if count==3 else 0)
+            assign_ids(rendered,categories,registry)
+            if count==3:
+                first = first or rendered['Sports-EN']
+                self.assertEqual(first,rendered['Sports-EN'])

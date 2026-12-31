@@ -67,6 +67,30 @@
       "rights_status": "Public playlist; per-stream rights not certified"
     },
     {
+      "name": "Open TV Atlas sports",
+      "url": "https://iman-py.github.io/open-tv-atlas/playlists/eng/sports.m3u",
+      "enabled": true,
+      "optional": true,
+      "english_category": "Sports-EN",
+      "rights_status": "Playlist only; third-party broadcast rights not certified"
+    },
+    {
+      "name": "Open TV Atlas music",
+      "url": "https://iman-py.github.io/open-tv-atlas/playlists/eng/music.m3u",
+      "enabled": true,
+      "optional": true,
+      "english_category": "General-EN",
+      "rights_status": "Playlist only; third-party broadcast rights not certified"
+    },
+    {
+      "name": "Open TV Atlas kids",
+      "url": "https://iman-py.github.io/open-tv-atlas/playlists/eng/kids.m3u",
+      "enabled": true,
+      "optional": true,
+      "english_category": "Cartoon-EN",
+      "rights_status": "Playlist only; third-party broadcast rights not certified"
+    },
+    {
       "name": "iptv-org English selected",
       "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
       "enabled": true,

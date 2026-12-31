@@ -36,8 +36,15 @@ iptv-org 英语来源保留非音乐频道。美国、英国和加拿大列表�
 - cs3306: https://raw.githubusercontent.com/cs3306/IPTV-Sources/main/data/output/iptv_collection.m3u
 - chaniug.github.io iptv-cn.m3u: https://chaniug.github.io/IPTV-Collector/iptv-cn.m3u
 - iptv-org.github.io cn.m3u: https://iptv-org.github.io/iptv/countries/cn.m3u
+- Open TV Atlas sports: https://iman-py.github.io/open-tv-atlas/playlists/eng/sports.m3u
+- Open TV Atlas music: https://iman-py.github.io/open-tv-atlas/playlists/eng/music.m3u
+- Open TV Atlas kids: https://iman-py.github.io/open-tv-atlas/playlists/eng/kids.m3u
 - iptv-org English selected: https://iptv-org.github.io/iptv/languages/eng.m3u
 - iptv-org countries selected: https://iptv-org.github.io/iptv/countries/us.m3u, https://iptv-org.github.io/iptv/countries/uk.m3u, https://iptv-org.github.io/iptv/countries/ca.m3u
+
+## 英文频道发布门槛
+
+每天重新汇总所有候选。Open TV Atlas 的 sports、music、kids 分别补充 Sports-EN、General-EN、Cartoon-EN，不受旧名单限制。四个英文分类（含 Documentary-EN）按分类、频道标识及名称合并，清晰度不同可合并，地区标识不同分开。完整 HTTP(S) 地址去重后至少 3 条才进入分类和总表；不足时保留历史编号，后续达标自动恢复。标有地区限制或非全天的地址也计入，数量不代表实播成功。新补充来源失败时跳过并记录。详见 reports/latest.json 的 english_selection。
 
 ## 线路整理规则
 

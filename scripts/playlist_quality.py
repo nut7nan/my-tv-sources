@@ -103,3 +103,66 @@ def enrich(rendered, inputs, parse, categories):
     combined = [line for key in order for line in combined[key]]
     rendered['all'] = '\n'.join(['#EXTM3U']+combined)+'\n'
     return stats
+
+def select_english(rendered, feeds, parse, categories):
+    """Rebuild from today's candidates, never from yesterday's filtered output."""
+    minimum = 3
+    stats = {'minimum_urls': minimum, 'feeds': {}, 'excluded': {}, 'published': {}}
+    original = rendered['all'].splitlines()[1:]
+    order = {}
+    for meta in original[::2]:
+        label = re.search(r' group-title="([^"]+)"', meta)[1]
+        order.setdefault((label, meta.rsplit(',', 1)[1]), None)
+    output = {}
+    for slug, label in categories:
+        lines = rendered[slug].splitlines()[1:]
+        groups, ids, names = {}, {}, {}
+
+        def add(name, url, meta):
+            ident = station(meta)
+            if slug.endswith('-EN'):
+                if ident and ident in ids:
+                    name = ids[ident]
+                elif name.casefold() in names:
+                    prior = names[name.casefold()]
+                    if ident and prior in ids.values() and ident not in ids:
+                        name = f'{name} ({ident})'
+                    else:
+                        name = prior
+                if ident:
+                    ids[ident] = name
+                names[name.casefold()] = name
+            order.setdefault((label, name), None)
+            groups.setdefault(name, {}).setdefault(url, meta+','+name)
+
+        for meta, url in zip(lines[::2], lines[1::2]):
+            prefix, name = meta.rsplit(',', 1)
+            add(name, url, prefix)
+        for source, target, text in feeds:
+            if target != slug:
+                continue
+            count = 0
+            for name, url, meta, _ in parse(text):
+                name = re.sub(r'\s*\[(?:Geo-blocked|Not 24/7)[^\]]*\]$', '', name, flags=re.I).strip()
+                if not name or not public_address(url):
+                    continue
+                meta = re.sub(r'\s+group-title="[^"]*"', '', meta)
+                add(name, url, f'{meta} group-title="{label}"')
+                count += 1
+            stats['feeds'][source] = count
+        records = []
+        if slug.endswith('-EN'):
+            stats['excluded'][slug] = {name:len(v) for name,v in groups.items() if len(v)<minimum}
+            stats['published'][slug] = len(groups)-len(stats['excluded'][slug])
+        for name, entries in groups.items():
+            if slug.endswith('-EN') and len(entries)<minimum:
+                continue
+            block = []
+            for url, meta in sorted(entries.items(), key=lambda x: ('Geo-blocked' in x[1], 'Not 24/7' in x[1])):
+                block.extend([meta,url])
+            output[label,name] = block
+            records.extend(block)
+        if slug.endswith('-EN'):
+            rendered[slug] = '\n'.join(['#EXTM3U']+records)+'\n'
+    rendered['all'] = '\n'.join(['#EXTM3U']+[line for key in order for line in output.get(key,[])])+'\n'
+    return stats
